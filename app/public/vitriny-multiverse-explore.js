@@ -198,7 +198,7 @@ $('openGames').addEventListener('click',()=>{saveSpatialContext();location.assig
 if(isActiveCity)for(let i=0;i<3;i++){
   const building=new THREE.Group();building.position.set(126+i*44,0,60);building.rotation.y=0;
   building.userData={store:true,href:'/para-empresas.html',reference:`showcase-available-${i}`,label:'Tenha seu prédio na VitrineCity'};
-  architecture.boutique(building,{label:'SEU ESPAÇO AQUI',width:22,depth:16,height:9,subtitle:'TENHA SEU PRÉDIO DIGITAL',catalog:true,facadePhotoUrl:resolveStoreFacadePhotoUrl(entity)});
+  architecture.boutique(building,{label:'SEU ESPAÇO AQUI',width:22,depth:16,height:9,subtitle:'TENHA SEU PRÉDIO DIGITAL',catalog:true});
   billboards.registerVenue(building,{name:'DISPONÍVEL',description:'Conheça os planos para ter seu espaço na VitrineCity.',href:'/para-empresas.html',roof:9});
   scene.add(building);storeTargets.push(building);
 }
