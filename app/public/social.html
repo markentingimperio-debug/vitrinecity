@@ -1904,7 +1904,7 @@
         );
       async function auth() {
         if (authenticated !== null) return authenticated;
-        const r = await fetch('/api/auth/me');
+        const r = await fetch('https://vitrinecity.onrender.com/api/auth/me');
         authenticated = r.ok;
         document.getElementById('visitor-intro').hidden = authenticated;
         document.getElementById('visitor-login').hidden = authenticated;
@@ -1929,8 +1929,8 @@
       (async () => {
         try {
           const [productResponse, courseResponse] = await Promise.all([
-            fetch('/api/marketplace/products', { cache: 'no-store' }),
-            fetch('/api/courses', { cache: 'no-store' }),
+            fetch('https://vitrinecity.onrender.com/api/marketplace/products', { cache: 'no-store' }),
+            fetch('https://vitrinecity.onrender.com/api/courses', { cache: 'no-store' }),
           ]);
           if (!productResponse.ok || !courseResponse.ok) return;
           const productData = await productResponse.json();
@@ -2037,7 +2037,7 @@
       const intelligenceState = new Map(),
         intelligenceObserved = new WeakSet();
       function intelligenceEvent(id, type, watchMs = 0) {
-        return fetch('/api/social/posts/' + id + '/intelligence', {
+        return fetch('https://vitrinecity.onrender.com/api/social/posts/' + id + '/intelligence', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ type, watchMs }),
@@ -2069,7 +2069,7 @@
                 state.started = Date.now();
                 state.sessions++;
                 if (state.sessions === 1) {
-                  fetch('/api/social/posts/' + id + '/view', {
+                  fetch('https://vitrinecity.onrender.com/api/social/posts/' + id + '/view', {
                     method: 'POST',
                   }).catch(() => {});
                   intelligenceEvent(id, 'impression');
@@ -2120,7 +2120,7 @@
         if (currentTab === 'following') q.set('following', '1');
         if (['friends', 'latest'].includes(currentTab))
           q.set('mode', currentTab);
-        const r = await fetch('/api/social/feed?' + q);
+        const r = await fetch('https://vitrinecity.onrender.com/api/social/feed?' + q);
         const data = await r.json();
         if (reset) feed.innerHTML = '';
         if (!data.items?.length && !cursor)
@@ -2135,7 +2135,7 @@
             cards.length >= 3
           ) {
             try {
-              const shopResponse = await fetch('/api/marketplace/products'),
+              const shopResponse = await fetch('https://vitrinecity.onrender.com/api/marketplace/products'),
                 shopData = await shopResponse.json();
               if (shopResponse.ok && shopData.products?.length)
                 cards.splice(3, 0, productCard(shopData.products[0]));
@@ -2162,7 +2162,7 @@
         const box = document.getElementById('my-videos');
         box.hidden = false;
         box.innerHTML = '<div class="skeleton"></div>';
-        const r = await fetch('/api/social/saved'),
+        const r = await fetch('https://vitrinecity.onrender.com/api/social/saved'),
           d = await r.json();
         if (!r.ok) {
           box.innerHTML =
@@ -2180,7 +2180,7 @@
         const box = document.getElementById('my-videos');
         box.hidden = false;
         box.innerHTML = '<div class="skeleton"></div>';
-        const r = await fetch('/api/social/posts/me'),
+        const r = await fetch('https://vitrinecity.onrender.com/api/social/posts/me'),
           d = await r.json();
         if (!r.ok) {
           box.innerHTML =
@@ -2334,7 +2334,7 @@
         if (e.target.closest('.mute-user')) {
           if (!(await requireAuth())) return;
           const r = await fetch(
-              '/api/social/users/' + post.dataset.authorId + '/mute',
+              'https://vitrinecity.onrender.com/api/social/users/' + post.dataset.authorId + '/mute',
               { method: 'POST' },
             ),
             d = await r.json();
@@ -2355,7 +2355,7 @@
           )
             return;
           const r = await fetch(
-              '/api/social/users/' + post.dataset.authorId + '/block',
+              'https://vitrinecity.onrender.com/api/social/users/' + post.dataset.authorId + '/block',
               { method: 'POST' },
             ),
             d = await r.json();
@@ -2375,7 +2375,7 @@
           intelligenceEvent(post.dataset.id, 'cta_click');
         if (e.target.closest('.not-interested')) {
           const r = await fetch(
-            '/api/social/posts/' + post.dataset.id + '/not-interested',
+            'https://vitrinecity.onrender.com/api/social/posts/' + post.dataset.id + '/not-interested',
             { method: 'POST' },
           );
           if (r.ok) {
@@ -2389,7 +2389,7 @@
         if (e.target.closest('.like')) {
           if (!(await requireAuth())) return;
           const r = await fetch(
-              '/api/social/posts/' + post.dataset.id + '/like',
+              'https://vitrinecity.onrender.com/api/social/posts/' + post.dataset.id + '/like',
               { method: 'POST' },
             ),
             d = await r.json();
@@ -2403,7 +2403,7 @@
         if (e.target.closest('.save')) {
           if (!(await requireAuth())) return;
           const b = e.target.closest('.save'),
-            r = await fetch('/api/social/posts/' + post.dataset.id + '/save', {
+            r = await fetch('https://vitrinecity.onrender.com/api/social/posts/' + post.dataset.id + '/save', {
               method: 'POST',
             }),
             d = await r.json();
@@ -2416,7 +2416,7 @@
           if (!(await requireAuth())) return;
           const b = e.target.closest('.repost'),
             r = await fetch(
-              '/api/social/posts/' + post.dataset.id + '/repost',
+              'https://vitrinecity.onrender.com/api/social/posts/' + post.dataset.id + '/repost',
               { method: 'POST' },
             ),
             d = await r.json();
@@ -2433,7 +2433,7 @@
           );
           if (reason) {
             const r = await fetch(
-              '/api/social/posts/' + post.dataset.id + '/report',
+              'https://vitrinecity.onrender.com/api/social/posts/' + post.dataset.id + '/report',
               {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
@@ -2452,7 +2452,7 @@
           }
         }
         if (e.target.closest('.share')) {
-          fetch('/api/social/posts/' + post.dataset.id + '/share', {
+          fetch('https://vitrinecity.onrender.com/api/social/posts/' + post.dataset.id + '/share', {
             method: 'POST',
           }).catch(() => {});
           const url = location.origin + '/social/post/' + post.dataset.id;
@@ -2466,7 +2466,7 @@
         if (e.target.closest('.follow')) {
           if (!(await requireAuth())) return;
           const b = e.target.closest('.follow'),
-            r = await fetch('/api/social/users/' + b.dataset.user + '/follow', {
+            r = await fetch('https://vitrinecity.onrender.com/api/social/users/' + b.dataset.user + '/follow', {
               method: 'POST',
             }),
             d = await r.json();
@@ -2476,7 +2476,7 @@
       document.getElementById('suggest-video-seo').onclick = async () => {
         if (!(await requireAuth())) return;
         const form = document.getElementById('upload-form'),
-          r = await fetch('/api/social/seo-suggestion', {
+          r = await fetch('https://vitrinecity.onrender.com/api/social/seo-suggestion', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
@@ -2512,7 +2512,7 @@
           statusBox.textContent = 'Preparando envio seguro...';
           const body = Object.fromEntries(new FormData(form));
           delete body.video;
-          const r = await fetch('/api/social/uploads', {
+          const r = await fetch('https://vitrinecity.onrender.com/api/social/uploads', {
               method: 'POST',
               headers: { 'Content-Type': 'application/json' },
               body: JSON.stringify(body),
@@ -2544,7 +2544,7 @@
       async function openComments(id) {
         activePost = id;
         document.getElementById('comments').classList.add('open');
-        const r = await fetch('/api/social/posts/' + id + '/comments'),
+        const r = await fetch('https://vitrinecity.onrender.com/api/social/posts/' + id + '/comments'),
           d = await r.json();
         document.getElementById('comment-list').innerHTML =
           d.items
@@ -2562,7 +2562,7 @@
           e.preventDefault();
           if (!(await requireAuth())) return;
           const input = e.currentTarget.body,
-            r = await fetch('/api/social/posts/' + activePost + '/comments', {
+            r = await fetch('https://vitrinecity.onrender.com/api/social/posts/' + activePost + '/comments', {
               method: 'POST',
               headers: { 'Content-Type': 'application/json' },
               body: JSON.stringify({ body: input.value }),
@@ -2617,7 +2617,7 @@
           category: mediaForm.category.value,
           city: mediaForm.city.value,
         };
-        const r = await fetch('/api/social/seo-suggestion', {
+        const r = await fetch('https://vitrinecity.onrender.com/api/social/seo-suggestion', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(body),
@@ -2648,7 +2648,7 @@
           return;
         }
         mediaStatus.textContent = 'Enviando foto...';
-        const up = await fetch('/api/social/media/photo', {
+        const up = await fetch('https://vitrinecity.onrender.com/api/social/media/photo', {
             method: 'POST',
             headers: { 'Content-Type': file.type },
             body: file,
@@ -2672,8 +2672,8 @@
           };
         const r = await fetch(
             kind === 'story'
-              ? '/api/social/stories'
-              : '/api/social/photo-posts',
+              ? 'https://vitrinecity.onrender.com/api/social/stories'
+              : 'https://vitrinecity.onrender.com/api/social/photo-posts',
             {
               method: 'POST',
               headers: { 'Content-Type': 'application/json' },
@@ -2695,7 +2695,7 @@
       };
       let storyItems = [];
       async function loadStories() {
-        const r = await fetch('/api/social/stories'),
+        const r = await fetch('https://vitrinecity.onrender.com/api/social/stories'),
           d = await r.json();
         storyItems = d.items || [];
         document
@@ -2728,7 +2728,7 @@
         a.href = s.ctaUrl || '#';
         a.textContent = s.ctaLabel || 'Saiba mais';
         document.getElementById('story-viewer').classList.add('open');
-        fetch('/api/social/stories/' + s.id + '/view', {
+        fetch('https://vitrinecity.onrender.com/api/social/stories/' + s.id + '/view', {
           method: 'POST',
         }).catch(() => {});
       });
@@ -2740,7 +2740,7 @@
       };
       async function loadNotifications(open = false) {
         if (!(await auth())) return;
-        const r = await fetch('/api/social/notifications'),
+        const r = await fetch('https://vitrinecity.onrender.com/api/social/notifications'),
           d = await r.json();
         if (!r.ok) return;
         const badge = document.getElementById('notification-count');
@@ -2755,12 +2755,12 @@
             .join('') || '<p class="hint">Nenhuma notificação ainda.</p>';
         if (open) {
           document.getElementById('notifications').classList.add('open');
-          await fetch('/api/social/notifications/read', { method: 'POST' });
+          await fetch('https://vitrinecity.onrender.com/api/social/notifications/read', { method: 'POST' });
           badge.hidden = true;
         }
       }
       function connectSocialLive() {
-        const stream = new EventSource('/api/social/live');
+        const stream = new EventSource('https://vitrinecity.onrender.com/api/social/live');
         stream.addEventListener('counts', (e) => {
           const count = JSON.parse(e.data).notifications || 0,
             badge = document.getElementById('notification-count');
