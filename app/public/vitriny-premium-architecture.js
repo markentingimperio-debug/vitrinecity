@@ -82,7 +82,7 @@ export function createArchitectureKit({renderer,scene,shadows=false,lite=false})
     }
     tree(g,-w/2-2.6,front-1.8,.66);tree(g,w/2+2.6,front-1.8,.66);
     dressBoutique({group:g,architecture:{part,tree,textSign,materials,stone,graphite,brass,wood,warm,glass},width:w,depth:d,height:h,label,lite,catalog});
-    if(facadePhotoUrl){const photoHeight=Math.min(h*.92,w*.46),photoWidth=photoHeight*2,photoMaterial=new THREE.MeshBasicMaterial(),photo=new THREE.Mesh(new THREE.PlaneGeometry(photoWidth,photoHeight),photoMaterial);photo.name='facade-photo';photo.visible=false;photo.position.set(0,photoHeight/2,front+.2);g.add(photo);new THREE.TextureLoader().load(facadePhotoUrl,function(texture){texture.colorSpace=THREE.SRGBColorSpace;photoMaterial.map=texture;photoMaterial.needsUpdate=true;photo.visible=true;},undefined,function(){g.remove(photo);});
+    if(facadePhotoUrl){const photoHeight=Math.min(h*.92,w*.46),photoWidth=photoHeight*2,photoMaterial=new THREE.MeshBasicMaterial(),photo=new THREE.Mesh(new THREE.PlaneGeometry(photoWidth,photoHeight),photoMaterial);photo.name='facade-photo';photo.visible=false;photo.position.set(0,photoHeight/2,front+.2);g.add(photo);new THREE.TextureLoader().load(facadePhotoUrl,function(texture){texture.colorSpace=THREE.SRGBColorSpace;photoMaterial.map=texture;photoMaterial.needsUpdate=true;photo.visible=true;},undefined,function(){g.remove(photo);});}
     return g;
   }
   function pavingMaterial({color='#aaa89b',repeat=12,formal=false}={}){
