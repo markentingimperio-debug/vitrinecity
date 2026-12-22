@@ -198,7 +198,7 @@ $('openGames').addEventListener('click',()=>{saveSpatialContext();location.assig
 if(isActiveCity)for(let i=0;i<3;i++){
   const building=new THREE.Group();building.position.set(126+i*44,0,60);building.rotation.y=0;
   building.userData={store:true,href:'/para-empresas.html',reference:`showcase-available-${i}`,label:'Tenha seu prédio na VitrineCity'};
-  architecture.boutique(building,{label:'SEU ESPAÇO AQUI',width:22,depth:16,height:9,subtitle:'TENHA SEU PRÉDIO DIGITAL',catalog:true});
+  architecture.boutique(building,{label:'SEU ESPAÇO AQUI',width:22,depth:16,height:9,subtitle:'TENHA SEU PRÉDIO DIGITAL',catalog:true,facadePhotoUrl:resolveStoreFacadePhotoUrl(entity)});
   billboards.registerVenue(building,{name:'DISPONÍVEL',description:'Conheça os planos para ter seu espaço na VitrineCity.',href:'/para-empresas.html',roof:9});
   scene.add(building);storeTargets.push(building);
 }
@@ -258,11 +258,12 @@ async function loadCityConnections(){
 }
 
 const liveStoreGroup=new THREE.Group();liveStoreGroup.name='commerce-live-stores';scene.add(liveStoreGroup);
-function addLiveStore(entity){
+function resolveStoreFacadePhotoUrl(entity){const name=String(entity?.name||entity?.slug||'').toLowerCase();if(name.includes('agrotecnica'))return '/assets/fachada-agrotecnica.webp';if(name.includes('caf')||name.includes('padaria')||name.includes('aroma'))return '/assets/fachada-cafe-aroma.webp';return entity?.facadeUrl||entity?.facade_url||'';} function addLiveStore(entity){
   const accent=palette[entity.accentIndex%palette.length],g=new THREE.Group();g.position.set(entity.position.x,0,entity.position.z);
   g.userData={store:true,href:entity.href,interiorHref:entity.interiorHref,label:entity.name,reference:entity.reference};
   g.rotation.y=-Math.PI/2;
-  architecture.boutique(g,{label:entity.name,width:entity.size.width,depth:entity.size.depth,height:entity.size.height,variant:entity.accentIndex,subtitle:entity.city,catalog:true});
+  
+  architecture.boutique(g,{label:entity.name,width:entity.size.width,depth:entity.size.depth,height:entity.size.height,variant:entity.accentIndex,subtitle:entity.city,catalog:true,facadePhotoUrl:resolveStoreFacadePhotoUrl(entity)});
   const updateDisplay=storefronts.registerStore(g,entity);
   billboards.registerStore(g,entity,{roof:9,onPlaylist:updateDisplay});
   liveStoreGroup.add(g);storeTargets.push(g);
