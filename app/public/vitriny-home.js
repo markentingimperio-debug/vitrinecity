@@ -57,7 +57,7 @@
     message.style.color = '';
     message.textContent = 'Enviando…';
     try {
-      const response = await fetch('/api/leads', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)});
+      const response = await fetch('https://vitrinecity.onrender.com/api/leads', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)});
       if (!response.ok) throw new Error('lead-unavailable');
       document.dispatchEvent(new CustomEvent('vc:analytics', {detail:{eventName:'lead_submit', payload:{assetType:'lead',assetId:'home_lead_form',metadata:{interest:String(body.interest || '').slice(0,80)}}}}));
       leadForm.reset();
