@@ -39,7 +39,7 @@ export function createArchitectureKit({renderer,scene,shadows=false,lite=false})
     for(let i=0;i<count;i++){const a=i*2.399;part(g,foliage[i%3],Math.cos(a)*(i?1.15:0),4.3+(i%3)*.55,Math.sin(a)*(i?1.05:0),1.45,1.45+(i%2)*.35,1.4,leafShape);}
     return g;
   }
-  function boutique(parent,{width=19,depth=13,height=8.8,label='Vitrine City',variant=0,subtitle='',catalog=false}={}){
+  function boutique(parent,{width=19,depth=13,height=8.8,label='Vitrine City',variant=0,subtitle='',catalog=false,facadePhotoUrl=''}={}){
     const w=width,d=depth,h=Math.max(6.8,Math.min(11,height)),front=d/2;
     const g=new THREE.Group();g.name='premium-boutique';parent.add(g);
     part(g,stone,0,.23,0,w+2.2,.46,d+2.2);
@@ -82,6 +82,7 @@ export function createArchitectureKit({renderer,scene,shadows=false,lite=false})
     }
     tree(g,-w/2-2.6,front-1.8,.66);tree(g,w/2+2.6,front-1.8,.66);
     dressBoutique({group:g,architecture:{part,tree,textSign,materials,stone,graphite,brass,wood,warm,glass},width:w,depth:d,height:h,label,lite,catalog});
+    if(facadePhotoUrl){const photoHeight=Math.min(h*.92,w*.46),photoWidth=photoHeight*2,photoMaterial=new THREE.MeshBasicMaterial(),photo=new THREE.Mesh(new THREE.PlaneGeometry(photoWidth,photoHeight),photoMaterial);photo.name='facade-photo';photo.visible=false;photo.position.set(0,photoHeight/2,front+.2);g.add(photo);new THREE.TextureLoader().load(facadePhotoUrl,function(texture){texture.colorSpace=THREE.SRGBColorSpace;photoMaterial.map=texture;photoMaterial.needsUpdate=true;photo.visible=true;},undefined,function(){g.remove(photo);});
     return g;
   }
   function pavingMaterial({color='#aaa89b',repeat=12,formal=false}={}){
