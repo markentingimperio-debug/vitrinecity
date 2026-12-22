@@ -24,6 +24,7 @@ import {mountEmissoraBuilding} from './vitriny-emissora-building.js';
 import {EMISSORA_BUILDING,intersectsEmissoraLot} from './vitriny-emissora-core.js';
 import {mountCreditsBuilding} from './vitriny-credits-building.js';
 import {mountCityLife} from './vitriny-city-life.js';
+import {mountPhotoLife} from './vitriny-photo-life.js';
 import {mountCommerceAvenue,mountMusicArena} from './vitriny-commerce-avenue.js';
 import {intersectsCommerceAvenue} from './vitriny-affiliate-centers-core.js';
 
@@ -72,6 +73,7 @@ let storeBuildingLots=[];
 const cityGround=new THREE.Mesh(new THREE.PlaneGeometry(2600,2600),groundMat);cityGround.rotation.x=-Math.PI/2;cityGround.position.y=-.08;cityGround.receiveShadow=profile.shadows;scene.add(cityGround);
 const premiumAtmosphere=mountPremiumAtmosphere({scene,identity:cityIdentity,profileId:profile.id});
 const cityLife=mountCityLife({scene,architecture,profileId:profile.id});
+const photoLife=mountPhotoLife({scene});
 const reducedMotion=matchMedia('(prefers-reduced-motion:reduce)');
 let animationPaused=reducedMotion.matches,avatarMode=false;
 function mesh(geometry,material,parent,position){
