@@ -2635,7 +2635,7 @@ app.use((req, res, next) => {
     'Permissions-Policy': 'camera=(), microphone=(), geolocation=(self), payment=(self)',
     'Cross-Origin-Opener-Policy': 'same-origin-allow-popups'
   });
-  if (req.secure) res.set('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
+  if (req.secure) res.set('Strict-Transport-Security', 'max-age=31536000; includeSubDomains'); if (req.path.startsWith('/api/') && ['https://vitrinecity.com', 'https://www.vitrinecity.com'].includes(req.headers.origin)) { res.set('Access-Control-Allow-Origin', req.headers.origin); res.set('Access-Control-Allow-Methods', 'GET, OPTIONS'); if (req.method === 'OPTIONS') return res.sendStatus(204); }
   next();
 });
 const cityRewards=setupCityRewards({app,db,requireUser,requireAdmin,sameOriginOnly,publicDir:path.join(dir,'public'),
