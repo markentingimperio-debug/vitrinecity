@@ -1,7 +1,7 @@
 if (!location.pathname.startsWith('/admin') && !document.getElementById('vc-outdoor')) start();
 async function start() {
   const get = async url => { try { const r=await fetch(url,{signal:AbortSignal.timeout(8000)}); return r.ok?await r.json():{}; } catch {return {};} };
-  const [education,market,affiliates,promotions,localStores] = await Promise.all([get('/api/courses'),get('/api/marketplace/products'),get('/api/affiliate-highlights'),get('https://vitrinecity.onrender.com/api/promotions'),get('/api/marketplace/stores?delivery=local')]);
+  const [education,market,affiliates,promotions,localStores] = await Promise.all([get('https://vitrinecity.onrender.com/api/courses'),get('https://vitrinecity.onrender.com/api/marketplace/products'),get('https://vitrinecity.onrender.com/api/affiliate-highlights'),get('https://vitrinecity.onrender.com/api/promotions'),get('https://vitrinecity.onrender.com/api/marketplace/stores?delivery=local')]);
   const slug = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
   const courses=(education.courses||[]).filter(p=>p.available && p.contentType==='original').slice(0,4).map(p=>({
     title:p.title,description:p.description,image:p.coverUrl,url:'/centro-educacional.html#'+encodeURIComponent(p.slug),label:'Aprenda algo novo',button:'Conhecer curso',kind:'course'}));
