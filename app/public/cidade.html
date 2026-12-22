@@ -344,8 +344,8 @@
         top: 320px;
       }
       .l5 {
-        left: 1770px;
-        top: 430px;
+        left: 1000px;
+        top: 880px;
       }
       .l6 {
         left: 430px;
@@ -725,7 +725,7 @@
           style: "currency",
           currency: "BRL",
         });
-      fetch("/api/promotions")
+      fetch("https://vitrinecity.onrender.com/api/promotions")
         .then((response) => (response.ok ? response.json() : Promise.reject()))
         .then((payload) => {
           const services = payload.items || payload.services || [];
