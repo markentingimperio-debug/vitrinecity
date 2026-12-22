@@ -258,7 +258,7 @@ async function loadCityConnections(){
 }
 
 const liveStoreGroup=new THREE.Group();liveStoreGroup.name='commerce-live-stores';scene.add(liveStoreGroup);
-function resolveStoreFacadePhotoUrl(entity){const name=String(entity?.name||entity?.slug||'').toLowerCase();if(name.includes('agrotecnica'))return '/assets/fachada-agrotecnica.webp';if(name.includes('caf')||name.includes('padaria')||name.includes('aroma'))return '/assets/fachada-cafe-aroma.webp';return entity?.facadeUrl||entity?.facade_url||'';} function addLiveStore(entity){
+function resolveStoreFacadePhotoUrl(entity){const name=String(entity?.name||entity?.slug||'').toLowerCase();if(name.includes('agrotecnica'))return '/assets/fachada-agrotecnica.webp';if(name.includes('caf')||name.includes('padaria')||name.includes('aroma'))return '/assets/fachada-cafe-aroma.webp';if(name.includes('tiktok'))return '/assets/fachada-tiktok-shop.webp';if(name.includes('kiwify'))return '/assets/fachada-kiwify.webp';if(name.includes('clicolo'))return '/assets/fachada-clicolo.webp';return entity?.facadeUrl||entity?.facade_url||'';} function addLiveStore(entity){
   const accent=palette[entity.accentIndex%palette.length],g=new THREE.Group();g.position.set(entity.position.x,0,entity.position.z);
   g.userData={store:true,href:entity.href,interiorHref:entity.interiorHref,label:entity.name,reference:entity.reference};
   g.rotation.y=-Math.PI/2;
