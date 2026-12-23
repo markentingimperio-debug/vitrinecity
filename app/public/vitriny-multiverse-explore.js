@@ -139,7 +139,10 @@ function removeChunk(id){const group=chunkGroups.get(id);if(!group)return;dispos
 const portalTargets=[],storeTargets=[],storeEntrances=[],cityDestinations=new Map(),doorEntry=createDoorEntryTracker();
 const entranceLayer=document.createElement('div');entranceLayer.className='store-entrances';entranceLayer.setAttribute('aria-label','Entradas das lojas');document.body.append(entranceLayer);
 const plaza=new THREE.Group();plaza.name=`central-plaza:${cityId}`;scene.add(plaza);
-const plazaFloor=mesh(new THREE.CircleGeometry(82,64),sidewalkMat,plaza,[0,.18,0]);plazaFloor.rotation.x=-Math.PI/2;plazaFloor.receiveShadow=profile.shadows;
+// Textura fotografica do piso da praca (avenida-futurista, com repeat para nao esticar).
+const plazaMat=new THREE.MeshStandardMaterial({color:0x8f8577,roughness:.95});
+new THREE.TextureLoader().load('/assets/avenida-futurista.webp',t=>{t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(6,6);t.colorSpace=THREE.SRGBColorSpace;plazaMat.map=t;plazaMat.needsUpdate=true;});
+const plazaFloor=mesh(new THREE.CircleGeometry(82,64),plazaMat,plaza,[0,.18,0]);plazaFloor.rotation.x=-Math.PI/2;plazaFloor.receiveShadow=profile.shadows;
 for(const [r,w,c,o] of [[24,.16,0xe4bb75,.7],[40,.13,0xb0c1bc,.3],[55,.15,0xe4bb75,.55],[72,.1,0xe4bb75,.4]]){
   const ring=mesh(new THREE.RingGeometry(r-w,r,64),new THREE.MeshBasicMaterial({color:c,transparent:true,opacity:o,side:THREE.DoubleSide}),plaza,[0,.21,0]);ring.rotation.x=-Math.PI/2;
 }
