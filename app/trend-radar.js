@@ -1,4 +1,5 @@
 import { randomUUID } from "node:crypto";
+import { readFileSync, existsSync } from "node:fs";
 import { editorialImage, isGenericEditorialImage } from './editorial-image-policy.js';
 import { safeResultImageUrl } from './public/search-result-image.js';
 
@@ -70,6 +71,22 @@ function portalFor(title) {
   return "noticias";
 }
 
+// Approved F4 static editorial routes supplement the existing database-driven portal.
+function f4StaticSections(portal) {
+  const source=new URL('./f4-content-pages.json',import.meta.url);
+  if(!existsSync(source))return '';
+  const pages=JSON.parse(readFileSync(source,'utf8'));
+  const groups=[
+    {portal:'receitas',lote:'E',id:'receitinhas-da-vovo-maria',title:'Receitinhas da Vovó Maria'},
+    {portal:'plantas-e-jardinagem',lote:'C',id:'guias-f4',title:'Guias de plantas e jardim'},
+    {portal:'conteudo',lote:'D',id:'oracoes-f4',title:'Orações por intenção'}
+  ];
+  return groups.filter(g=>portal==='conteudo'||portal===g.portal).map(g=>{
+    const items=pages.filter(x=>x.lote===g.lote&&/^\/(?:culinaria|guias|oracoes)\/[a-z0-9-]+\.html$/.test(x.path));
+    if(!items.length)return '';
+    return `<div class="hero" id="${g.id}"><h2>${esc(g.title)}</h2><ul>${items.map(x=>`<li><a href="${esc(x.path)}">${esc(x.title)}</a></li>`).join('')}</ul></div>`;
+  }).join('');
+}
 function renderIndex(portal, rows, siteUrl='https://vitrinecity.com') {
   const names = {
     conteudo: "Conteúdos em destaque",
@@ -90,7 +107,7 @@ function renderIndex(portal, rows, siteUrl='https://vitrinecity.com') {
       })
       .join("") ||
     '<div class="empty">Os primeiros artigos estão em preparação editorial.</div>';
-  return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(names[portal])} — VitrineCity</title><meta name="description" content="Notícias, tecnologia, inteligência artificial, entretenimento e conteúdos úteis selecionados pela VitrineCity."><style>${INDEX_CSS}</style></head><body><header><a href="/">VitrineCity</a><nav><a href="/noticias">Notícias</a><a href="/tecnologia">Tecnologia</a><a href="/inteligencia-artificial">IA</a><a href="/entretenimento">Famosos</a><a href="/social">Vitriny Social</a></nav></header><main><div class="hero"><small>CONTEÚDO COM REVISÃO EDITORIAL</small><h1>${esc(names[portal])}</h1><p>Tendências transformadas em conteúdo útil, com fontes identificadas e revisão antes da publicação.</p></div><section>${cards}</section></main><footer>VitrineCity · conteúdo informativo · <a href="/contato.html">Contato</a></footer></body></html>`;
+  return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(names[portal])} — VitrineCity</title><meta name="description" content="Notícias, tecnologia, inteligência artificial, entretenimento e conteúdos úteis selecionados pela VitrineCity."><style>${INDEX_CSS}</style></head><body><header><a href="/">VitrineCity</a><nav><a href="/noticias">Notícias</a><a href="/tecnologia">Tecnologia</a><a href="/inteligencia-artificial">IA</a><a href="/entretenimento">Famosos</a><a href="/social">Vitriny Social</a></nav></header><main><div class="hero"><small>CONTEÚDO COM REVISÃO EDITORIAL</small><h1>${esc(names[portal])}</h1><p>Tendências transformadas em conteúdo útil, com fontes identificadas e revisão antes da publicação.</p></div>${f4StaticSections(portal)}<section>${cards}</section></main><footer>VitrineCity · conteúdo informativo · <a href="/contato.html">Contato</a></footer></body></html>`;
 }
 
 export function publishedStoryForArticle(db, row) {

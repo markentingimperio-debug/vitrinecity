@@ -9,19 +9,20 @@ const dataset=JSON.parse(fs.readFileSync(path.join(app,'f4-l001-public.json'),'u
 const l002=JSON.parse(fs.readFileSync(path.join(app,'f4-l002-public.json'),'utf8'));
 const expansion=JSON.parse(fs.readFileSync(path.join(app,'f4-grupo-a-expansao.json'),'utf8')).grupo_a;
 const shops=[...dataset.lojas,...l002.lojas];
-const routes=JSON.parse(fs.readFileSync(path.join(app,'f4-l001-paths.json'),'utf8'));
+const allRoutes=JSON.parse(fs.readFileSync(path.join(app,'f4-l001-paths.json'),'utf8'));
+const routes=allRoutes.slice(0,98);
 const origin='https://vitrinecity.com';
 const html = p=>fs.readFileSync(path.join(pub,p.replace(/^\//,'')),'utf8');
 const schema = s=>JSON.parse(s.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
 const decode = s=>s.replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'");
-test('59 shops, 39 search pages, all 98 unique paths and 98 F4 sitemap entries',()=>{
+test('59 shops, 39 search pages, 98 base paths and 432 F4 sitemap entries',()=>{
  assert.equal(dataset.lojas.length,50);assert.equal(l002.lojas.length,9);assert.equal(dataset.grupo_a.termos.length,13);assert.equal(expansion.flatMap(x=>x.paginas).length,26);
  assert.equal(routes.length,98);assert.equal(new Set(routes).size,98);
  assert.equal(routes.filter(p=>p.includes('/lojas/')).length,59);
  assert.equal(routes.filter(p=>p.includes('/comprar/')).length,39);
  const xml=html('/sitemap-f4-l001.xml');
  const locs=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
- assert.deepEqual(locs,routes.map(p=>origin+p));
+ assert.deepEqual(locs,allRoutes.map(p=>origin+p));assert.equal(allRoutes.length,432);assert.equal(new Set(allRoutes).size,432);
  const general=html('/sitemap.xml');const generalUrls=[...general.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);for(const p of routes)assert.equal(generalUrls.filter(u=>u===origin+p).length,1,p);
  assert.ok(general.includes('<loc>https://vitrinecity.com/</loc>'));
 });
@@ -31,7 +32,7 @@ test('canonicals, valid schema, all internal F4 targets and truthful public cont
    assert.ok(doc.includes(`<link rel="canonical" href="${origin+p}">`),p);
    const ld=schema(doc);assert.equal(ld['@context'],'https://schema.org');
    assert.ok(ld['@graph'].some(x=>x['@type']==='BreadcrumbList'));
-   for(const a of doc.matchAll(/href="(\/diretorio\/[^"]+)"/g))assert.ok(routes.includes(decode(a[1])),a[1]);
+   for(const a of doc.matchAll(/href="(\/diretorio\/[^"]+)"/g))assert.ok(allRoutes.includes(decode(a[1])),a[1]);
    assert.doesNotMatch(doc,/@luizamodas5224|@casarao\.restaurantee|https:\/\/royaltech\.net\.br|drogavazsilvania\.com\.br|addereagro\.com|https:\/\/eletrosom\.com/);
    assert.doesNotMatch(doc,/maps\.google|google\.com\/maps|maps\.app\.goo/);
    const biz=ld['@graph'].find(x=>['LocalBusiness','Organization'].includes(x['@type']));
