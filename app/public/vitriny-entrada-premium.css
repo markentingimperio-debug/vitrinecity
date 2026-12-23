@@ -1,0 +1,41 @@
+/* Entrada Premium — Vitrine City (modo simples guiado, público 45+)
+   Tema escuro premium, letras grandes, alto contraste, botões grandes.
+   Só toque/clique: nada aqui depende de WASD, setas ou teclado. */
+.entrada-premium-overlay{position:fixed;inset:0;z-index:9999;display:flex;align-items:flex-start;justify-content:center;overflow-y:auto;background:rgba(2,6,16,.82);padding:24px 14px;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+.entrada-premium-overlay[hidden]{display:none}
+.entrada-premium-painel{position:relative;width:min(680px,100%);margin:auto;background:#0b1220;color:#fff;border:2px solid #d4a017;border-radius:20px;padding:28px 24px 24px;box-shadow:0 24px 70px rgba(0,0,0,.7)}
+.entrada-premium-fechar{position:absolute;top:12px;right:12px;min-width:56px;min-height:56px;border-radius:14px;border:2px solid #fff;background:#1e293b;color:#fff;font-size:20px;font-weight:800;cursor:pointer}
+.entrada-premium-fechar:hover,.entrada-premium-fechar:focus-visible{background:#d4a017;color:#111;outline:3px solid #fff}
+.entrada-premium-agente{display:flex;gap:14px;align-items:center;margin:6px 0 8px}
+.entrada-premium-avatar{flex:0 0 64px;width:64px;height:64px;border-radius:50%;background:#d4a017;color:#111;display:flex;align-items:center;justify-content:center;font-size:34px}
+.entrada-premium-painel h2{font-size:30px;line-height:1.15;margin:0}
+.entrada-premium-sub{font-size:20px;line-height:1.4;color:#e2e8f0;margin:10px 0 18px}
+.entrada-premium-secao{font-size:20px;font-weight:800;margin:22px 0 10px;color:#fcd34d}
+.entrada-premium-intencoes,.entrada-premium-lugares{display:grid;gap:12px}
+.entrada-premium-botao{display:block;width:100%;min-height:64px;padding:14px 18px;border-radius:14px;border:2px solid #d4a017;background:#111827;color:#fff;font-size:21px;font-weight:700;text-align:left;cursor:pointer;text-decoration:none;line-height:1.25}
+.entrada-premium-botao:hover,.entrada-premium-botao:focus-visible{background:#d4a017;color:#111;outline:3px solid #fff}
+.entrada-premium-botao[aria-pressed="true"]{background:#d4a017;color:#111}
+.entrada-premium-botao small{display:block;font-size:17px;font-weight:500;color:#cbd5e1;margin-top:2px}
+.entrada-premium-botao:hover small{color:#111}
+.entrada-premium-resultado{margin-top:16px;padding:18px;border:2px solid #22c55e;border-radius:14px;background:#052e16;font-size:21px;line-height:1.4}
+.entrada-premium-resultado[hidden]{display:none}
+.entrada-premium-resultado strong{font-size:23px}
+.entrada-premium-entrar{display:inline-block;margin-top:14px;min-height:64px;padding:16px 26px;border-radius:14px;background:#22c55e;color:#052e16;border:2px solid #fff;font-size:22px;font-weight:800;text-decoration:none;cursor:pointer}
+.entrada-premium-entrar:hover,.entrada-premium-entrar:focus-visible{outline:3px solid #fff;background:#4ade80}
+.entrada-premium-ofertas{display:grid;gap:12px}
+.entrada-premium-oferta{border:2px solid #334155;border-radius:14px;padding:16px;background:#111827}
+.entrada-premium-oferta h3{font-size:21px;margin:0 0 6px}
+.entrada-premium-oferta p{font-size:19px;margin:0 0 12px;color:#e2e8f0}
+.entrada-premium-preco{font-size:24px;font-weight:800;color:#fcd34d}
+.entrada-premium-oferta a{display:inline-block;margin-top:10px;min-height:56px;padding:12px 20px;border-radius:12px;background:#d4a017;color:#111;font-size:20px;font-weight:800;text-decoration:none}
+.entrada-premium-cadastro{margin-top:24px;border-top:2px solid #334155;padding-top:18px}
+.entrada-premium-cadastro label{display:block;font-size:19px;font-weight:700;margin:12px 0 6px}
+.entrada-premium-cadastro input{width:100%;min-height:60px;padding:12px 14px;border-radius:12px;border:2px solid #94a3b8;background:#fff;color:#111;font-size:21px}
+.entrada-premium-cadastro input:focus-visible{outline:3px solid #d4a017}
+.entrada-premium-enviar{width:100%;min-height:64px;margin-top:16px;border-radius:14px;border:2px solid #fff;background:#d4a017;color:#111;font-size:22px;font-weight:800;cursor:pointer}
+.entrada-premium-enviar:hover,.entrada-premium-enviar:focus-visible{outline:3px solid #fff}
+.entrada-premium-msg{font-size:19px;margin-top:12px;min-height:26px}
+.entrada-premium-fixo{position:fixed;z-index:9998;left:14px;bottom:14px;min-height:64px;padding:14px 20px;border-radius:16px;border:2px solid #fff;background:#d4a017;color:#111;font-size:21px;font-weight:800;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.55);font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+.entrada-premium-fixo:hover,.entrada-premium-fixo:focus-visible{outline:3px solid #fff;background:#fcd34d}
+@media (max-width:560px){.entrada-premium-painel{padding:22px 16px}.entrada-premium-painel h2{font-size:26px}.entrada-premium-botao,.entrada-premium-entrar{font-size:20px}.entrada-premium-fixo{left:10px;right:10px;bottom:10px;width:calc(100% - 20px)}
+}
