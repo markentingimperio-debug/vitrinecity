@@ -17,7 +17,7 @@
     { nome: 'Sertaneja Moda Country', desc: 'Roupas e moda', url: '/loja/store1/loja-sertaneja' },
     { nome: 'Centro Educacional VitrineCity', desc: 'Cursos e produtos digitais', url: '/centro-educacional.html' },
     { nome: 'Avenida Premium', desc: 'Passear pela avenida da cidade', url: '/cidade/avenida-premium' },
-    { nome: 'Todas as lojas da cidade', desc: 'Ver a lista completa de lojas', url: '/lojas' }
+    { nome: 'Todas as lojas da cidade', desc: 'Ver a lista completa de lojas', url: '/loja' }
   ];
   var INTENCOES = [
     { id: 'plantas', rotulo: 'Plantas e jardim', lugar: LUGARES[0] },
@@ -85,7 +85,7 @@
       b.addEventListener('click', function () {
         var lugar = it.lugar;
         if (lugar) mostrarResultado(lugar, it.id === 'passear' ? 'Ver as lojas da cidade' : 'Entrar na loja');
-        else mostrarResultado({ nome: 'Todas as lojas da cidade', url: '/lojas' }, 'Ver as lojas da cidade');
+        else mostrarResultado({ nome: 'Todas as lojas da cidade', url: '/loja' }, 'Ver as lojas da cidade');
       });
       intencoes.appendChild(b);
     });
@@ -97,7 +97,7 @@
     resultado.appendChild(el('strong', null, ''));
     resultado.lastChild.id = 'entrada-premium-lugar-nome';
     var ir = el('a', 'entrada-premium-entrar', 'Entrar na loja');
-    ir.id = 'entrada-premium-ir'; ir.href = '/lojas';
+    ir.id = 'entrada-premium-ir'; ir.href = '/loja';
     resultado.appendChild(ir);
     painel.appendChild(resultado);
     painel.appendChild(el('p', 'entrada-premium-secao', 'Lugares da cidade — toque em Entrar para ir direto'));
