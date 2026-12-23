@@ -2824,6 +2824,7 @@ app.get('/painel-lojista.html',(_req,res)=>{const page=fs.readFileSync(path.join
 app.get('/sitemap.xml', (_req, res) => {
   const origin = new URL(SITE_URL).origin;
   const fixedPaths = [
+    ...JSON.parse(fs.readFileSync(path.join(dir, 'f4-l001-paths.json'), 'utf8')),
     '/guias/plantas-em-vasos.html',
     '/', '/cidade', '/cidade/bairro-premium', '/cidade/praca-central', '/cidade/avenida-premium',
     '/social', '/descobrir', '/loja', '/centro-educacional.html', '/afiliados.html', '/grupos-whatsapp.html',

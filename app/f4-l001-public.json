@@ -1,0 +1,1385 @@
+{
+  "lote": "L001",
+  "revisao": "FINAL_REPARADO",
+  "data_qc": "2026-12-23",
+  "origem": "L001 reparado e aprovado pelo Ludo; projeção dos campos públicos autorizados.",
+  "sha256_fonte": "0f269a750cbe19f6c3a40f30aed4338f7c44564675cae9c4635c5e89e735b72a",
+  "lojas": [
+    {
+      "numero_listagem": 1,
+      "id_loja": "VC-F4-L001-001",
+      "slug": "agrotecnica-silvania-go",
+      "nome": "Agrotecnica",
+      "categoria": "plantas e jardim",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": null,
+      "coordenadas": null,
+      "place_id": null,
+      "email_publico": null,
+      "texto_publicacao": "Agrotecnica é uma loja digital do ramo de plantas e jardim em Silvânia (GO).\nA referência informada é o centro de Silvânia, e o canal público listado é o Instagram @agrotecniica.\nVisite a página da Agrotecnica na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@agrotecniica",
+          "url_fonte": null,
+          "status_verificacao": "HANDLE_EXATO_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": true,
+      "referencia_geral": "centro de Silvânia"
+    },
+    {
+      "numero_listagem": 2,
+      "id_loja": "VC-F4-L001-002",
+      "slug": "royal-tech-celulares-silvania-go",
+      "nome": "Royal Tech Celulares",
+      "categoria": "loja de celulares / eletrônicos",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Mario Ferreira, 101",
+      "coordenadas": {
+        "latitude": -16.658137,
+        "longitude": -48.605975,
+        "texto_original": "-16.658137, -48.605975"
+      },
+      "place_id": null,
+      "email_publico": "contato@royaltech.net.br",
+      "texto_publicacao": "Em Silvânia (GO), a Royal Tech Celulares atua no ramo de celulares e eletrônicos.\nA referência é a Av. Mario Ferreira, 101; o Instagram confirmado no QC é @royaltech_ofc.\nConheça a ficha da Royal Tech na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@royaltech_ofc",
+          "url_fonte": null,
+          "status_verificacao": "HANDLE_EXATO_CONFIRMADO_LUDO"
+        },
+        {
+          "tipo": "email",
+          "valor": "contato@royaltech.net.br",
+          "url_fonte": null,
+          "status_verificacao": "EMAIL_PUBLICO_FORNECIDO_REPARO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 3,
+      "id_loja": "VC-F4-L001-003",
+      "slug": "fiorani-modas-silvania-go",
+      "nome": "Fiorani Modas",
+      "categoria": "moda",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": null,
+      "coordenadas": null,
+      "place_id": null,
+      "email_publico": null,
+      "texto_publicacao": "Quem procura estabelecimentos de moda em Silvânia (GO) encontra a Fiorani Modas nesta listagem.\nO canal público informado é o Instagram @fiorani_modas.\nAcesse a página da Fiorani Modas na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@fiorani_modas",
+          "url_fonte": null,
+          "status_verificacao": "HANDLE_EXATO_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 4,
+      "id_loja": "VC-F4-L001-004",
+      "slug": "isabel-modas-silvania-go",
+      "nome": "Isabel Modas",
+      "categoria": "loja de roupas e calçados",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": null,
+      "coordenadas": null,
+      "place_id": null,
+      "email_publico": null,
+      "texto_publicacao": "A Isabel Modas integra o ramo de roupas e calçados de Silvânia (GO).\nPara localizar seu perfil público, utilize o Instagram @isabel_modas_silvania.\nConfira a loja na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@isabel_modas_silvania",
+          "url_fonte": null,
+          "status_verificacao": "HANDLE_EXATO_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 5,
+      "id_loja": "VC-F4-L001-005",
+      "slug": "loja-amore-silvania-go",
+      "nome": "Loja Amore",
+      "categoria": "moda",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": null,
+      "coordenadas": null,
+      "place_id": null,
+      "email_publico": "lojaamore126@hotmail.com",
+      "texto_publicacao": "Entre os estabelecimentos de moda de Silvânia (GO) está a Loja Amore.\nA listagem indica o Instagram @lojaamore.zildetemesquita como canal público.\nVeja a página da Loja Amore na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@lojaamore.zildetemesquita",
+          "url_fonte": null,
+          "status_verificacao": "HANDLE_EXATO_CONFIRMADO_LUDO"
+        },
+        {
+          "tipo": "email",
+          "valor": "lojaamore126@hotmail.com",
+          "url_fonte": null,
+          "status_verificacao": "EMAIL_PUBLICO_FORNECIDO_REPARO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 6,
+      "id_loja": "VC-F4-L001-006",
+      "slug": "tock-modas-silvania-go",
+      "nome": "Tock Modas",
+      "categoria": "moda",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Mário Ferreira, 22",
+      "coordenadas": {
+        "latitude": -16.660471,
+        "longitude": -48.608679,
+        "texto_original": "-16.660471, -48.608679"
+      },
+      "place_id": "1303084090733354",
+      "email_publico": null,
+      "texto_publicacao": "A Tock Modas é um comércio de moda em Silvânia (GO).\nA referência de localização informada é Av. Mário Ferreira, 22, com coordenadas registradas na ficha.\nEncontre a referência da Tock Modas na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 7,
+      "id_loja": "VC-F4-L001-007",
+      "slug": "eros-silvania-go",
+      "nome": "Eros",
+      "categoria": "moda feminina / roupas",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, 435",
+      "coordenadas": {
+        "latitude": -16.663174,
+        "longitude": -48.610781,
+        "texto_original": "-16.663174, -48.610781"
+      },
+      "place_id": "1985716568287706",
+      "email_publico": null,
+      "texto_publicacao": "Moda feminina é o ramo informado para a Eros, em Silvânia (GO).\nA loja tem como referência a Av. Dom Bosco, 435, e o Instagram @lojaeros_.\nExplore a página da Eros no diretório da Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@lojaeros_",
+          "url_fonte": null,
+          "status_verificacao": "HANDLE_EXATO_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 8,
+      "id_loja": "VC-F4-L001-008",
+      "slug": "luiza-modas-silvania-go",
+      "nome": "Luiza Modas",
+      "categoria": "moda feminina",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. Vinte e Quatro de Outubro, 325",
+      "coordenadas": {
+        "latitude": -16.66133,
+        "longitude": -48.609299,
+        "texto_original": "-16.661330, -48.609299"
+      },
+      "place_id": "1252722705804309",
+      "email_publico": null,
+      "texto_publicacao": "A Luiza Modas está cadastrada no ramo de moda feminina em Silvânia (GO).\nSua referência pública é a R. Vinte e Quatro de Outubro, 325.\nConsulte a ficha da Luiza Modas na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 9,
+      "id_loja": "VC-F4-L001-009",
+      "slug": "senhora-beneditta-boutique-silvania-go",
+      "nome": "Senhora Beneditta Boutique",
+      "categoria": "moda feminina",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Praça Americano do Brasil, 36",
+      "coordenadas": {
+        "latitude": -16.665148,
+        "longitude": -48.610881,
+        "texto_original": "-16.665148, -48.610881"
+      },
+      "place_id": "1309028296888788",
+      "email_publico": null,
+      "texto_publicacao": "Na Praça Americano do Brasil, 36, está a referência da Senhora Beneditta Boutique, em Silvânia (GO).\nA categoria informada é moda feminina; o perfil listado é @senhorabeneditta_boutique no Instagram.\nConheça a página da boutique na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@senhorabeneditta_boutique",
+          "url_fonte": null,
+          "status_verificacao": "HANDLE_EXATO_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 10,
+      "id_loja": "VC-F4-L001-010",
+      "slug": "spaco-blum-silvania-go",
+      "nome": "Spaço Blum",
+      "categoria": "moda feminina",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. Vinte e Quatro de Outubro, 389 Sl 01",
+      "coordenadas": {
+        "latitude": -16.661721,
+        "longitude": -48.609697,
+        "texto_original": "-16.661721, -48.609697"
+      },
+      "place_id": "538314465891897",
+      "email_publico": null,
+      "texto_publicacao": "A Spaço Blum é uma referência de moda feminina cadastrada em Silvânia (GO).\nA listagem aponta a R. Vinte e Quatro de Outubro, 389 Sl 01, e o Instagram @spacoblum.oficial.\nConfira as informações da Spaço Blum na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@spacoblum.oficial",
+          "url_fonte": null,
+          "status_verificacao": "HANDLE_EXATO_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 11,
+      "id_loja": "VC-F4-L001-011",
+      "slug": "delas-store-silvania-go",
+      "nome": "Delas Store",
+      "categoria": "moda feminina",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. Vinte e Quatro de Outubro",
+      "coordenadas": {
+        "latitude": -16.659963,
+        "longitude": -48.608029,
+        "texto_original": "-16.659963, -48.608029"
+      },
+      "place_id": "1982494655579687",
+      "email_publico": null,
+      "texto_publicacao": "A Delas Store faz parte da categoria de moda feminina em Silvânia (GO).\nPara encontrar a loja, a listagem indica a R. Vinte e Quatro de Outubro e o Instagram @delasstore_silvania.\nAbra sua página no diretório Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@delasstore_silvania",
+          "url_fonte": null,
+          "status_verificacao": "HANDLE_EXATO_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 12,
+      "id_loja": "VC-F4-L001-012",
+      "slug": "habille-roupas-e-acessorios-silvania-go",
+      "nome": "Habillé Roupas e Acessórios",
+      "categoria": "moda feminina",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. Vinte e Quatro de Outubro, 226",
+      "coordenadas": {
+        "latitude": -16.660583,
+        "longitude": -48.608692,
+        "texto_original": "-16.660583, -48.608692"
+      },
+      "place_id": "928495679076138",
+      "email_publico": null,
+      "texto_publicacao": "A Habillé Roupas e Acessórios integra o comércio de moda feminina de Silvânia (GO).\nA referência é a R. Vinte e Quatro de Outubro, 226; o Instagram confirmado é @habilleloja.\nConsulte a página da Habillé na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@habilleloja",
+          "url_fonte": "instagram.com/habilleloja",
+          "status_verificacao": "HANDLE_EXATO_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 13,
+      "id_loja": "VC-F4-L001-013",
+      "slug": "senhorita-elyza-silvania-go",
+      "nome": "Senhorita Elyza",
+      "categoria": "moda feminina",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. Vinte e Quatro de Outubro, 334",
+      "coordenadas": {
+        "latitude": -16.661339,
+        "longitude": -48.609464,
+        "texto_original": "-16.661339, -48.609464"
+      },
+      "place_id": "2154442521618128",
+      "email_publico": null,
+      "texto_publicacao": "Em Silvânia (GO), a Senhorita Elyza está listada como comércio de moda feminina.\nA referência indicada é a R. Vinte e Quatro de Outubro, 334; seu canal informado é @senhoritaelyza no Instagram.\nVeja a ficha da Senhorita Elyza na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@senhoritaelyza",
+          "url_fonte": null,
+          "status_verificacao": "HANDLE_EXATO_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 14,
+      "id_loja": "VC-F4-L001-014",
+      "slug": "alianca-magazine-silvania-go",
+      "nome": "Alianca Magazine",
+      "categoria": "loja de roupas / magazine (variedades)",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, Qd. 08 Lt. 44 nº 25",
+      "coordenadas": {
+        "latitude": -16.663932,
+        "longitude": -48.6112,
+        "texto_original": "-16.663932, -48.611200"
+      },
+      "place_id": "707160443798927",
+      "email_publico": null,
+      "texto_publicacao": "A Alianca Magazine está na categoria de roupas e magazine em Silvânia (GO).\nO endereço indicado é Av. Dom Bosco, Qd. 08 Lt. 44 nº 25, e o canal público é linktr.ee/aliancamagazinesilvania.\nAcompanhe sua apresentação no diretório da Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "link_publico",
+          "valor": "linktr.ee/aliancamagazinesilvania",
+          "url_fonte": "linktr.ee/aliancamagazinesilvania",
+          "status_verificacao": "CANAL_WEB_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 15,
+      "id_loja": "VC-F4-L001-015",
+      "slug": "inforcel-celulares-informatica-silvania-go",
+      "nome": "Inforcel Celulares & Informática",
+      "categoria": "assistência técnica / celulares",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Mario Ferreira, 71",
+      "coordenadas": {
+        "latitude": -16.657971,
+        "longitude": -48.605689,
+        "texto_original": "-16.657971, -48.605689"
+      },
+      "place_id": "2381867055961084",
+      "email_publico": null,
+      "texto_publicacao": "A Inforcel Celulares & Informática integra o ramo de assistência técnica e celulares em Silvânia (GO).\nA Av. Mario Ferreira, 71, é a referência informada, acompanhada das coordenadas públicas do Maps.\nLocalize a ficha da Inforcel na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "maps",
+          "valor": null,
+          "url_fonte": null,
+          "status_verificacao": "PONTO_CONFIRMADO_LUDO_V2"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 16,
+      "id_loja": "VC-F4-L001-016",
+      "slug": "smart-cell-silvania-go",
+      "nome": "Smart Cell",
+      "categoria": "loja de celulares",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, 1345",
+      "coordenadas": {
+        "latitude": -16.669587,
+        "longitude": -48.613745,
+        "texto_original": "-16.669587, -48.613745"
+      },
+      "place_id": "694145312134145",
+      "email_publico": null,
+      "texto_publicacao": "A Smart Cell aparece entre os estabelecimentos do ramo de celulares em Silvânia (GO).\nPara localização, utilize a referência Av. Dom Bosco, 1345, e as coordenadas do Maps registradas na ficha.\nConfira a página da Smart Cell na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "maps",
+          "valor": null,
+          "url_fonte": null,
+          "status_verificacao": "PONTO_CONFIRMADO_LUDO_V2"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 17,
+      "id_loja": "VC-F4-L001-017",
+      "slug": "voce-cell-silvania-go",
+      "nome": "Você Cell",
+      "categoria": "loja de celulares",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Mario Ferreira, 61",
+      "coordenadas": {
+        "latitude": -16.657819,
+        "longitude": -48.605691,
+        "texto_original": "-16.657819, -48.605691"
+      },
+      "place_id": "1335932244086730",
+      "email_publico": null,
+      "texto_publicacao": "O ramo cadastrado para Você Cell, em Silvânia (GO), é o de celulares.\nA referência pública fica na Av. Mario Ferreira, 61, com coordenadas do Maps informadas na listagem.\nVisite a ficha de Você Cell no diretório Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "maps",
+          "valor": null,
+          "url_fonte": null,
+          "status_verificacao": "PONTO_CONFIRMADO_LUDO_V2"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 18,
+      "id_loja": "VC-F4-L001-018",
+      "slug": "ponto-print-informatica-silvania-go",
+      "nome": "Ponto Print Informática | Assistência Técnica",
+      "categoria": "assistência técnica",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Mario Ferreira, 43",
+      "coordenadas": {
+        "latitude": -16.657875,
+        "longitude": -48.605615,
+        "texto_original": "-16.657875, -48.605615"
+      },
+      "place_id": "1348595773909731",
+      "email_publico": null,
+      "texto_publicacao": "Ponto Print Informática está listada na categoria de assistência técnica em Silvânia (GO).\nA localização de referência é Av. Mario Ferreira, 43, com coordenadas públicas do Maps disponíveis na ficha.\nConsulte os dados da Ponto Print Informática na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "maps",
+          "valor": null,
+          "url_fonte": null,
+          "status_verificacao": "PONTO_CONFIRMADO_LUDO_V2"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 19,
+      "id_loja": "VC-F4-L001-019",
+      "slug": "monte-centro-de-beleza-silvania-go",
+      "nome": "Montê, centro de beleza",
+      "categoria": "salão de beleza",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco (antigo prédio do Supermercado Dom Bosco, Rua 01)",
+      "coordenadas": {
+        "latitude": -16.669754,
+        "longitude": -48.613694,
+        "texto_original": "-16.669754, -48.613694"
+      },
+      "place_id": "2466858116985805",
+      "email_publico": null,
+      "texto_publicacao": "O Montê Centro de Beleza integra a categoria de salão de beleza em Silvânia (GO).\nA referência pública está na Av. Dom Bosco, com coordenadas do Maps informadas para localização.\nDescubra sua ficha no diretório da Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "maps",
+          "valor": null,
+          "url_fonte": null,
+          "status_verificacao": "PONTO_CONFIRMADO_LUDO_V2"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 20,
+      "id_loja": "VC-F4-L001-020",
+      "slug": "saint-martin-barber-shop-silvania-go",
+      "nome": "Saint Martin Barber Shop",
+      "categoria": "barbearia",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. Manoel Sanches, 112",
+      "coordenadas": {
+        "latitude": -16.658401,
+        "longitude": -48.606037,
+        "texto_original": "-16.658401, -48.606037"
+      },
+      "place_id": "1093572701587909",
+      "email_publico": null,
+      "texto_publicacao": "A Saint Martin Barber Shop é uma barbearia cadastrada em Silvânia (GO).\nA listagem informa a R. Manoel Sanches, 112, e coordenadas do Maps como referências de localização.\nConfira a apresentação da barbearia na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "maps",
+          "valor": null,
+          "url_fonte": null,
+          "status_verificacao": "PONTO_CONFIRMADO_LUDO_V2"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 21,
+      "id_loja": "VC-F4-L001-021",
+      "slug": "barbearia-sergio-silva-silvania-go",
+      "nome": "Barbearia Sérgio Silva",
+      "categoria": "barbearia",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": null,
+      "coordenadas": {
+        "latitude": -16.665548,
+        "longitude": -48.611649,
+        "texto_original": "-16.665548, -48.611649"
+      },
+      "place_id": "1295149512547157",
+      "email_publico": null,
+      "texto_publicacao": "Na categoria de barbearias de Silvânia (GO), está a Barbearia Sérgio Silva.\nA listagem fornece coordenadas de localização como referência pública, registradas na ficha.\nVeja os canais informados na página da Barbearia Sérgio Silva na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 22,
+      "id_loja": "VC-F4-L001-022",
+      "slug": "salao-dos-neguim-silvania-go",
+      "nome": "Salão dos Neguim",
+      "categoria": "barbearia",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, 1436",
+      "coordenadas": {
+        "latitude": -16.671673,
+        "longitude": -48.61483,
+        "texto_original": "-16.671673, -48.614830"
+      },
+      "place_id": "2026258201174353",
+      "email_publico": null,
+      "texto_publicacao": "O Salão dos Neguim está identificado como barbearia em Silvânia (GO).\nSua referência pública é a Av. Dom Bosco, 1436, acompanhada de coordenadas do Maps na ficha.\nAcesse a ficha do Salão dos Neguim na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "maps",
+          "valor": null,
+          "url_fonte": null,
+          "status_verificacao": "PONTO_CONFIRMADO_LUDO_V2"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 23,
+      "id_loja": "VC-F4-L001-023",
+      "slug": "clinica-simetria-silvania-go",
+      "nome": "Clínica Simetria",
+      "categoria": "salão de beleza / estética",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, 1109 – Qd. 09, Lt. 41",
+      "coordenadas": {
+        "latitude": -16.669267,
+        "longitude": -48.613562,
+        "texto_original": "-16.669267, -48.613562"
+      },
+      "place_id": "1254169972201884",
+      "email_publico": null,
+      "texto_publicacao": "A Clínica Simetria integra a categoria de salão e estética em Silvânia (GO).\nA listagem indica a Av. Dom Bosco, 1109, e o Instagram @simetriasilvania.\nConheça a apresentação da Clínica Simetria na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@simetriasilvania",
+          "url_fonte": null,
+          "status_verificacao": "HANDLE_EXATO_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 24,
+      "id_loja": "VC-F4-L001-024",
+      "slug": "rede-drogavaz-silvania-go",
+      "nome": "Rede Drogavaz",
+      "categoria": "farmácia",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Mario Ferreira, 85",
+      "coordenadas": {
+        "latitude": -16.6579,
+        "longitude": -48.605752,
+        "texto_original": "-16.657900, -48.605752"
+      },
+      "place_id": "738898160722082",
+      "email_publico": null,
+      "texto_publicacao": "A Rede Drogavaz está cadastrada como farmácia em Silvânia (GO).\nA referência de localização informada é Av. Mario Ferreira, 85.\nConfira a página da Rede Drogavaz na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 25,
+      "id_loja": "VC-F4-L001-025",
+      "slug": "farmacia-rede-uniao-silvania-go",
+      "nome": "Farmácia Rede União",
+      "categoria": "farmácia",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, 9",
+      "coordenadas": {
+        "latitude": -16.660477,
+        "longitude": -48.608674,
+        "texto_original": "-16.660477, -48.608674"
+      },
+      "place_id": "1150482032168616",
+      "email_publico": null,
+      "texto_publicacao": "A Farmácia Rede União compõe a categoria de farmácias de Silvânia (GO).\nA localização indicada é Av. Dom Bosco, 9, com coordenadas registradas na ficha.\nConsulte a ficha da Farmácia Rede União na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 26,
+      "id_loja": "VC-F4-L001-026",
+      "slug": "farmacia-cristo-redentor-silvania-go",
+      "nome": "Farmácia Cristo Redentor",
+      "categoria": "farmácia",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. Vinte e Quatro de Outubro, 113",
+      "coordenadas": {
+        "latitude": -16.659296,
+        "longitude": -48.607211,
+        "texto_original": "-16.659296, -48.607211"
+      },
+      "place_id": "1579470029190358",
+      "email_publico": null,
+      "texto_publicacao": "A Farmácia Cristo Redentor está listada no ramo farmacêutico em Silvânia (GO).\nA R. Vinte e Quatro de Outubro, 113, e as coordenadas do Maps são as referências públicas fornecidas.\nEncontre sua página na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "maps",
+          "valor": null,
+          "url_fonte": null,
+          "status_verificacao": "PONTO_CONFIRMADO_LUDO_V2"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 27,
+      "id_loja": "VC-F4-L001-027",
+      "slug": "master-chef-pizzas-e-salgados-silvania-go",
+      "nome": "Master Chef Pizzas e Salgados",
+      "categoria": "pizzaria",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, 855",
+      "coordenadas": {
+        "latitude": -16.666714,
+        "longitude": -48.612413,
+        "texto_original": "-16.666714, -48.612413"
+      },
+      "place_id": "1579298312715345",
+      "email_publico": null,
+      "texto_publicacao": "Master Chef Pizzas e Salgados é uma pizzaria cadastrada em Silvânia (GO).\nA listagem apresenta a Av. Dom Bosco, 855, e o Instagram @masterchefsilvania.\nConheça a ficha da Master Chef na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@masterchefsilvania",
+          "url_fonte": null,
+          "status_verificacao": "HANDLE_EXATO_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 28,
+      "id_loja": "VC-F4-L001-028",
+      "slug": "vem-pizza-silvania-go",
+      "nome": "Vem Pizza",
+      "categoria": "pizzaria",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. Maria da Conceição Caixeta",
+      "coordenadas": {
+        "latitude": -16.667295,
+        "longitude": -48.607945,
+        "texto_original": "-16.667295, -48.607945"
+      },
+      "place_id": "651079926720352",
+      "email_publico": null,
+      "texto_publicacao": "A Vem Pizza integra a categoria de pizzarias de Silvânia (GO).\nO endereço de referência informado é R. Maria da Conceição Caixeta, e o canal listado é @vempizza no Instagram.\nVeja a página da Vem Pizza na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@vempizza",
+          "url_fonte": null,
+          "status_verificacao": "HANDLE_EXATO_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 29,
+      "id_loja": "VC-F4-L001-029",
+      "slug": "lanchonete-do-robinho-silvania-go",
+      "nome": "Lanchonete do Robinho",
+      "categoria": "lanchonete",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Praça Celso Silva",
+      "coordenadas": {
+        "latitude": -16.660185,
+        "longitude": -48.610515,
+        "texto_original": "-16.660185, -48.610515"
+      },
+      "place_id": "489071663286987",
+      "email_publico": null,
+      "texto_publicacao": "Na categoria de lanchonetes em Silvânia (GO), encontra-se a Lanchonete do Robinho.\nSua referência pública é a Praça Celso Silva; o Instagram informado é @lanchonetedorobinho.\nAcesse a apresentação da lanchonete na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@lanchonetedorobinho",
+          "url_fonte": null,
+          "status_verificacao": "HANDLE_EXATO_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 30,
+      "id_loja": "VC-F4-L001-030",
+      "slug": "churrascaria-e-restaurante-casarao-silvania-go",
+      "nome": "Churrascaria e Restaurante Casarão",
+      "categoria": "restaurante",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Praça do Rosário, 142",
+      "coordenadas": {
+        "latitude": -16.66227,
+        "longitude": -48.610639,
+        "texto_original": "-16.662270, -48.610639"
+      },
+      "place_id": "1750335372950316",
+      "email_publico": null,
+      "texto_publicacao": "A Churrascaria e Restaurante Casarão está cadastrada como restaurante em Silvânia (GO).\nA referência é Praça do Rosário, 142; o telefone público é (62) 3332-1700.\nConfira a ficha do Casarão na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "telefone",
+          "valor": "(62) 3332-1700",
+          "url_fonte": null,
+          "status_verificacao": "TELEFONE_PUBLICO_AUTORIZADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 31,
+      "id_loja": "VC-F4-L001-031",
+      "slug": "cantinho-pizzaria-delivery-silvania-go",
+      "nome": "Cantinho Pizzaria Delivery",
+      "categoria": "pizzaria",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Praça Dom Bosco",
+      "coordenadas": {
+        "latitude": -16.665491,
+        "longitude": -48.611548,
+        "texto_original": "-16.665491, -48.611548"
+      },
+      "place_id": "495099669319377",
+      "email_publico": null,
+      "texto_publicacao": "A Cantinho Pizzaria Delivery aparece no ramo de pizzarias de Silvânia (GO).\nA localização de referência é a Praça Dom Bosco, com coordenadas públicas do Maps registradas na ficha.\nVisite a página da Cantinho Pizzaria Delivery na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "maps",
+          "valor": null,
+          "url_fonte": null,
+          "status_verificacao": "PONTO_CONFIRMADO_LUDO_V2"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 32,
+      "id_loja": "VC-F4-L001-032",
+      "slug": "rural-pet-silvania-go",
+      "nome": "Rural Pet",
+      "categoria": "pet shop",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. Cel. Vicente Miguel, 401",
+      "coordenadas": {
+        "latitude": -16.65958,
+        "longitude": -48.605763,
+        "texto_original": "-16.659580, -48.605763"
+      },
+      "place_id": "1683590549251271",
+      "email_publico": null,
+      "texto_publicacao": "Rural Pet é um estabelecimento da categoria pet shop em Silvânia (GO).\nA referência informada é R. Cel. Vicente Miguel, 401, acompanhada das coordenadas do Maps.\nLocalize a ficha da Rural Pet na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "maps",
+          "valor": null,
+          "url_fonte": null,
+          "status_verificacao": "PONTO_CONFIRMADO_LUDO_V2"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 33,
+      "id_loja": "VC-F4-L001-033",
+      "slug": "rede-pop-pet-center-silvania-silvania-go",
+      "nome": "Rede Pop Pet Center Silvânia",
+      "categoria": "pet shop",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, Qd. 09 Lt. 42",
+      "coordenadas": {
+        "latitude": -16.67137,
+        "longitude": -48.614689,
+        "texto_original": "-16.671370, -48.614689"
+      },
+      "place_id": "2693346897540703",
+      "email_publico": null,
+      "texto_publicacao": "A Rede Pop Pet Center Silvânia integra o segmento de pet shops de Silvânia (GO).\nO endereço indicado é Av. Dom Bosco, Qd. 09 Lt. 42, e o site listado é poppetcentersilvania.wixsite.com/pop-pet-center-silv.\nConheça sua página no diretório da Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "site",
+          "valor": "poppetcentersilvania.wixsite.com/pop-pet-center-silv",
+          "url_fonte": "poppetcentersilvania.wixsite.com/pop-pet-center-silv",
+          "status_verificacao": "CANAL_WEB_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 34,
+      "id_loja": "VC-F4-L001-034",
+      "slug": "faro-animal-silvania-go",
+      "nome": "Faro Animal",
+      "categoria": "pet shop",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. 7 de Setembro, 165",
+      "coordenadas": {
+        "latitude": -16.660447,
+        "longitude": -48.608277,
+        "texto_original": "-16.660447, -48.608277"
+      },
+      "place_id": "462614989312847",
+      "email_publico": null,
+      "texto_publicacao": "O Faro Animal é listado como pet shop em Silvânia (GO).\nA R. 7 de Setembro, 165, serve de referência, junto às coordenadas públicas do Maps fornecidas.\nVeja a ficha do Faro Animal na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "maps",
+          "valor": null,
+          "url_fonte": null,
+          "status_verificacao": "PONTO_CONFIRMADO_LUDO_V2"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 35,
+      "id_loja": "VC-F4-L001-035",
+      "slug": "solucao-material-de-construcao-silvania-go",
+      "nome": "Solução Material de Construção",
+      "categoria": "material de construção",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, 474-S",
+      "coordenadas": {
+        "latitude": -16.66324,
+        "longitude": -48.611288,
+        "texto_original": "-16.663240, -48.611288"
+      },
+      "place_id": "5405898182832048",
+      "email_publico": null,
+      "texto_publicacao": "Solução Material de Construção está na categoria de construção em Silvânia (GO).\nA referência apontada é Av. Dom Bosco, 474-S, acompanhada das coordenadas informadas na listagem.\nConsulte as informações da Solução na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 36,
+      "id_loja": "VC-F4-L001-036",
+      "slug": "ta-na-mao-materiais-para-construcao-silvania-go",
+      "nome": "Tá na Mão Materiais para Construção",
+      "categoria": "material de construção",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. do Comércio, Qd. 01 Lt. 20",
+      "coordenadas": {
+        "latitude": -16.679659,
+        "longitude": -48.61933,
+        "texto_original": "-16.679659, -48.619330"
+      },
+      "place_id": "965606718999443",
+      "email_publico": null,
+      "texto_publicacao": "Tá na Mão Materiais para Construção integra o segmento de construção de Silvânia (GO).\nO endereço de referência é R. do Comércio, Qd. 01 Lt. 20, com coordenadas informadas na ficha.\nConfira a página da Tá na Mão na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 37,
+      "id_loja": "VC-F4-L001-037",
+      "slug": "sinaflex-silvania-go",
+      "nome": "Sinaflex",
+      "categoria": "material de construção / ferragista",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, 1137",
+      "coordenadas": {
+        "latitude": -16.669367,
+        "longitude": -48.613712,
+        "texto_original": "-16.669367, -48.613712"
+      },
+      "place_id": "1113518146212114",
+      "email_publico": null,
+      "texto_publicacao": "Em Silvânia (GO), a Sinaflex está identificada nos ramos de construção e ferragista.\nA referência é Av. Dom Bosco, 1137; o canal público indicado é facebook.com/SinaflexSilvania.\nAcesse a ficha da Sinaflex na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "facebook",
+          "valor": "facebook.com/SinaflexSilvania",
+          "url_fonte": "facebook.com/SinaflexSilvania",
+          "status_verificacao": "CANAL_WEB_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 38,
+      "id_loja": "VC-F4-L001-038",
+      "slug": "centro-automotivo-mega-auto-car-silvania-go",
+      "nome": "Centro Automotivo Mega Auto Car",
+      "categoria": "oficina mecânica",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. Três, 142",
+      "coordenadas": {
+        "latitude": -16.6711,
+        "longitude": -48.614203,
+        "texto_original": "-16.671100, -48.614203"
+      },
+      "place_id": "1621653932124072",
+      "email_publico": null,
+      "texto_publicacao": "O Centro Automotivo Mega Auto Car está cadastrado como oficina em Silvânia (GO).\nPara referência de localização, a listagem informa R. Três, 142, e coordenadas do Maps.\nVisite a ficha do Centro Automotivo Mega Auto Car na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "maps",
+          "valor": null,
+          "url_fonte": null,
+          "status_verificacao": "PONTO_CONFIRMADO_LUDO_V2"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 39,
+      "id_loja": "VC-F4-L001-039",
+      "slug": "oficina-do-joaquim-silvania-go",
+      "nome": "Oficina do Joaquim",
+      "categoria": "oficina mecânica",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. Nove, Qd. 21 Lt. 22",
+      "coordenadas": {
+        "latitude": -16.667304,
+        "longitude": -48.617952,
+        "texto_original": "-16.667304, -48.617952"
+      },
+      "place_id": "523824473413065",
+      "email_publico": null,
+      "texto_publicacao": "A Oficina do Joaquim faz parte da categoria de oficinas de Silvânia (GO).\nSua referência é R. Nove, Qd. 21 Lt. 22, com coordenadas públicas do Maps registradas.\nConheça a página da Oficina do Joaquim na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "maps",
+          "valor": null,
+          "url_fonte": null,
+          "status_verificacao": "PONTO_CONFIRMADO_LUDO_V2"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 40,
+      "id_loja": "VC-F4-L001-040",
+      "slug": "mecanica-2w-silvania-go",
+      "nome": "Mecânica 2W",
+      "categoria": "oficina mecânica",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. José Alves Ferreira Filho, Qd. 06 nº 38",
+      "coordenadas": {
+        "latitude": -16.671737,
+        "longitude": -48.618385,
+        "texto_original": "-16.671737, -48.618385"
+      },
+      "place_id": "519173377852554",
+      "email_publico": null,
+      "texto_publicacao": "A Mecânica 2W está listada no ramo de oficinas em Silvânia (GO).\nA referência pública fornecida é R. José Alves Ferreira Filho, Qd. 06 nº 38, junto às coordenadas do Maps.\nConfira a ficha da Mecânica 2W na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "maps",
+          "valor": null,
+          "url_fonte": null,
+          "status_verificacao": "PONTO_CONFIRMADO_LUDO_V2"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 41,
+      "id_loja": "VC-F4-L001-041",
+      "slug": "daveso-auto-pecas-e-servicos-silvania-go",
+      "nome": "Daveso Auto Peças e Serviços",
+      "categoria": "auto peças",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, 173",
+      "coordenadas": {
+        "latitude": -16.661968,
+        "longitude": -48.610484,
+        "texto_original": "-16.661968, -48.610484"
+      },
+      "place_id": "1038820874741845",
+      "email_publico": null,
+      "texto_publicacao": "Daveso Auto Peças e Serviços integra o ramo de autopeças em Silvânia (GO).\nA referência de localização é Av. Dom Bosco, 173, acompanhada das coordenadas fornecidas.\nConsulte a página da Daveso na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 42,
+      "id_loja": "VC-F4-L001-042",
+      "slug": "auto-pecas-bonfim-silvania-go",
+      "nome": "Auto Peças Bonfim",
+      "categoria": "auto peças",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, 1691-1781",
+      "coordenadas": {
+        "latitude": -16.672583,
+        "longitude": -48.61525,
+        "texto_original": "-16.672583, -48.615250"
+      },
+      "place_id": "5435716993207517",
+      "email_publico": null,
+      "texto_publicacao": "Na categoria de autopeças de Silvânia (GO), está a Auto Peças Bonfim.\nO endereço de referência informado é Av. Dom Bosco, 1691-1781, com coordenadas públicas do Maps na ficha.\nVeja a apresentação da Auto Peças Bonfim na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "maps",
+          "valor": null,
+          "url_fonte": null,
+          "status_verificacao": "PONTO_CONFIRMADO_LUDO_V2"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 43,
+      "id_loja": "VC-F4-L001-043",
+      "slug": "ccpr-armazem-silvania-go",
+      "nome": "CCPR Armazém",
+      "categoria": "agropecuária",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": null,
+      "coordenadas": {
+        "latitude": -16.654434,
+        "longitude": -48.600117,
+        "texto_original": "-16.654434, -48.600117"
+      },
+      "place_id": "4451455241803726",
+      "email_publico": null,
+      "texto_publicacao": "CCPR Armazém está cadastrada na categoria agropecuária em Silvânia (GO).\nO site informado é ccpr.coop.br; a listagem também fornece coordenadas do Maps para referência.\nAcesse a página do CCPR Armazém na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "site",
+          "valor": "ccpr.coop.br",
+          "url_fonte": "ccpr.coop.br",
+          "status_verificacao": "CANAL_WEB_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 44,
+      "id_loja": "VC-F4-L001-044",
+      "slug": "addere-agro-ltda-silvania-go",
+      "nome": "Addere Agro Ltda",
+      "categoria": "agropecuária",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, Q. 08, Lt. 34 (andar superior)",
+      "coordenadas": {
+        "latitude": -16.663934,
+        "longitude": -48.611185,
+        "texto_original": "-16.663934, -48.611185"
+      },
+      "place_id": "521567756494496",
+      "email_publico": null,
+      "texto_publicacao": "A Addere Agro Ltda integra o setor agropecuário de Silvânia (GO).\nSua referência indicada na listagem é Av. Dom Bosco, Q. 08 Lt. 34.\nConheça a ficha da Addere Agro na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 45,
+      "id_loja": "VC-F4-L001-045",
+      "slug": "casa-da-fazenda-silvania-go",
+      "nome": "Casa da Fazenda",
+      "categoria": "agropecuária",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, 11",
+      "coordenadas": {
+        "latitude": -16.66047,
+        "longitude": -48.608675,
+        "texto_original": "-16.660470, -48.608675"
+      },
+      "place_id": "1823118611789768",
+      "email_publico": null,
+      "texto_publicacao": "A Casa da Fazenda é um estabelecimento do ramo agropecuário em Silvânia (GO).\nA localização de referência indicada é Av. Dom Bosco, 11, com coordenadas registradas.\nConfira a página da Casa da Fazenda na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 46,
+      "id_loja": "VC-F4-L001-046",
+      "slug": "metta-calcados-e-selaria-silvania-go",
+      "nome": "Metta – Calçados e Selaria",
+      "categoria": "calçados",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, Qd. 2 Lt. 2 Sala 2",
+      "coordenadas": {
+        "latitude": -16.670035,
+        "longitude": -48.614007,
+        "texto_original": "-16.670035, -48.614007"
+      },
+      "place_id": "1231851470883025",
+      "email_publico": null,
+      "texto_publicacao": "Metta Calçados e Selaria está listada na categoria de calçados em Silvânia (GO).\nA referência pública de localização é Av. Dom Bosco, Qd. 2 Lt. 2 Sala 2.\nVeja a ficha da Metta Calçados e Selaria na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 47,
+      "id_loja": "VC-F4-L001-047",
+      "slug": "d-casa-moveis-e-eletrodomesticos-silvania-go",
+      "nome": "D'Casa Móveis e Eletrodomésticos",
+      "categoria": "eletrodomésticos / móveis",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, Qd. 03 Lt. 238",
+      "coordenadas": {
+        "latitude": -16.662553,
+        "longitude": -48.610784,
+        "texto_original": "-16.662553, -48.610784"
+      },
+      "place_id": "1293879828602025",
+      "email_publico": null,
+      "texto_publicacao": "D'Casa Móveis e Eletrodomésticos integra a categoria de eletrodomésticos em Silvânia (GO).\nO endereço de referência indicado é Av. Dom Bosco, Qd. 03 Lt. 238.\nVisite a apresentação da D'Casa na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 48,
+      "id_loja": "VC-F4-L001-048",
+      "slug": "eletrosom-silvania-go",
+      "nome": "Eletrosom",
+      "categoria": "eletrodomésticos / eletrônicos",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, Qd. 03 Lt. 238",
+      "coordenadas": {
+        "latitude": -16.662333,
+        "longitude": -48.610641,
+        "texto_original": "-16.662333, -48.610641"
+      },
+      "place_id": "627840235211110",
+      "email_publico": null,
+      "texto_publicacao": "A Eletrosom está cadastrada no ramo de eletrodomésticos e eletrônicos em Silvânia (GO).\nA referência de localização fornecida é Av. Dom Bosco, Qd. 03 Lt. 238.\nConsulte a ficha da Eletrosom na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 49,
+      "id_loja": "VC-F4-L001-049",
+      "slug": "elisete-flores-e-decoracoes-silvania-go",
+      "nome": "Elisete Flores e Decorações",
+      "categoria": "floricultura",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. Cel. Vicente Miguel",
+      "coordenadas": {
+        "latitude": -16.661773,
+        "longitude": -48.607119,
+        "texto_original": "-16.661773, -48.607119"
+      },
+      "place_id": "536604466092845",
+      "email_publico": null,
+      "texto_publicacao": "Elisete Flores e Decorações faz parte da categoria de floriculturas em Silvânia (GO).\nA listagem indica a R. Cel. Vicente Miguel e o Instagram @eliseteeflores como referências públicas.\nConheça a página da Elisete Flores e Decorações na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@eliseteeflores",
+          "url_fonte": null,
+          "status_verificacao": "HANDLE_EXATO_CONFIRMADO_LUDO"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 50,
+      "id_loja": "VC-F4-L001-050",
+      "slug": "papelutti-silvania-silvania-go",
+      "nome": "Papelutti Silvânia",
+      "categoria": "papelaria",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, 833",
+      "coordenadas": {
+        "latitude": -16.666597,
+        "longitude": -48.612359,
+        "texto_original": "-16.666597, -48.612359"
+      },
+      "place_id": "897588692573463",
+      "email_publico": null,
+      "texto_publicacao": "Papelutti Silvânia integra o ramo de papelarias de Silvânia (GO).\nA referência de localização consta como Av. Dom Bosco, 833, acompanhada de coordenadas do Maps.\nEncontre a ficha da Papelutti Silvânia na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "maps",
+          "valor": null,
+          "url_fonte": null,
+          "status_verificacao": "PONTO_CONFIRMADO_LUDO_V2"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    }
+  ],
+  "grupo_a": {
+    "cidade": "Silvânia",
+    "uf": "GO",
+    "termos": [
+      "rosa do deserto",
+      "adubo NPK",
+      "bokashi",
+      "adubo orgânico",
+      "substrato para plantas",
+      "terra vegetal adubada",
+      "enraizador",
+      "biochar",
+      "húmus de minhoca",
+      "perlita",
+      "adubo para plantas",
+      "loja de plantas",
+      "produtos para jardinagem"
+    ],
+    "loja_referencia_id": "VC-F4-L001-001",
+    "relacao": "Referência do ramo plantas e jardim, sem comprovação de disponibilidade dos termos específicos."
+  }
+}
