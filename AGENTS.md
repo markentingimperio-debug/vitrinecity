@@ -1,0 +1,1 @@
+No início de cada sessão neste repositório, leia [o protocolo da ponte Ludo↔Codex](codex-bridge/README.md), confira `codex-bridge/tasks/` e compare as tarefas com os resultados em `codex-bridge/results/`. Respeite os limites permanentes do protocolo durante toda a sessão.
