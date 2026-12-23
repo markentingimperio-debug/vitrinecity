@@ -12,8 +12,8 @@
   var VISTA_KEY = 'vitrinecity-entrada-premium-vista';
   var PENDENTES_KEY = 'vitrinecity-leads-pendentes';
   /* Lugares reais da cidade (rotas ja expostas pela plataforma). */
-  var LUGARES = [
-    { nome: 'Agrotecnica', desc: 'Plantas e jardim', url: '/loja-agrotecnica.html' },
+  var LOJA_AGROTECNICA = 'https://muse.ai/s/loja-agrotecnica-cf6zvxnxalxr8e/KsiJ7UaM52UwRbenfrZ68kkih-k8Aw0NBhXsJ9jybks';var LUGARES = [
+    { nome: 'Agrotecnica', desc: 'Plantas e jardim', url: LOJA_AGROTECNICA },
     { nome: 'Sertaneja Moda Country', desc: 'Roupas e moda', url: '/loja/store1/loja-sertaneja' },
     { nome: 'Centro Educacional VitrineCity', desc: 'Cursos e produtos digitais', url: '/centro-educacional.html' },
     { nome: 'Avenida Premium', desc: 'Passear pela avenida da cidade', url: '/cidade/avenida-premium' },
@@ -28,10 +28,10 @@
   ];
   /* Ofertas do dia — Agrotecnica, conforme o seed (precos em centavos). */
   var OFERTAS = [
-    { nome: 'Terra vegetal adubada — 12 kg', preco: 'R$ 27,00', url: '/loja-agrotecnica.html' },
-    { nome: 'Terra vegetal adubada — 6 kg', preco: 'R$ 17,00', url: '/loja-agrotecnica.html' },
-    { nome: 'NPK 10-10-10 — 3 kg', preco: 'R$ 13,90', url: '/loja-agrotecnica.html' },
-    { nome: 'Bicarbonato de sodio — 1 kg', preco: 'R$ 15,55', url: '/loja-agrotecnica.html' }
+    { nome: 'Terra vegetal adubada — 12 kg', preco: 'R$ 27,00', url: LOJA_AGROTECNICA + '#produto-terra-vegetal-adubada' },
+    { nome: 'Terra vegetal adubada — 6 kg', preco: 'R$ 17,00', url: LOJA_AGROTECNICA + '#produto-terra-vegetal-adubada' },
+    { nome: 'NPK 10-10-10 — 3 kg', preco: 'R$ 13,90', url: LOJA_AGROTECNICA + '#produto-npk-101010-premium' },
+    { nome: 'Bicarbonato de sodio — 1 kg', preco: 'R$ 15,55', url: LOJA_AGROTECNICA }
   ];
   function el(tag, cls, texto) {
     var n = document.createElement(tag);
