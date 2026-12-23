@@ -2635,7 +2635,7 @@ app.use((req, res, next) => {
     'Permissions-Policy': 'camera=(), microphone=(), geolocation=(self), payment=(self)',
     'Cross-Origin-Opener-Policy': 'same-origin-allow-popups'
   });
-  if (req.secure) res.set('Strict-Transport-Security', 'max-age=31536000; includeSubDomains'); if (req.path.startsWith('/api/') && ['https://vitrinecity.com', 'https://www.vitrinecity.com'].includes(req.headers.origin)) { res.set('Access-Control-Allow-Origin', req.headers.origin); res.set('Access-Control-Allow-Methods', 'GET, OPTIONS'); if (req.method === 'OPTIONS') return res.sendStatus(204); }
+  if (req.secure) res.set('Strict-Transport-Security', 'max-age=31536000; includeSubDomains'); if (req.path.startsWith('/api/') && ['https://vitrinecity.com', 'https://www.vitrinecity.com'].includes(req.headers.origin)) { res.set('Access-Control-Allow-Origin', req.headers.origin); res.set('Access-Control-Allow-Methods', 'GET, POST, OPTIONS'); res.set('Access-Control-Allow-Headers', 'Content-Type'); if (req.method === 'OPTIONS') return res.sendStatus(204); }
   next();
 });
 const cityRewards=setupCityRewards({app,db,requireUser,requireAdmin,sameOriginOnly,publicDir:path.join(dir,'public'),
@@ -8107,11 +8107,12 @@ function sameOriginOnly(req, res, next) {
   if (!origin) return next();
   try {
     const expected = new URL(process.env.SITE_URL || `${req.protocol}://${req.get('host')}`).origin;
-    if (new URL(origin).origin !== expected) return res.status(403).json({ error: 'Origem não autorizada.' });
+    if (![expected, 'https://vitrinecity.com', 'https://www.vitrinecity.com'].includes(new URL(origin).origin)) return res.status(403).json({ error: 'Origem não autorizada.' });
     return next();
   } catch {
     return res.status(403).json({ error: 'Origem não autorizada.' });
   }
+
 }
 
 const SOCIAL_LINK_PRICE_UNITS = 500;

@@ -14,9 +14,9 @@
   /* Lugares reais da cidade (rotas ja expostas pela plataforma). */
   var LOJA_AGROTECNICA = 'https://muse.ai/s/loja-agrotecnica-cf6zvxnxalxr8e/KsiJ7UaM52UwRbenfrZ68kkih-k8Aw0NBhXsJ9jybks';var LUGARES = [
     { nome: 'Agrotecnica', desc: 'Plantas e jardim', url: LOJA_AGROTECNICA },
-    { nome: 'Sertaneja Moda Country', desc: 'Roupas e moda', url: '/loja/store1/loja-sertaneja' },
+    { nome: 'Sertaneja Moda Country', desc: 'Roupas e moda', url: '/loja/' },
     { nome: 'Centro Educacional VitrineCity', desc: 'Cursos e produtos digitais', url: '/centro-educacional.html' },
-    { nome: 'Avenida Premium', desc: 'Passear pela avenida da cidade', url: '/cidade/avenida-premium' },
+    { nome: 'Avenida Premium', desc: 'Passear pela avenida da cidade', url: '/cidade' },
     { nome: 'Todas as lojas da cidade', desc: 'Ver a lista completa de lojas', url: '/loja' }
   ];
   var INTENCOES = [
@@ -122,13 +122,13 @@
     cadastro.appendChild(el('p', 'entrada-premium-secao', 'Quer receber as novidades e ofertas da cidade?'));
     var ln = el('label', null, 'Seu nome'); ln.setAttribute('for', 'entrada-premium-nome');
     var nome = el('input', null, null); nome.id = 'entrada-premium-nome'; nome.name = 'name'; nome.type = 'text'; nome.autocomplete = 'name'; nome.placeholder = 'Seu nome';
-    var lw = el('label', null, 'Seu WhatsApp'); lw.setAttribute('for', 'entrada-premium-whatsapp');
+    var le = el('label', null, 'Seu e-mail'); le.setAttribute('for', 'entrada-premium-email'); var email = el('input', null, null); email.id = 'entrada-premium-email'; email.name = 'email'; email.type = 'email'; email.autocomplete = 'email'; email.required = true; var ll = el('label', null, 'Nome da sua loja'); ll.setAttribute('for', 'entrada-premium-loja'); var loja = el('input', null, null); loja.id = 'entrada-premium-loja'; loja.name = 'store'; loja.type = 'text'; var lc = el('label', null, 'Aceito receber contato da Vitrine City'); lc.setAttribute('for', 'entrada-premium-consent'); var consent = el('input', null, null); consent.id = 'entrada-premium-consent'; consent.name = 'consent'; consent.type = 'checkbox'; consent.required = true; var lw = el('label', null, 'Seu WhatsApp'); lw.setAttribute('for', 'entrada-premium-whatsapp');
     var zap = el('input', null, null); zap.id = 'entrada-premium-whatsapp'; zap.name = 'whatsapp'; zap.type = 'tel'; zap.autocomplete = 'tel'; zap.placeholder = '(11) 99999-9999';
     var enviar = el('button', 'entrada-premium-enviar', 'Quero receber'); enviar.type = 'submit';
     var msg = el('p', 'entrada-premium-msg', 'Opcional — você pode fechar este painel e entrar na cidade sem se cadastrar.');
     msg.id = 'entrada-premium-msg'; msg.setAttribute('role', 'status');
-    cadastro.appendChild(ln); cadastro.appendChild(nome);
-    cadastro.appendChild(lw); cadastro.appendChild(zap);
+    cadastro.appendChild(ln); cadastro.appendChild(nome); cadastro.appendChild(le); cadastro.appendChild(email); cadastro.appendChild(ll); cadastro.appendChild(loja);
+    cadastro.appendChild(lw); cadastro.appendChild(zap); cadastro.appendChild(lc); cadastro.appendChild(consent);
     cadastro.appendChild(enviar); cadastro.appendChild(msg);
     cadastro.addEventListener('submit', enviarCadastro);
     painel.appendChild(cadastro);
@@ -150,21 +150,21 @@
     try { sessionStorage.setItem(VISTA_KEY, '1'); } catch (e) {}
   }
   /* PONTO DE ENVIO DO CADASTRO — endpoint de leads ja usado pela plataforma
-     (mesmo padrao JSON de POST /api/leads usado em loja-agrotecnica.html).
+     (mesmo padrao JSON de POST https://vitrinecity.onrender.com/api/leads usado em loja-agrotecnica.html).
      Se o endpoint nao responder, o cadastro e salvo em localStorage
      (chave vitrinecity-leads-pendentes) para envio posterior. */
   function enviarCadastro(ev) {
     ev.preventDefault();
     var nome = document.getElementById('entrada-premium-nome');
     var zap = document.getElementById('entrada-premium-whatsapp');
-    var msg = document.getElementById('entrada-premium-msg');
+    var msg = document.getElementById('entrada-premium-msg'); var email = document.getElementById('entrada-premium-email'); var loja = document.getElementById('entrada-premium-loja'); var consent = document.getElementById('entrada-premium-consent');
     var n = (nome.value || '').trim();
     var w = (zap.value || '').replace(/\D/g, '');
     if (n.length < 2) { msg.textContent = 'Por favor, escreva seu nome.'; nome.focus(); return; }
-    if (w.length < 8) { msg.textContent = 'Por favor, escreva um WhatsApp válido (só números, com DDD).'; zap.focus(); return; }
-    var lead = { name: n, whatsapp: zap.value.trim(), store: 'vitrine-city-entrada', source: 'entrada-premium', consent: true };
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value.trim())) { msg.textContent = 'Por favor, escreva um e-mail válido.'; email.focus(); return; } if (!consent.checked) { msg.textContent = 'Por favor, confirme o consentimento para contato.'; consent.focus(); return; } if (w.length < 8) { msg.textContent = 'Por favor, escreva um WhatsApp válido (só números, com DDD).'; zap.focus(); return; }
+    var lead = { name: n, email: email.value.trim(), whatsapp: zap.value.trim(), store: (loja && loja.value.trim()) || 'vitrine-city-entrada', source: 'entrada-premium', consent: consent.checked };
     msg.textContent = 'Enviando...';
-    fetch('/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead) })
+    fetch('https://vitrinecity.onrender.com/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead) })
       .then(function (res) { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json().catch(function () { return {}; }); })
       .then(function () { msg.textContent = 'Obrigado, ' + n + '! Você vai receber as novidades e ofertas da cidade.'; nome.value = ''; zap.value = ''; })
       .catch(function () {

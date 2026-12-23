@@ -1,8 +1,8 @@
 /* Painel-Catalogo — Vitrine City — REESTRUTURADO PARA ESCALA
    Modelo: { nome, imagem, categoria, cidade, link, oferta }
-   Fonte: GET /api/marketplace/stores (business_name/name, facade_url/logo_url/image, category/category_name/ramo/business_type, city/cidade, href/url/slug, has_offer/oferta/on_offer). Categoria vazia -> 'Outros'; cidade vazia -> 'Todas'.
+   Fonte: GET https://vitrinecity.onrender.com/api/marketplace/stores (business_name/name, facade_url/logo_url/image, category/category_name/ramo/business_type, city/cidade, href/url/slug, has_offer/oferta/on_offer). Categoria vazia -> 'Outros'; cidade vazia -> 'Todas'.
    AGROTECNICA: abre a LOJA PROPRIA externa (nunca /loja-agrotecnica.html). Ofertas com ancora #produto-<slug> quando o slug existe.
-   Fallback: 5 lojas com fachada em /assets/. Vitrine: grade ate 12 por bloco, rotacao 8 s, todas as lojas antes de repetir; ofertas no 1o bloco. Setores/cidades so com loja. Busca pelo nome. Ofertas reais Agrotecnica. Cadastro POST /api/leads. */
+   Fallback: 5 lojas com fachada em /assets/. Vitrine: grade ate 12 por bloco, rotacao 8 s, todas as lojas antes de repetir; ofertas no 1o bloco. Setores/cidades so com loja. Busca pelo nome. Ofertas reais Agrotecnica. Cadastro POST https://vitrinecity.onrender.com/api/leads. */
 (function () {
   'use strict';
   var LOJA_AGROTECNICA = 'https://muse.ai/s/loja-agrotecnica-cf6zvxnxalxr8e/KsiJ7UaM52UwRbenfrZ68kkih-k8Aw0NBhXsJ9jybks';
@@ -106,7 +106,7 @@
     OFERTAS.forEach(function (o) { var card = el('div', 'painel-oferta'); card.appendChild(el('h3', null, o.nome)); var p = el('p', null, 'Na loja Agrotécnica — '); p.appendChild(el('span', 'painel-preco', o.preco)); card.appendChild(p); var a = el('a', null, 'Ver na loja'); a.href = o.url; if (ehExterno(o.url)) { a.target = '_blank'; a.rel = 'noopener'; } card.appendChild(a); lista.appendChild(card); });
   }
   function buscarLojas(url) { return fetch(url, { headers: { Accept: 'application/json' } }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (d) { var arr = Array.isArray(d) ? d : (d.stores || d.data || []); if (!arr.length) throw new Error('sem lojas'); return arr.map(normalizarLoja); }); }
-  function carregarLojas() { buscarLojas('/api/marketplace/stores').catch(function () { return buscarLojas('/api/maps/stores'); }).then(function (lojas) { todasLojas = lojas; blocoAtual = 0; renderizarTudo(); }).catch(function () { todasLojas = LOJAS_FALLBACK.slice(); renderizarTudo(); }); }
+  function carregarLojas() { buscarLojas('https://vitrinecity.onrender.com/api/marketplace/stores').catch(function () { return buscarLojas('https://vitrinecity.onrender.com/api/maps/stores'); }).then(function (lojas) { todasLojas = lojas; blocoAtual = 0; renderizarTudo(); }).catch(function () { todasLojas = LOJAS_FALLBACK.slice(); renderizarTudo(); }); }
   function avancarBloco(dir) { var total = blocosDe(ordenarVitrine(todasLojas)).length; blocoAtual = (blocoAtual + dir + total) % total; renderizarGrade(); }
   function iniciarCarrossel() {
     var trilho = document.getElementById('painel-carrossel'); var btn = document.getElementById('painel-pausa'); if (!trilho) return;
@@ -123,13 +123,13 @@
   function iniciarCadastro() {
     var form = document.getElementById('painel-cadastro'); if (!form) return;
     form.addEventListener('submit', function (ev) {
-      ev.preventDefault(); var nome = document.getElementById('painel-nome'); var zap = document.getElementById('painel-whatsapp'); var msg = document.getElementById('painel-msg');
+      ev.preventDefault(); var nome = document.getElementById('painel-nome'); var email = document.getElementById('painel-email'); var loja = document.getElementById('painel-loja'); var consent = document.getElementById('painel-consent'); var zap = document.getElementById('painel-whatsapp'); var msg = document.getElementById('painel-msg');
       var n = (nome.value || '').trim(); var w = (zap.value || '').replace(/\D/g, '');
       if (n.length < 2) { msg.textContent = 'Por favor, escreva seu nome.'; nome.focus(); return; }
-      if (w.length < 8) { msg.textContent = 'Por favor, escreva um WhatsApp válido (só números, com DDD).'; zap.focus(); return; }
-      var lead = { name: n, whatsapp: zap.value.trim(), store: 'vitrine-city-painel', source: 'painel-catalogo', consent: true };
+      if (!email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value.trim())) { msg.textContent = 'Por favor, escreva um e-mail válido.'; if (email) email.focus(); return; } if (consent && !consent.checked) { msg.textContent = 'Por favor, confirme o consentimento para contato.'; consent.focus(); return; } if (w.length < 8) { msg.textContent = 'Por favor, escreva um WhatsApp válido (só números, com DDD).'; zap.focus(); return; }
+      var lead = { name: n, email: email.value.trim(), whatsapp: zap.value.trim(), store: (loja && loja.value.trim()) || 'vitrine-city-painel', source: 'painel-catalogo', consent: consent ? consent.checked : true };
       msg.textContent = 'Enviando...';
-      fetch('/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead) }).then(function (res) { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json().catch(function () { return {}; }); }).then(function () { msg.textContent = 'Obrigado, ' + n + '! Você vai receber as novidades e ofertas da cidade.'; nome.value = ''; zap.value = ''; }).catch(function () { try { var lista = JSON.parse(localStorage.getItem('vitrinecity-leads-pendentes') || '[]'); lista.push(Object.assign({ criadoEm: new Date().toISOString() }, lead)); localStorage.setItem('vitrinecity-leads-pendentes', JSON.stringify(lista)); } catch (e) {} msg.textContent = 'Obrigado, ' + n + '! Seu cadastro foi salvo e será enviado à cidade.'; nome.value = ''; zap.value = ''; });
+      fetch('https://vitrinecity.onrender.com/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead) }).then(function (res) { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json().catch(function () { return {}; }); }).then(function () { msg.textContent = 'Obrigado, ' + n + '! Você vai receber as novidades e ofertas da cidade.'; nome.value = ''; zap.value = ''; }).catch(function () { try { var lista = JSON.parse(localStorage.getItem('vitrinecity-leads-pendentes') || '[]'); lista.push(Object.assign({ criadoEm: new Date().toISOString() }, lead)); localStorage.setItem('vitrinecity-leads-pendentes', JSON.stringify(lista)); } catch (e) {} msg.textContent = 'Obrigado, ' + n + '! Seu cadastro foi salvo e será enviado à cidade.'; nome.value = ''; zap.value = ''; });
     });
   }
   function iniciar() { criarControles(); renderizarTudo(); renderizarOfertas(); carregarLojas(); iniciarCarrossel(); iniciarCadastro(); var fixo = document.getElementById('entrada-premium-fixo'); if (fixo) fixo.style.display = 'none'; }
