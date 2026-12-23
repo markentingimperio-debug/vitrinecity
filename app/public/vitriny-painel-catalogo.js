@@ -1,27 +1,30 @@
 /* Painel-Catalogo — Vitrine City — REESTRUTURADO PARA ESCALA
    Modelo: { nome, imagem, categoria, cidade, link, oferta }
    Fonte: GET /api/marketplace/stores (business_name/name, facade_url/logo_url/image, category/category_name/ramo/business_type, city/cidade, href/url/slug, has_offer/oferta/on_offer). Categoria vazia -> 'Outros'; cidade vazia -> 'Todas'.
+   AGROTECNICA: abre a LOJA PROPRIA externa (nunca /loja-agrotecnica.html). Ofertas com ancora #produto-<slug> quando o slug existe.
    Fallback: 5 lojas com fachada em /assets/. Vitrine: grade ate 12 por bloco, rotacao 8 s, todas as lojas antes de repetir; ofertas no 1o bloco. Setores/cidades so com loja. Busca pelo nome. Ofertas reais Agrotecnica. Cadastro POST /api/leads. */
 (function () {
   'use strict';
+  var LOJA_AGROTECNICA = 'https://muse.ai/s/loja-agrotecnica-cf6zvxnxalxr8e/KsiJ7UaM52UwRbenfrZ68kkih-k8Aw0NBhXsJ9jybks';
   var CATEGORIAS_ORDEM = ['Plantas e Jardim', 'Moda', 'Celulares', 'Comida e Bebida', 'Cursos e Digital', 'Serviços', 'Variedades', 'Outros'];
   var LOJAS_FALLBACK = [
-    { nome: 'Agrotécnica', categoria: 'Plantas e Jardim', cidade: 'Silvânia/GO', img: '/assets/fachada-agrotecnica.webp', url: '/loja-agrotecnica.html', oferta: true },
+    { nome: 'Agrotécnica', categoria: 'Plantas e Jardim', cidade: 'Silvânia/GO', img: '/assets/fachada-agrotecnica.webp', url: LOJA_AGROTECNICA, oferta: true },
     { nome: 'Café Aroma', categoria: 'Comida e Bebida', cidade: '', img: '/assets/fachada-cafe-aroma.webp', url: '/loja/cafe-aroma', oferta: false },
     { nome: 'TikTok Shop', categoria: 'Variedades', cidade: '', img: '/assets/fachada-tiktok-shop.webp', url: '/loja/tiktok-shop', oferta: true },
     { nome: 'Kiwify', categoria: 'Cursos e Digital', cidade: '', img: '/assets/fachada-kiwify.webp', url: '/loja/kiwify', oferta: false },
     { nome: 'Clicolo', categoria: 'Variedades', cidade: '', img: '/assets/fachada-clicolo.webp', url: '/loja/clicolo', oferta: false }
   ];
   var OFERTAS = [
-    { nome: 'Terra vegetal adubada — 12 kg', preco: 'R$ 27,00', url: '/loja-agrotecnica.html' },
-    { nome: 'Terra vegetal adubada — 6 kg', preco: 'R$ 17,00', url: '/loja-agrotecnica.html' },
-    { nome: 'NPK 10-10-10 — 3 kg', preco: 'R$ 13,90', url: '/loja-agrotecnica.html' },
-    { nome: 'Bicarbonato de sódio — 1 kg', preco: 'R$ 15,55', url: '/loja-agrotecnica.html' }
+    { nome: 'Terra vegetal adubada — 12 kg', preco: 'R$ 27,00', url: LOJA_AGROTECNICA + '#produto-terra-vegetal-adubada' },
+    { nome: 'Terra vegetal adubada — 6 kg', preco: 'R$ 17,00', url: LOJA_AGROTECNICA + '#produto-terra-vegetal-adubada' },
+    { nome: 'NPK 10-10-10 — 3 kg', preco: 'R$ 13,90', url: LOJA_AGROTECNICA + '#produto-npk-101010-premium' },
+    { nome: 'Bicarbonato de sódio — 1 kg', preco: 'R$ 15,55', url: LOJA_AGROTECNICA }
   ];
   var POR_BLOCO = 12, INTERVALO_MS = 8000;
   var todasLojas = LOJAS_FALLBACK.slice(), categoriaAtiva = 'Todas', cidadeAtiva = 'Todas', busca = '', blocoAtual = 0, pausado = false, timer = null;
   function el(tag, cls, texto) { var n = document.createElement(tag); if (cls) n.className = cls; if (texto != null) n.textContent = texto; return n; }
   function txt(v) { return (v == null ? '' : String(v)).trim(); }
+  function ehExterno(u) { return /^https?:\/\//.test(u || ''); }
   function normalizarCategoria(raw) {
     var c = txt(raw); if (!c) return 'Outros'; var b = c.toLowerCase();
     if (/planta|jardim|agro|horta|flor/.test(b)) return 'Plantas e Jardim';
@@ -42,7 +45,7 @@
     var categoria = normalizarCategoria(s.category || s.category_name || s.categoria || s.ramo || s.business_type);
     var cidade = txt(s.city || s.cidade || s.municipio || '');
     var oferta = s.has_offer === true || s.oferta === true || s.on_offer === true || s.em_oferta === true || /agrotecnica/i.test(nome + slug);
-    if (/agrotecnica/i.test(nome + slug)) { img = img || '/assets/fachada-agrotecnica.webp'; url = '/loja-agrotecnica.html'; categoria = 'Plantas e Jardim'; cidade = cidade || 'Silvânia/GO'; }
+    if (/agrotecnica/i.test(nome + slug)) { img = img || '/assets/fachada-agrotecnica.webp'; url = LOJA_AGROTECNICA; categoria = 'Plantas e Jardim'; cidade = cidade || 'Silvânia/GO'; }
     return { nome: nome, categoria: categoria, cidade: cidade, img: img, url: url, oferta: oferta };
   }
   function ordenarVitrine(lojas) { return lojas.slice().sort(function (a, b) { return (b.oferta - a.oferta) || a.nome.localeCompare(b.nome, 'pt-BR'); }); }
@@ -73,6 +76,7 @@
   }
   function cartaoLoja(l) {
     var a = el('a', 'painel-loja' + (l.oferta ? ' painel-loja--oferta' : '')); a.href = l.url;
+    if (ehExterno(l.url)) { a.target = '_blank'; a.rel = 'noopener'; }
     if (l.img) { var img = el('img'); img.src = l.img; img.alt = 'Fachada da loja ' + l.nome; img.loading = 'lazy'; img.decoding = 'async'; img.onerror = function () { img.style.display = 'none'; }; a.appendChild(img); }
     var nome = el('div', 'painel-loja-nome', l.nome); nome.appendChild(el('small', null, l.categoria + (l.cidade ? ' · ' + l.cidade : ''))); a.appendChild(nome);
     if (l.oferta) a.appendChild(el('span', 'painel-loja-oferta', 'Oferta'));
@@ -99,7 +103,7 @@
   function renderizarTudo() { renderizarSetores(); renderizarGrade(); }
   function renderizarOfertas() {
     var lista = document.getElementById('painel-ofertas'); if (!lista) return; lista.innerHTML = '';
-    OFERTAS.forEach(function (o) { var card = el('div', 'painel-oferta'); card.appendChild(el('h3', null, o.nome)); var p = el('p', null, 'Na loja Agrotécnica — '); p.appendChild(el('span', 'painel-preco', o.preco)); card.appendChild(p); var a = el('a', null, 'Ver na loja'); a.href = o.url; card.appendChild(a); lista.appendChild(card); });
+    OFERTAS.forEach(function (o) { var card = el('div', 'painel-oferta'); card.appendChild(el('h3', null, o.nome)); var p = el('p', null, 'Na loja Agrotécnica — '); p.appendChild(el('span', 'painel-preco', o.preco)); card.appendChild(p); var a = el('a', null, 'Ver na loja'); a.href = o.url; if (ehExterno(o.url)) { a.target = '_blank'; a.rel = 'noopener'; } card.appendChild(a); lista.appendChild(card); });
   }
   function buscarLojas(url) { return fetch(url, { headers: { Accept: 'application/json' } }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (d) { var arr = Array.isArray(d) ? d : (d.stores || d.data || []); if (!arr.length) throw new Error('sem lojas'); return arr.map(normalizarLoja); }); }
   function carregarLojas() { buscarLojas('/api/marketplace/stores').catch(function () { return buscarLojas('/api/maps/stores'); }).then(function (lojas) { todasLojas = lojas; blocoAtual = 0; renderizarTudo(); }).catch(function () { todasLojas = LOJAS_FALLBACK.slice(); renderizarTudo(); }); }
