@@ -1,13 +1,72 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta http-equiv="refresh" content="0; url=/multiverso?city=vitrine-city" />
-    <title>Vitrine City</title>
-    <script>window.location.replace("/multiverso?city=vitrine-city");</script>
-  </head>
-  <body>
-    <p><a href="/multiverso?city=vitrine-city">Entrar na cidade</a></p>
-  </body>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Vitrine City — as lojas da cidade num só painel. Toque numa logo para entrar direto na loja." />
+<title>Vitrine City — Lojas da cidade</title>
+<link rel="stylesheet" href="/vitriny-painel-catalogo.css" />
+<link rel="stylesheet" href="/vitriny-entrada-premium.css" />
+<style>.entrada-premium-fixo{display:none!important}</style>
+<script src="/vitriny-painel-catalogo.js" defer></script>
+<script src="/vitriny-entrada-premium.js" defer></script>
+</head>
+<body class="painel-catalogo">
+<header class="painel-topo">
+<h1>Vitrine <span>City</span></h1>
+<p>As lojas da cidade, num só painel. Toque numa logo para entrar direto na loja — sem precisar andar pela cidade.</p>
+</header>
+<main>
+<section aria-label="O que você procura">
+<h2 class="painel-secao">O que você procura hoje?</h2>
+<div class="painel-intencoes">
+<a class="painel-botao" href="/loja-agrotecnica.html">🌱 Plantas e jardim<small>Agrotecnica — terra, adubo e jardim</small></a>
+<a class="painel-botao" href="/loja/store1/loja-sertaneja">👗 Roupas e moda<small>Sertaneja Moda Country</small></a>
+<a class="painel-botao" href="/loja">📱 Celulares e eletrônicos<small>Ver as lojas da cidade</small></a>
+<a class="painel-botao" href="/centro-educacional.html">🎓 Cursos e produtos digitais<small>Centro Educacional VitrineCity</small></a>
+<a class="painel-botao" href="/loja">🚶 Só passear<small>Ver todas as lojas da cidade</small></a>
+</div>
+</section>
+<section id="lojas" aria-label="Lojas da cidade">
+<h2 class="painel-secao">Lojas da cidade — toque para entrar</h2>
+<div id="painel-carrossel" class="painel-carrossel" aria-live="polite"></div>
+<div class="painel-controles">
+<button type="button" id="painel-anterior">← Anterior</button>
+<button type="button" id="painel-pausa">⏸ Pausar rotação</button>
+<button type="button" id="painel-proximo">Próxima →</button>
+</div>
+</section>
+<section id="ofertas-do-dia" aria-label="Ofertas do dia">
+<h2 class="painel-secao">Ofertas do dia — Agrotecnica</h2>
+<div id="painel-ofertas" class="painel-ofertas"></div>
+</section>
+<section aria-label="Lugares da cidade">
+<h2 class="painel-secao">Lugares da cidade</h2>
+<div class="painel-intencoes">
+<a class="painel-botao" href="/loja-agrotecnica.html">🌱 Agrotecnica — Entrar<small>Plantas e jardim</small></a>
+<a class="painel-botao" href="/loja/store1/loja-sertaneja">👗 Sertaneja Moda Country — Entrar<small>Roupas e moda</small></a>
+<a class="painel-botao" href="/centro-educacional.html">🎓 Centro Educacional VitrineCity — Entrar<small>Cursos e produtos digitais</small></a>
+<a class="painel-botao" href="/cidade/avenida-premium">🛣️ Avenida Premium — Entrar<small>Passear pela avenida da cidade</small></a>
+<a class="painel-botao" href="/loja">🏬 Todas as lojas da cidade — Entrar<small>Ver a lista completa de lojas</small></a>
+</div>
+</section>
+<section aria-label="Receber novidades">
+<form id="painel-cadastro" class="painel-cadastro">
+<h2 class="painel-secao">Quer receber as novidades e ofertas da cidade?</h2>
+<label for="painel-nome">Seu nome</label>
+<input id="painel-nome" name="name" type="text" autocomplete="name" placeholder="Seu nome" />
+<label for="painel-whatsapp">Seu WhatsApp</label>
+<input id="painel-whatsapp" name="whatsapp" type="tel" autocomplete="tel" placeholder="(62) 99100-0853" />
+<button type="submit">Quero receber</button>
+<p id="painel-msg" class="painel-msg" role="status">Opcional — você pode navegar pela cidade sem se cadastrar.</p>
+</form>
+</section>
+</main>
+<nav class="painel-rodape" aria-label="Navegação da cidade">
+<a href="#lojas"><span>🏬</span>Lojas</a>
+<a href="#ofertas-do-dia"><span>🏷️</span>Ofertas</a>
+<a href="/multiverso?city=vitrine-city"><span>🌆</span>Passear na cidade 3D</a>
+<a href="https://wa.me/5562991000853"><span>💬</span>WhatsApp</a>
+</nav>
+</body>
 </html>
