@@ -14,7 +14,7 @@
   /* Lugares reais da cidade (rotas ja expostas pela plataforma). */
   var LOJA_AGROTECNICA = 'https://muse.ai/s/loja-agrotecnica-cf6zvxnxalxr8e/KsiJ7UaM52UwRbenfrZ68kkih-k8Aw0NBhXsJ9jybks';var LUGARES = [
     { nome: 'Agrotecnica', desc: 'Plantas e jardim', url: LOJA_AGROTECNICA },
-    { nome: 'Sertaneja Moda Country', desc: 'Roupas e moda', url: '/loja/' },
+    { nome: 'Sertaneja Moda Country', desc: 'Roupas e moda', url: '/loja' },
     { nome: 'Centro Educacional VitrineCity', desc: 'Cursos e produtos digitais', url: '/centro-educacional.html' },
     { nome: 'Avenida Premium', desc: 'Passear pela avenida da cidade', url: '/cidade' },
     { nome: 'Todas as lojas da cidade', desc: 'Ver a lista completa de lojas', url: '/loja' }
