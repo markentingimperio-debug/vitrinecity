@@ -41,3 +41,22 @@ body.painel-catalogo{margin:0;background:#05080f;color:#fff;font-family:system-u
 .painel-rodape a:hover,.painel-rodape a:focus-visible{background:#d4a017;color:#111;outline:3px solid #fff}
 @media (min-width:720px){.painel-topo h1{font-size:44px}.painel-loja{flex-basis:420px}.painel-intencoes,.painel-ofertas{grid-template-columns:1fr 1fr}.painel-rodape{max-width:720px;margin:0 auto;left:0;right:0}
 }
+/* Grade em blocos, busca, setores e cidades — reestruturacao para escala */
+.painel-busca{width:calc(100% - 36px);margin:18px 18px 0;min-height:60px;padding:12px 16px;border-radius:12px;border:2px solid #94a3b8;background:#fff;color:#111;font-size:21px}
+.painel-setores,.painel-cidades{display:flex;flex-wrap:wrap;gap:10px;padding:14px 18px 0}
+.painel-setor,.painel-cidade{min-height:56px;padding:12px 18px;border-radius:28px;border:2px solid #fcd34d;background:#1e293b;color:#fff;font-size:19px;font-weight:700;cursor:pointer}
+.painel-cidade{border-color:#94a3b8}
+.painel-setor--ativo,.painel-cidade--ativo{background:#fcd34d;color:#111}
+.painel-voltar{margin:14px 18px 0;min-height:56px;padding:12px 20px;border-radius:12px;border:2px solid #fff;background:#1e293b;color:#fff;font-size:20px;font-weight:700;cursor:pointer}
+.painel-contador{padding:10px 18px 0;font-size:18px;color:#cbd5e1;margin:0}
+.painel-carrossel.painel-grade{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;overflow:visible;scroll-snap-type:none;padding:14px 18px 18px}
+.painel-grade .painel-loja{flex:none;max-width:none;scroll-snap-align:none}
+.painel-grade .painel-loja img{height:110px}
+.painel-grade .painel-loja-nome{padding:10px;font-size:18px}
+.painel-grade .painel-loja-nome small{font-size:15px}
+.painel-grade .painel-loja-entrar{margin:0 10px 10px;padding:10px;font-size:17px}
+.painel-loja-oferta{display:inline-block;margin:0 10px 10px;padding:6px 12px;border-radius:20px;background:#fcd34d;color:#111;font-size:17px;font-weight:800}
+.painel-grade--rolavel{max-height:72vh;overflow-y:auto}
+.painel-vazio{grid-column:1/-1;font-size:20px;color:#e2e8f0}
+@media(min-width:720px){.painel-carrossel.painel-grade{grid-template-columns:repeat(4,1fr)}.painel-grade .painel-loja img{height:150px}.painel-ofertas{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.painel-carrossel.painel-grade{grid-template-columns:repeat(6,1fr)}}
