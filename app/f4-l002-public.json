@@ -1,0 +1,211 @@
+{
+  "lote": "L002",
+  "origem": "Listagem de 9 lojas fornecida pelo solicitante com autorização explícita de publicação; sem verificação externa adicional.",
+  "lojas": [
+    {
+      "numero_listagem": 1,
+      "id_loja": "VC-F4-L002-001",
+      "slug": "agua-da-mare-praia-e-importados-silvania-go",
+      "nome": "Água da Maré Praia e Importados",
+      "categoria": "moda feminina",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. Vinte e Quatro de Outubro",
+      "coordenadas": {
+        "latitude": -16.660416,
+        "longitude": -48.60857,
+        "texto_original": "-16.660416, -48.608570"
+      },
+      "place_id": "495393316916279",
+      "email_publico": null,
+      "texto_publicacao": "A Água da Maré Praia e Importados integra o segmento de moda feminina em Silvânia (GO).\nA referência de localização é a R. Vinte e Quatro de Outubro, e o perfil informado é @agua.damare no Instagram.\nConsulte a ficha da loja na Vitrine City.",
+      "canais_publicacao": [
+        {
+          "tipo": "instagram",
+          "valor": "@agua.damare",
+          "url_fonte": null,
+          "status_verificacao": "CANAL_PUBLICO_FORNECIDO_PELO_SOLICITANTE"
+        }
+      ],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 2,
+      "id_loja": "VC-F4-L002-002",
+      "slug": "mon-cherry-oficial-silvania-go",
+      "nome": "Mon Cherry Oficial",
+      "categoria": "moda feminina",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. Vinte e Quatro de Outubro, 76 – Qd. 23",
+      "coordenadas": {
+        "latitude": -16.659655,
+        "longitude": -48.607825,
+        "texto_original": "-16.659655, -48.607825"
+      },
+      "place_id": "1453447196480433",
+      "email_publico": null,
+      "texto_publicacao": "Quem pesquisa moda feminina em Silvânia (GO) encontra a Mon Cherry Oficial no diretório.\nPara localizar a loja, consulte o ponto informado na R. Vinte e Quatro de Outubro, 76 – Qd. 23.\nConfira sua página na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 3,
+      "id_loja": "VC-F4-L002-003",
+      "slug": "fribom-pizzas-e-sorvetes-silvania-go",
+      "nome": "Fribom Pizzas e Sorvetes",
+      "categoria": "pizzaria",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. Sen. Canedo, 96",
+      "coordenadas": {
+        "latitude": -16.659319,
+        "longitude": -48.60793,
+        "texto_original": "-16.659319, -48.607930"
+      },
+      "place_id": "1160744555599124",
+      "email_publico": null,
+      "texto_publicacao": "Fribom Pizzas e Sorvetes está cadastrada na categoria pizzaria em Silvânia (GO).\nO ponto de localização informado fica na R. Sen. Canedo, 96.\nVeja a referência pública da Fribom na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 4,
+      "id_loja": "VC-F4-L002-004",
+      "slug": "kasabella-materiais-para-construcao-silvania-go",
+      "nome": "Kasabella Materiais para Construção",
+      "categoria": "material de construção",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. do Comércio, Qd. 01 – Lt. 20",
+      "coordenadas": {
+        "latitude": -16.679667,
+        "longitude": -48.619288,
+        "texto_original": "-16.679667, -48.619288"
+      },
+      "place_id": "4068316233484451",
+      "email_publico": null,
+      "texto_publicacao": "Material de construção é o ramo da Kasabella em Silvânia (GO).\nA listagem indica o ponto da R. do Comércio, Qd. 01 – Lt. 20.\nEncontre os dados de localização da Kasabella na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 5,
+      "id_loja": "VC-F4-L002-005",
+      "slug": "guaia-agronegocios-silvania-go",
+      "nome": "Guaiá Agronegócios",
+      "categoria": "agropecuária / plantas e jardim",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco, 916, Sala 03",
+      "coordenadas": {
+        "latitude": -16.667162,
+        "longitude": -48.612897,
+        "texto_original": "-16.667162, -48.612897"
+      },
+      "place_id": "984258926922483",
+      "email_publico": null,
+      "texto_publicacao": "Entre as referências de agropecuária, plantas e jardim em Silvânia (GO) está a Guaiá Agronegócios.\nSua localização informada é a Av. Dom Bosco, 916, Sala 03.\nAcesse a ficha da Guaiá na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 6,
+      "id_loja": "VC-F4-L002-006",
+      "slug": "rw-calcados-silvania-go",
+      "nome": "RW Calçados",
+      "categoria": "calçados",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": null,
+      "coordenadas": {
+        "latitude": -16.673559,
+        "longitude": -48.612952,
+        "texto_original": "-16.673559, -48.612952"
+      },
+      "place_id": "996233582552994",
+      "email_publico": null,
+      "texto_publicacao": "A RW Calçados faz parte da categoria de calçados em Silvânia (GO).\nA referência pública disponível é o ponto de localização registrado pelas coordenadas na ficha.\nConheça sua página na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 7,
+      "id_loja": "VC-F4-L002-007",
+      "slug": "viveiro-e-floricultura-flor-do-cerrado-silvania-go",
+      "nome": "Viveiro e Floricultura Flor do Cerrado",
+      "categoria": "floricultura",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Dom Bosco",
+      "coordenadas": {
+        "latitude": -16.666824,
+        "longitude": -48.612783,
+        "texto_original": "-16.666824, -48.612783"
+      },
+      "place_id": "854641028995024",
+      "email_publico": null,
+      "texto_publicacao": "No ramo de floricultura, Silvânia (GO) conta com a referência cadastrada do Viveiro e Floricultura Flor do Cerrado.\nA listagem apresenta o ponto da Av. Dom Bosco.\nExplore a página da floricultura no diretório Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 8,
+      "id_loja": "VC-F4-L002-008",
+      "slug": "auto-mecanica-garagem-364-silvania-go",
+      "nome": "Auto Mecânica Garagem 364",
+      "categoria": "oficina mecânica",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "R. Dez, 364",
+      "coordenadas": {
+        "latitude": -16.665506,
+        "longitude": -48.613397,
+        "texto_original": "-16.665506, -48.613397"
+      },
+      "place_id": "2141250939653178",
+      "email_publico": null,
+      "texto_publicacao": "Em Silvânia (GO), a Auto Mecânica Garagem 364 está listada como oficina mecânica.\nO ponto informado para encontrar a oficina é a R. Dez, 364.\nConsulte a referência da Garagem 364 na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    },
+    {
+      "numero_listagem": 9,
+      "id_loja": "VC-F4-L002-009",
+      "slug": "avenida-online-silvania-go",
+      "nome": "Avenida Online",
+      "categoria": "eletrônicos",
+      "cidade": "Silvânia",
+      "uf": "GO",
+      "bairro": null,
+      "endereco": "Av. Mario Ferreira, 54",
+      "coordenadas": {
+        "latitude": -16.657687,
+        "longitude": -48.60577,
+        "texto_original": "-16.657687, -48.605770"
+      },
+      "place_id": "808250213673488",
+      "email_publico": null,
+      "texto_publicacao": "Avenida Online é uma referência do ramo de eletrônicos cadastrada em Silvânia (GO).\nPara localizar o estabelecimento, veja o ponto informado na Av. Mario Ferreira, 54.\nConfira sua ficha na Vitrine City.",
+      "canais_publicacao": [],
+      "loja_digital": false,
+      "referencia_geral": null
+    }
+  ]
+}
