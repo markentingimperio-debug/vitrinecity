@@ -168,3 +168,27 @@ Resultado da leva: 60 conferidas — 12 OK, 21 TROCADA, 27 GENÉRICA.
 - PLANTAS DE CASA 151–180: 3 OK, 8 TROCADA, 19 GENÉRICA.
 
 Total geral (1–180 de cada): 360 conferidas — 61 OK, 123 TROCADA, 176 GENÉRICA.
+
+## Sétima leva — JARDINAGEM 181–210 e PLANTAS DE CASA 181–198 (fim da categoria)
+
+Resultado da leva: 48 conferidas — 12 OK, 17 TROCADA, 19 GENÉRICA.
+- JARDINAGEM 181–210: 9 OK, 14 TROCADA, 7 GENÉRICA.
+- PLANTAS DE CASA 181–198: 3 OK, 3 TROCADA, 12 GENÉRICA. Categoria fechada: 198 páginas conferidas.
+
+Total geral até aqui: 408 conferidas — 73 OK, 140 TROCADA, 195 GENÉRICA.
+Obs.: o índice de JARDINAGEM tem 271 páginas (não 261); faltam 211–271.
+
+## Oitava leva — JARDINAGEM 211–240
+
+Resultado: 30 conferidas — 8 OK, 14 TROCADA, 8 GENÉRICA.
+Total geral até aqui: 438 conferidas — 81 OK, 154 TROCADA, 203 GENÉRICA. Faltam JARDINAGEM 241–271.
+
+## Nona leva — JARDINAGEM 211–240 e 241–271 (fim da categoria)
+
+- 211–240: 30 conferidas — 8 OK, 14 TROCADA, 8 GENÉRICA.
+- 241–271: 31 conferidas — 9 OK, 17 TROCADA, 5 GENÉRICA.
+
+## FECHAMENTO — JARDINAGEM (271) + PLANTAS DE CASA (198)
+
+**469 páginas conferidas — 90 OK, 171 TROCADA, 208 GENÉRICA.**
+Ou seja: só cerca de 1 em cada 5 fotos principais mostra de fato o tema do título.
