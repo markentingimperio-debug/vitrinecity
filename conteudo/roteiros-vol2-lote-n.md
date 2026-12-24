@@ -1,0 +1,21 @@
+# Roteiros de vídeo vol. 2 — Lote N (ChatGPT, 2026-12-23)
+QC do Ludo: APROVADOS 6/6. Origem: conversa "Roteiros de vídeo curto" (chatgpt.com). NÃO vão ao Bambu — são roteiros de vídeo, fila de produção.
+NOTA DE PRODUÇÃO (roteiro 3): a narração cita 1 ovo na massa; a receita oficial da página (Lote K, panqueca de carne moída) usa 2 ovos. Ao produzir, alinhar a narração à receita da página (2 ovos).
+
+1. PLANTAS — "Montando um vaso de suculentas em 60 segundos" (processo, narração só abertura/fechamento)
+Gancho: "Vamos montar um vasinho de suculentas?" Abertura: "Separe suas mudas e venha montar este vaso comigo." Meio: sons do processo (substrato caindo, mãos ajeitando, pedrinhas) + legendas grandes ("substrato", "ajeite as mudas", "complete com pedrinhas", "vaso pronto"). Fechamento: "Pronto! Para aprender mais sobre rega, luz e outros cuidados, conheça o guia de suculentas da Vitrine City." Cenas: mudas/vaso/substrato na mesa → substrato no vaso → acomodar mudas → pedrinhas → vaso pronto perto da janela. CTA: "Gostou? Visite a Vitrine City e confira o guia completo de suculentas." (página gêmea: guia de suculentas, Lote G)
+
+2. PREDADORES — "390 km/h: o mergulho do falcão-peregrino"
+Gancho: "Um falcão a quase 390 quilômetros por hora!" Narração: mergulho com asas fechadas; registros acima de 320 km/h; um dos mais conhecidos chegou perto de 390 km/h, em condições específicas — não significa que todo falcão atinja isso; visão apurada, captura aves em pleno ar, ajuste das asas na descida. Cenas: falcão em voo (legenda "Registro de mergulho: perto de 390 km/h") → ganhando altura → mergulho real identificado como ilustrativo se não for o registro famoso → animação simples das asas → ave pousada. CTA: curtir e acompanhar o canal Predadores.
+
+3. RECEITAS — "A panqueca mais fácil do mundo"
+Gancho: "Vamos fazer uma panqueca simples e gostosa?" Narração: massa (1 xícara de leite, 1 de farinha, ovos [ver nota: usar 2], 1 colher de óleo, pitada de sal), frigideira untada, discos finos dourados dos dois lados; recheio de carne moída refogada com cebola, alho e tomate; enrolar, cobrir com molho (e queijo ralado se gostar), forno até aquecer/derreter. Cenas: ingredientes → massa na frigideira → refogado → enrolando e cobrindo → travessa servida. CTA: receita completa na Vitrine City (página gêmea: Lote K, receita 6).
+
+4. MARIA — "O peixe que escapou três vezes no mesmo dia" (causo, pesque-pague)
+Gancho: "Esse peixe escapou três vezes da Maria!" Narração: causo de pescador declarado; Maria no pesque-pague, boia afunda e escapa; segunda vez a linha estica, todos olham, escapa na beira; terceira vez traz com puçá; pescador pergunta como ela sabe que era o mesmo peixe; Maria: "Ora, porque foi ele mesmo que me contou!" Cenas: chegada ao pesque-pague → boia afundando → pescadores olhando → puçá → conversa final. CTA: contar um causo nos comentários e compartilhar.
+
+5. FÉ — "Oração da manhã para começar o dia em paz (ouça até o fim)"
+Gancho: "Comece o dia com esta oração." Texto integral no relatório da conversa (oração serena de agradecimento e entrega do dia, pedidos por quem acordou triste/doente/sozinho, fecha "Em nome do Pai, do Filho e do Espírito Santo. Amém."). Sem promessa, sem doação. Cenas: luz da manhã na janela → café e Bíblia/terço → mãos em oração com legendas grandes → família/natureza → céu da manhã com "Amém". CTA: compartilhar com alguém querido e acompanhar o canal. (página gêmea: guia de oração da manhã, Lote J2)
+
+6. VITRINE PLAY — "30 dias: planta COM adubo × planta SEM adubo" (experimento, sem resultado inventado)
+Gancho: "Duas plantas, trinta dias: qual será a diferença?" Narração: duas mudas da mesma espécie e tamanho parecido, vasos e substrato iguais, mesmo ambiente e cuidados; diferença única: uma recebe adubo conforme o rótulo, a outra não; registro inicial (altura, fotos); episódios semanais (folhas novas, cores, crescimento); dia 30 lado a lado — "pode haver diferença, ou as mudanças podem ser pequenas". Cenas: mudas lado a lado ("COM adubo"/"SEM adubo") → medição inicial → aplicação num vaso só → rega/posição iguais → calendário dias 7/14/21/30. CTA: palpite nos comentários e acompanhar toda semana. (Série nova: exige produção real de 30 dias antes do episódio final.)
