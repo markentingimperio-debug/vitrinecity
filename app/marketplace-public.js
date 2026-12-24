@@ -33,7 +33,7 @@ function videoPresentation(value, origin) {
   return {kind:'link',url};
 }
 
-export function publicStorePath(store) {
+export function publicStorePath(store) {  if (store?.order_reference === 'official_agrotecnica') return '/loja-agrotecnica.html';
   return `/loja/${encodeURIComponent(String(store?.order_reference || ''))}/${marketplaceSlug(store?.business_name)}`;
 }
 
