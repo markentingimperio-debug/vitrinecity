@@ -1,23 +1,13 @@
 # Tarefa — Fotos do banco de imagens geradas pelo ChatGPT (linha de produção Vitrine City)
 
-## Contexto
-O ChatGPT (no Chrome deste PC) gerou 12 fotos para os artigos do site vitrinecity.com e baixou para a pasta Downloads com os nomes foto-pool-01.jpg até foto-pool-12.jpg. Sua missão é conferir e subir essas fotos no repositório.
+## Situação (atualizada pelo Ludo, 24/12 11:14)
+As 12 fotos JÁ foram geradas pelo ChatGPT e conferidas pelo Ludo (todas horizontais, 1672x941, sem texto nem marca d'água). A ferramenta de envio do Ludo pro GitHub só aceita arquivos de texto — imagem binária só entra no repositório pelo git local deste PC. Por isso a sua parte é baixar e subir.
+
+Conversa do ChatGPT com as 12 imagens: https://chatgpt.com/c/6b2d2314-dd3c-83e8-a4b5-3140e7f34a5d
 
 ## O que fazer
-1. Localize os arquivos foto-pool-01.jpg ... foto-pool-12.jpg na pasta Downloads deste PC. Se algum faltar, anote qual no resultado (não invente substituto).
-2. Abra cada foto e confira: abre sem erro, está na horizontal, sem texto, sem logotipo e sem marca d'água visível. Anote qualquer problema por número.
-3. Copie as fotos aprovadas para a pasta equipe/fotos-pool/ do repositório vitrinecity, renomeando assim:
-   - foto-pool-01.jpg -> biblia-amanhecer.jpg
-   - foto-pool-02.jpg -> maos-oracao-biblia.jpg
-   - foto-pool-03.jpg -> vela-biblia-noite.jpg
-   - foto-pool-04.jpg -> amanhecer-campo.jpg
-   - foto-pool-05.jpg -> brigadeiros.jpg
-   - foto-pool-06.jpg -> pao-de-queijo.jpg
-   - foto-pool-07.jpg -> prato-brasileiro.jpg
-   - foto-pool-08.jpg -> feijao-preto-panela.jpg
-   - foto-pool-09.jpg -> composteira.jpg
-   - foto-pool-10.jpg -> composto-nas-maos.jpg
-   - foto-pool-11.jpg -> air-fryer-e-forninho.jpg
-   - foto-pool-12.jpg -> mop-giratorio.jpg
-4. Faça commit e push na branch main.
-5. Escreva o resultado em comando/antigravity/results/2026-12-24-fotos-pool-gpt.md com: lista das 12 fotos (nome novo, dimensões em pixels, tamanho do arquivo, OK ou problema) e o hash do commit.
+1. Abra a conversa acima no Chrome deste PC (conta do Ricardo) e baixe as 12 imagens, NA ORDEM em que aparecem na conversa.
+2. Converta cada uma para JPG com no máximo 1200 px de largura (qualidade ~80) e salve na pasta app/public/img/pool/ do repositório vitrinecity, com estes nomes, na ordem:
+   1ª biblia-amanhecer.jpg | 2ª maos-oracao-biblia.jpg | 3ª vela-biblia-noite.jpg | 4ª amanhecer-campo.jpg | 5ª brigadeiros.jpg | 6ª pao-de-queijo.jpg | 7ª prato-brasileiro.jpg | 8ª feijao-preto-panela.jpg | 9ª composteira.jpg | 10ª composto-nas-maos.jpg | 11ª air-fryer-e-forninho.jpg | 12ª mop-giratorio.jpg
+3. Faça commit e push na branch main.
+4. Escreva o resultado em comando/antigravity/results/2026-12-24-fotos-pool-gpt.md com: lista das 12 (nome, dimensões, tamanho) e o hash do commit.
