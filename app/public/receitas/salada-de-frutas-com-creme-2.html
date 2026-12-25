@@ -10,7 +10,7 @@ main{max-width:1060px;margin:0 auto;padding:26px 20px 60px}
 .crumbs{font-size:.95rem;color:#47617e;margin-bottom:14px}.crumbs a{color:#1768e6;text-decoration:none}
 h1{font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.2;color:#0b2860;margin:.2em 0 .5em}
 .card{background:#fff;border:1px solid #e0ebf7;border-radius:18px;padding:28px;box-shadow:0 2px 10px rgba(11,40,96,.05)}
-figure{margin:0 0 22px}figure img{width:100%;height:auto;border-radius:14px;display:block}
+figure{margin:0 0 22px}figure img{width:100%;height:auto;max-height:460px;object-fit:cover;object-position:center;border-radius:14px;display:block}
 figcaption{font-size:.85rem;color:#5b7290;margin-top:8px}figcaption a{color:#5b7290}
 article p{margin:0 0 1em}article ul,article ol{margin:0 0 1em;padding-left:1.4em}article li{margin:.35em 0}
 article h2{color:#0b2860;font-size:1.45rem;line-height:1.3;margin:1.2em 0 .5em}article h3{color:#0b2860;font-size:1.2rem;margin:1.1em 0 .4em}
@@ -24,7 +24,14 @@ article h2{color:#0b2860;font-size:1.45rem;line-height:1.3;margin:1.2em 0 .5em}a
 footer{background:#0b2860;color:#dbeafe;margin-top:10px}footer .inner{max-width:1060px;margin:auto;padding:26px 20px;text-align:center}
 footer a{color:#ffc628;text-decoration:none;font-weight:700;margin:0 10px}
 .kicker{display:inline-block;background:#ffc628;color:#0b2860;font-weight:800;border-radius:999px;padding:4px 14px;font-size:.9rem;margin-bottom:10px}
-@media(max-width:560px){body{font-size:18px}.card{padding:20px}}</style></head>
+.body-links{background:#f4f8ff;border:1px solid #cfe0f5;border-left:5px solid #1768e6;border-radius:12px;padding:16px 20px;margin:24px 0 6px}
+.body-links h2{margin:0 0 10px;font-size:1.15rem;color:#0b2860}
+.body-links ul{margin:0 0 10px;padding-left:1.3em}
+.body-links li{margin:.35em 0}
+.body-links a{color:#0f4db8;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.body-links a:focus-visible{outline:3px solid #ffc628;outline-offset:2px;border-radius:4px}
+.body-links .sec-link{margin:0;font-size:.98rem}
+@media(max-width:560px){body{font-size:18px}.card{padding:20px}figure img{max-height:320px}}</style></head>
 <body><header><div class="inner"><a class="brand" href="/">Vitrine <span>City</span></a><nav><a href="/loja">Lojas</a><a href="/receitas/">Receitas</a></nav></div></header>
 <main><nav class="crumbs"><a href="/">Início</a> › <a href="/receitas/">Receitas</a> › Salada de frutas com creme</nav>
 <span class="kicker">Receitas</span><h1>Salada de frutas com creme</h1>
@@ -32,5 +39,6 @@ footer a{color:#ffc628;text-decoration:none;font-weight:700;margin:0 10px}
 <p>Premissa: sobremesa colorida e refrescante, com creme simples de iogurte. Tempo: 25 min.</p>
 <p>Ingredientes: 1 maçã; 1 banana; 1 mamão pequeno; 1 laranja; 1 xícara de uvas sem sementes; suco de ½ limão; 1 pote de iogurte natural pasteurizado (~170 g); 2 colheres (sopa) de leite condensado, ou a gosto.</p>
 <p>Preparo: 1) ⭐ <strong>lavar e higienizar todas as frutas, inclusive mamão, banana e laranja, que serão descascados — utensílios limpos</strong>; 2) descascar e cortar mamão, banana e laranja em pedaços; cortar maçã e uvas; 3) frutas misturadas em tigela limpa, com o suco de limão; 4) em outro recipiente, iogurte e leite condensado misturados; 5) creme sobre as frutas ou tudo misturado; manter na geladeira até servir. Dica: banana cortada mais perto da hora de servir, pra manter melhor a aparência; sobra tampada na geladeira.</p>
+<nav class="body-links" aria-label="Leia também em Receitas"><h2>Leia também em Receitas</h2><ul><li><a href="/receitas/canjica-cremosa.html">Canjica cremosa</a></li><li><a href="/receitas/torta-de-limao-com-massa-de-biscoito.html">Torta de limão com massa de biscoito</a></li><li><a href="/receitas/frango-xadrez-simples.html">Frango xadrez simples</a></li></ul><p class="sec-link">Veja todos os conteúdos em <a href="/receitas/">Receitas</a>.</p></nav>
 </article><section class="related"><h2>Mais de Receitas</h2><div class="grid"><a class="rel-card" href="/receitas/canjica-cremosa.html"><img src="https://images.pexels.com/photos/19781592/pexels-photo-19781592/free-photo-of-legumes-vegetais-tomates-mesa-de-madeira.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Vista de cima de pratos tradicionais brasileiros com arroz, feijão, carne e salada fresca" loading="lazy"><b>Canjica cremosa</b></a><a class="rel-card" href="/receitas/torta-de-limao-com-massa-de-biscoito.html"><img src="https://images.pexels.com/photos/31542412/pexels-photo-31542412/free-photo-of-frutas-2.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Torta de frutas colorida com morangos, maçãs, uvas, ameixas e manga sobre uma mesa vermelha." loading="lazy"><b>Torta de limão com massa de biscoito</b></a><a class="rel-card" href="/receitas/frango-xadrez-simples.html"><img src="https://images.pexels.com/photos/14716236/pexels-photo-14716236.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Delicioso frango grelhado servido com batatas fritas e salada fresca em um prato branco" loading="lazy"><b>Frango xadrez simples</b></a><a class="rel-card" href="/receitas/lasanha-de-berinjela.html"><img src="https://images.pexels.com/photos/31235407/pexels-photo-31235407/free-photo-of-deliciosa-massas-de-frutos-do-mar-com-molho-cremoso-de-cogumelos.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Prato de massa italiana servido em tigela" loading="lazy"><b>Lasanha de berinjela</b></a><a class="rel-card" href="/receitas/bolo-de-milho-verde.html"><img src="https://images.pexels.com/photos/18831578/pexels-photo-18831578/free-photo-of-comida-alimento-refeicao-doce.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Close-up de um bolo bundt de limão polvilhado com açúcar de confeiteiro" loading="lazy"><b>Bolo de milho verde</b></a><a class="rel-card" href="/receitas/moqueca-de-peixe-simples.html"><img src="https://images.pexels.com/photos/8352777/pexels-photo-8352777.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Peixe grelhado ou assado na brasa" loading="lazy"><b>Moqueca de peixe simples</b></a></div></section>
 </main><footer><div class="inner"><p><a href="/">Vitrine City</a> · <a href="/loja">Ver lojas</a> · <a href="/receitas/">Mais de Receitas</a></p><p>© 2026 Vitrine City — conteúdo informativo, sem promessas de resultado.</p></div></footer></body></html>

@@ -10,7 +10,7 @@ main{max-width:1060px;margin:0 auto;padding:26px 20px 60px}
 .crumbs{font-size:.95rem;color:#47617e;margin-bottom:14px}.crumbs a{color:#1768e6;text-decoration:none}
 h1{font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.2;color:#0b2860;margin:.2em 0 .5em}
 .card{background:#fff;border:1px solid #e0ebf7;border-radius:18px;padding:28px;box-shadow:0 2px 10px rgba(11,40,96,.05)}
-figure{margin:0 0 22px}figure img{width:100%;height:auto;border-radius:14px;display:block}
+figure{margin:0 0 22px}figure img{width:100%;height:auto;max-height:460px;object-fit:cover;object-position:center;border-radius:14px;display:block}
 figcaption{font-size:.85rem;color:#5b7290;margin-top:8px}figcaption a{color:#5b7290}
 article p{margin:0 0 1em}article ul,article ol{margin:0 0 1em;padding-left:1.4em}article li{margin:.35em 0}
 article h2{color:#0b2860;font-size:1.45rem;line-height:1.3;margin:1.2em 0 .5em}article h3{color:#0b2860;font-size:1.2rem;margin:1.1em 0 .4em}
@@ -24,7 +24,14 @@ article h2{color:#0b2860;font-size:1.45rem;line-height:1.3;margin:1.2em 0 .5em}a
 footer{background:#0b2860;color:#dbeafe;margin-top:10px}footer .inner{max-width:1060px;margin:auto;padding:26px 20px;text-align:center}
 footer a{color:#ffc628;text-decoration:none;font-weight:700;margin:0 10px}
 .kicker{display:inline-block;background:#ffc628;color:#0b2860;font-weight:800;border-radius:999px;padding:4px 14px;font-size:.9rem;margin-bottom:10px}
-@media(max-width:560px){body{font-size:18px}.card{padding:20px}}</style></head>
+.body-links{background:#f4f8ff;border:1px solid #cfe0f5;border-left:5px solid #1768e6;border-radius:12px;padding:16px 20px;margin:24px 0 6px}
+.body-links h2{margin:0 0 10px;font-size:1.15rem;color:#0b2860}
+.body-links ul{margin:0 0 10px;padding-left:1.3em}
+.body-links li{margin:.35em 0}
+.body-links a{color:#0f4db8;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.body-links a:focus-visible{outline:3px solid #ffc628;outline-offset:2px;border-radius:4px}
+.body-links .sec-link{margin:0;font-size:.98rem}
+@media(max-width:560px){body{font-size:18px}.card{padding:20px}figure img{max-height:320px}}</style></head>
 <body><header><div class="inner"><a class="brand" href="/">Vitrine <span>City</span></a><nav><a href="/loja">Lojas</a><a href="/receitas/">Receitas</a></nav></div></header>
 <main><nav class="crumbs"><a href="/">Início</a> › <a href="/receitas/">Receitas</a> › Frango assado inteiro temperado</nav>
 <span class="kicker">Receitas</span><h1>Frango assado inteiro temperado</h1>
@@ -33,5 +40,6 @@ footer a{color:#ffc628;text-decoration:none;font-weight:700;margin:0 10px}
 <p>Ingredientes: 1 frango inteiro (~2 kg); 4 dentes de alho amassados; suco de 1 limão; 2 colheres (sopa) de óleo; 1 colher (chá) de sal; 1 colher (chá) de colorau; ½ colher (chá) de pimenta-do-reino (opcional); 1 cebola em pedaços; ½ xícara de água.</p>
 <p>Preparo: 1. Descongele na geladeira; retire os miúdos. 2. Misture alho, limão, óleo, sal, colorau e pimenta. 3. Espalhe por dentro e por fora; cebola na cavidade. 4. Geladeira tampado por 1 h+. 5. Forno 200 °C com a água na assadeira, coberto com papel-alumínio por ~1h30. 6. Sem o papel, mais 30–60 min até dourar. 7. Com termômetro: 74 °C na parte mais grossa, sem encostar no osso. 8. Descanse 10 min antes de cortar.</p>
 <p>Dica da vovó: Não lave o frango cru; lave bem mãos, pia e utensílios que tiveram contato com ele.</p>
+<nav class="body-links" aria-label="Leia também em Receitas"><h2>Leia também em Receitas</h2><ul><li><a href="/receitas/sopa-de-legumes-com-frango-para-a-noite.html">Sopa de legumes com frango para a noite</a></li><li><a href="/receitas/arroz-branco-soltinho-3.html">Arroz branco soltinho</a></li><li><a href="/receitas/arroz-de-forno-com-sobras-de-frango.html">Arroz de forno com sobras de frango</a></li></ul><p class="sec-link">Veja todos os conteúdos em <a href="/receitas/">Receitas</a>.</p></nav>
 </article><section class="related"><h2>Mais de Receitas</h2><div class="grid"><a class="rel-card" href="/receitas/sopa-de-legumes-com-frango-para-a-noite.html"><img src="https://images.pexels.com/photos/35993710/pexels-photo-35993710.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Sopa ou caldo servido em tigela" loading="lazy"><b>Sopa de legumes com frango para a noite</b></a><a class="rel-card" href="/receitas/arroz-branco-soltinho-3.html"><img src="https://images.pexels.com/photos/34520963/pexels-photo-34520963.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Prato de arroz com acompanhamentos servido na mesa" loading="lazy"><b>Arroz branco soltinho</b></a><a class="rel-card" href="/receitas/arroz-de-forno-com-sobras-de-frango.html"><img src="https://images.pexels.com/photos/5333327/pexels-photo-5333327.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Prato de arroz com acompanhamentos servido na mesa" loading="lazy"><b>Arroz de forno com sobras de frango</b></a><a class="rel-card" href="/receitas/feijao-tropeiro-simples-5.html"><img src="https://images.pexels.com/photos/32655177/pexels-photo-32655177/free-photo-of-deliciosa-feijoada-brasileira-com-acompanhamentos.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Um prato de feijoada brasileira com arroz, feijão, farofa e ovo frito" loading="lazy"><b>Feijão tropeiro simples</b></a><a class="rel-card" href="/receitas/escondidinho-de-mandioca-com-carne-moida-2.html"><img src="https://images.pexels.com/photos/28992209/pexels-photo-28992209/free-photo-of-culinaria-brasileira-variada-em-mesa-de-madeira.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Um delicioso prato da culinária brasileira com costeleta de porco, arroz, feijão e salada fresca." loading="lazy"><b>Escondidinho de mandioca com carne moída</b></a><a class="rel-card" href="/receitas/sopa-de-legumes-com-macarrao-3.html"><img src="https://images.pexels.com/photos/17429156/pexels-photo-17429156.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Caneca de sopa cremosa servida na mesa" loading="lazy"><b>Sopa de legumes com macarrão</b></a></div></section>
 </main><footer><div class="inner"><p><a href="/">Vitrine City</a> · <a href="/loja">Ver lojas</a> · <a href="/receitas/">Mais de Receitas</a></p><p>© 2026 Vitrine City — conteúdo informativo, sem promessas de resultado.</p></div></footer></body></html>

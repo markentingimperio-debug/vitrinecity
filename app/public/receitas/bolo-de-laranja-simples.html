@@ -10,7 +10,7 @@ main{max-width:1060px;margin:0 auto;padding:26px 20px 60px}
 .crumbs{font-size:.95rem;color:#47617e;margin-bottom:14px}.crumbs a{color:#1768e6;text-decoration:none}
 h1{font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.2;color:#0b2860;margin:.2em 0 .5em}
 .card{background:#fff;border:1px solid #e0ebf7;border-radius:18px;padding:28px;box-shadow:0 2px 10px rgba(11,40,96,.05)}
-figure{margin:0 0 22px}figure img{width:100%;height:auto;border-radius:14px;display:block}
+figure{margin:0 0 22px}figure img{width:100%;height:auto;max-height:460px;object-fit:cover;object-position:center;border-radius:14px;display:block}
 figcaption{font-size:.85rem;color:#5b7290;margin-top:8px}figcaption a{color:#5b7290}
 article p{margin:0 0 1em}article ul,article ol{margin:0 0 1em;padding-left:1.4em}article li{margin:.35em 0}
 article h2{color:#0b2860;font-size:1.45rem;line-height:1.3;margin:1.2em 0 .5em}article h3{color:#0b2860;font-size:1.2rem;margin:1.1em 0 .4em}
@@ -24,7 +24,14 @@ article h2{color:#0b2860;font-size:1.45rem;line-height:1.3;margin:1.2em 0 .5em}a
 footer{background:#0b2860;color:#dbeafe;margin-top:10px}footer .inner{max-width:1060px;margin:auto;padding:26px 20px;text-align:center}
 footer a{color:#ffc628;text-decoration:none;font-weight:700;margin:0 10px}
 .kicker{display:inline-block;background:#ffc628;color:#0b2860;font-weight:800;border-radius:999px;padding:4px 14px;font-size:.9rem;margin-bottom:10px}
-@media(max-width:560px){body{font-size:18px}.card{padding:20px}}</style></head>
+.body-links{background:#f4f8ff;border:1px solid #cfe0f5;border-left:5px solid #1768e6;border-radius:12px;padding:16px 20px;margin:24px 0 6px}
+.body-links h2{margin:0 0 10px;font-size:1.15rem;color:#0b2860}
+.body-links ul{margin:0 0 10px;padding-left:1.3em}
+.body-links li{margin:.35em 0}
+.body-links a{color:#0f4db8;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.body-links a:focus-visible{outline:3px solid #ffc628;outline-offset:2px;border-radius:4px}
+.body-links .sec-link{margin:0;font-size:.98rem}
+@media(max-width:560px){body{font-size:18px}.card{padding:20px}figure img{max-height:320px}}</style></head>
 <body><header><div class="inner"><a class="brand" href="/">Vitrine <span>City</span></a><nav><a href="/loja">Lojas</a><a href="/receitas/">Receitas</a></nav></div></header>
 <main><nav class="crumbs"><a href="/">Início</a> › <a href="/receitas/">Receitas</a> › Bolo de laranja simples</nav>
 <span class="kicker">Receitas</span><h1>Bolo de laranja simples</h1>
@@ -35,5 +42,6 @@ footer a{color:#ffc628;text-decoration:none;font-weight:700;margin:0 10px}
 <div class="notice"><h2>Orientações gerais (valem pra todas)</h2>
 <p>Xícara medidora de 240 ml e colher de sopa de 15 ml; gramas ajudam na consistência. Conferir validade de ovo, leite e derivados; leite e derivados conservados conforme a embalagem; ovos refrigerados, protegidos e longe de alimento pronto. Cozinhar completamente frango, carne moída e ovos (termômetro: centro a pelo menos 70 °C); separar utensílio de carne crua do de alimento pronto; NÃO lavar frango cru (respingo espalha microrganismo). Sobras em recipiente fechado, geladeira abaixo de 5 °C, em até 2h; reaquecer até o centro ficar bem quente.</p>
 </div>
+<nav class="body-links" aria-label="Leia também em Receitas"><h2>Leia também em Receitas</h2><ul><li><a href="/receitas/feijao-tropeiro.html">Feijão tropeiro</a></li><li><a href="/receitas/arroz-branco-soltinho.html">Arroz branco soltinho</a></li><li><a href="/receitas/feijao-carioca-temperado.html">Feijão carioca temperado</a></li></ul><p class="sec-link">Veja todos os conteúdos em <a href="/receitas/">Receitas</a>.</p></nav>
 </article><section class="related"><h2>Mais de Receitas</h2><div class="grid"><a class="rel-card" href="/receitas/feijao-tropeiro.html"><img src="https://images.pexels.com/photos/34234282/pexels-photo-34234282/free-photo-of-feijoada-completa.png?auto=compress&cs=tinysrgb&w=1200" alt="Feijoada brasileira servida com acompanhamentos tradicionais" loading="lazy"><b>Feijão tropeiro</b></a><a class="rel-card" href="/receitas/arroz-branco-soltinho.html"><img src="https://images.pexels.com/photos/26860289/pexels-photo-26860289.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Prato de arroz com acompanhamentos servido na mesa" loading="lazy"><b>Arroz branco soltinho</b></a><a class="rel-card" href="/receitas/feijao-carioca-temperado.html"><img src="https://images.pexels.com/photos/34195321/pexels-photo-34195321/free-photo-of-feijoada-tradicional-brasileira-com-arroz-e-acompanhamentos.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Feijoada tradicional brasileira servida com arroz, verduras e fatias de laranja" loading="lazy"><b>Feijão carioca temperado</b></a><a class="rel-card" href="/receitas/frango-ensopado-caseiro.html"><img src="https://images.pexels.com/photos/34110267/pexels-photo-34110267/free-photo-of-frango-assado-com-batatas-fritas-e-molhos-dentro-de-casa.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Um prato de frango assado servido com batatas fritas e dois molhos" loading="lazy"><b>Frango ensopado caseiro</b></a><a class="rel-card" href="/receitas/carne-moida-soltinha-e-temperada.html"><img src="https://images.pexels.com/photos/29390884/pexels-photo-29390884.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Carne assada ou grelhada servida em prato ou tábua" loading="lazy"><b>Carne moída soltinha e temperada</b></a><a class="rel-card" href="/receitas/macarrao-alho-e-oleo.html"><img src="https://images.pexels.com/photos/6287353/pexels-photo-6287353.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Prato de macarrão com molho servido à mesa" loading="lazy"><b>Macarrão alho e óleo</b></a></div></section>
 </main><footer><div class="inner"><p><a href="/">Vitrine City</a> · <a href="/loja">Ver lojas</a> · <a href="/receitas/">Mais de Receitas</a></p><p>© 2026 Vitrine City — conteúdo informativo, sem promessas de resultado.</p></div></footer></body></html>

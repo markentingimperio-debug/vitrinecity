@@ -10,7 +10,7 @@ main{max-width:1060px;margin:0 auto;padding:26px 20px 60px}
 .crumbs{font-size:.95rem;color:#47617e;margin-bottom:14px}.crumbs a{color:#1768e6;text-decoration:none}
 h1{font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.2;color:#0b2860;margin:.2em 0 .5em}
 .card{background:#fff;border:1px solid #e0ebf7;border-radius:18px;padding:28px;box-shadow:0 2px 10px rgba(11,40,96,.05)}
-figure{margin:0 0 22px}figure img{width:100%;height:auto;border-radius:14px;display:block}
+figure{margin:0 0 22px}figure img{width:100%;height:auto;max-height:460px;object-fit:cover;object-position:center;border-radius:14px;display:block}
 figcaption{font-size:.85rem;color:#5b7290;margin-top:8px}figcaption a{color:#5b7290}
 article p{margin:0 0 1em}article ul,article ol{margin:0 0 1em;padding-left:1.4em}article li{margin:.35em 0}
 article h2{color:#0b2860;font-size:1.45rem;line-height:1.3;margin:1.2em 0 .5em}article h3{color:#0b2860;font-size:1.2rem;margin:1.1em 0 .4em}
@@ -24,7 +24,14 @@ article h2{color:#0b2860;font-size:1.45rem;line-height:1.3;margin:1.2em 0 .5em}a
 footer{background:#0b2860;color:#dbeafe;margin-top:10px}footer .inner{max-width:1060px;margin:auto;padding:26px 20px;text-align:center}
 footer a{color:#ffc628;text-decoration:none;font-weight:700;margin:0 10px}
 .kicker{display:inline-block;background:#ffc628;color:#0b2860;font-weight:800;border-radius:999px;padding:4px 14px;font-size:.9rem;margin-bottom:10px}
-@media(max-width:560px){body{font-size:18px}.card{padding:20px}}</style></head>
+.body-links{background:#f4f8ff;border:1px solid #cfe0f5;border-left:5px solid #1768e6;border-radius:12px;padding:16px 20px;margin:24px 0 6px}
+.body-links h2{margin:0 0 10px;font-size:1.15rem;color:#0b2860}
+.body-links ul{margin:0 0 10px;padding-left:1.3em}
+.body-links li{margin:.35em 0}
+.body-links a{color:#0f4db8;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.body-links a:focus-visible{outline:3px solid #ffc628;outline-offset:2px;border-radius:4px}
+.body-links .sec-link{margin:0;font-size:.98rem}
+@media(max-width:560px){body{font-size:18px}.card{padding:20px}figure img{max-height:320px}}</style></head>
 <body><header><div class="inner"><a class="brand" href="/">Vitrine <span>City</span></a><nav><a href="/loja">Lojas</a><a href="/receitas/">Receitas</a></nav></div></header>
 <main><nav class="crumbs"><a href="/">Início</a> › <a href="/receitas/">Receitas</a> › Panqueca de carne moída</nav>
 <span class="kicker">Receitas</span><h1>Panqueca de carne moída</h1>
@@ -34,5 +41,6 @@ footer a{color:#ffc628;text-decoration:none;font-weight:700;margin:0 10px}
 <p>Recheio/cobertura: 400 g de carne moída; 1 colher (sopa) de óleo; ½ cebola; 2 dentes de alho; 1 tomate; 1 xícara de molho de tomate; ½ xícara de água; sal e cheiro-verde.</p>
 <p>Preparo: 1. Bata a massa no liquidificador e reserve. 2. Refogue cebola e alho; carne moída até cozinhar bem; tomate, sal e cheiro-verde. 3. Aqueça o molho com a água e acerte o sal. 4. Discos finos em frigideira antiaderente untada, dourando dos dois lados. 5. Recheie, enrole, arrume na travessa. 6. Cubra com o molho e leve ao forno 180 °C por ~15 min.</p>
 <p>Dica da vovó: Pouco recheio em cada disco enrola mais fácil.</p>
+<nav class="body-links" aria-label="Leia também em Receitas"><h2>Leia também em Receitas</h2><ul><li><a href="/receitas/mousse-de-maracuja-com-3-ingredientes.html">Mousse de maracujá com 3 ingredientes</a></li><li><a href="/receitas/feijao-tropeiro-simples-4.html">Feijão tropeiro simples</a></li><li><a href="/receitas/frango-assado-inteiro-temperado.html">Frango assado inteiro temperado</a></li></ul><p class="sec-link">Veja todos os conteúdos em <a href="/receitas/">Receitas</a>.</p></nav>
 </article><section class="related"><h2>Mais de Receitas</h2><div class="grid"><a class="rel-card" href="/receitas/mousse-de-maracuja-com-3-ingredientes.html"><img src="https://images.pexels.com/photos/20438785/pexels-photo-20438785/free-photo-of-placa-prato-restaurante-mao.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Close-up de uma colher servindo flan caseiro com molho de caramelo, perfeito para fotografia de alimentos." loading="lazy"><b>Mousse de maracujá com 3 ingredientes</b></a><a class="rel-card" href="/receitas/feijao-tropeiro-simples-4.html"><img src="https://images.pexels.com/photos/34195320/pexels-photo-34195320/free-photo-of-feijoada-tradicional-brasileira-com-acompanhamentos.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Deliciosa feijoada brasileira com arroz, verduras e fatias de laranja servida em uma mesa de madeira" loading="lazy"><b>Feijão tropeiro simples</b></a><a class="rel-card" href="/receitas/frango-assado-inteiro-temperado.html"><img src="https://images.pexels.com/photos/10821324/pexels-photo-10821324.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Um frango assado saboroso com vagens e batatas, perfeito para uma refeição em família" loading="lazy"><b>Frango assado inteiro temperado</b></a><a class="rel-card" href="/receitas/sopa-de-legumes-com-frango-para-a-noite.html"><img src="https://images.pexels.com/photos/35993710/pexels-photo-35993710.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Sopa ou caldo servido em tigela" loading="lazy"><b>Sopa de legumes com frango para a noite</b></a><a class="rel-card" href="/receitas/arroz-branco-soltinho-3.html"><img src="https://images.pexels.com/photos/34520963/pexels-photo-34520963.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Prato de arroz com acompanhamentos servido na mesa" loading="lazy"><b>Arroz branco soltinho</b></a><a class="rel-card" href="/receitas/arroz-de-forno-com-sobras-de-frango.html"><img src="https://images.pexels.com/photos/5333327/pexels-photo-5333327.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Prato de arroz com acompanhamentos servido na mesa" loading="lazy"><b>Arroz de forno com sobras de frango</b></a></div></section>
 </main><footer><div class="inner"><p><a href="/">Vitrine City</a> · <a href="/loja">Ver lojas</a> · <a href="/receitas/">Mais de Receitas</a></p><p>© 2026 Vitrine City — conteúdo informativo, sem promessas de resultado.</p></div></footer></body></html>
