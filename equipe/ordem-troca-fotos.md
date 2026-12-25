@@ -1,0 +1,401 @@
+# Ordem de troca de fotos — Vitrine City (conferência da Ipê)
+
+Execução segue esta ordem. Base: 469 páginas conferidas (271 JARDINAGEM + 198 PLANTAS DE CASA) — 90 OK, 171 TROCADA, 208 GENÉRICA. Detalhe completo em `equipe/correcoes-foto-titulo-ipe.md`.
+
+
+## Prioridade 1 — TROCADA (171 páginas): foto de outra planta/assunto — erro visível, trocar primeiro
+
+
+### JARDINAGEM (121)
+
+- [2] Alecrim — https://vitrinecity.com/jardinagem/alecrim.html
+- [3] Hortelã — https://vitrinecity.com/jardinagem/hortela.html
+- [4] Salsinha — https://vitrinecity.com/jardinagem/salsinha.html
+- [5] Cebolinha — https://vitrinecity.com/jardinagem/cebolinha.html
+- [6] Coentro — https://vitrinecity.com/jardinagem/coentro.html
+- [7] Tomilho — https://vitrinecity.com/jardinagem/tomilho.html
+- [9] Erva-cidreira (melissa — Melissa officinalis) — https://vitrinecity.com/jardinagem/erva-cidreira-melissa-melissa-officinalis.html
+- [11] Como plantar cana-de-açúcar no quintal, passo a passo? — https://vitrinecity.com/jardinagem/como-plantar-cana-de-acucar-no-quintal-passo-a-passo.html
+- [12] Como plantar abacaxi a partir da coroa? — https://vitrinecity.com/jardinagem/como-plantar-abacaxi-a-partir-da-coroa.html
+- [14] Como plantar mamão a partir da semente? — https://vitrinecity.com/jardinagem/como-plantar-mamao-a-partir-da-semente.html
+- [17] Goiabeira de semente ou de muda: qual compensa mais? — https://vitrinecity.com/jardinagem/goiabeira-de-semente-ou-de-muda-qual-compensa-mais.html
+- [18] Como escolher e plantar uma muda de manga sem erro? — https://vitrinecity.com/jardinagem/como-escolher-e-plantar-uma-muda-de-manga-sem-erro.html
+- [19] Limão taiti: como plantar e quando começa a produzir? — https://vitrinecity.com/jardinagem/limao-taiti-como-plantar-e-quando-comeca-a-produzir.html
+- [23] Cheiro-verde o ano todo: salsinha e cebolinha em vaso — https://vitrinecity.com/jardinagem/cheiro-verde-o-ano-todo-salsinha-e-cebolinha-em-vaso.html
+- [30] Como montar uma horta pequena em apartamento — https://vitrinecity.com/jardinagem/como-montar-uma-horta-pequena-em-apartamento.html
+- [33] Borra de café na horta: como usar do jeito certo — https://vitrinecity.com/jardinagem/borra-de-cafe-na-horta-como-usar-do-jeito-certo.html
+- [34] Horta em garrafa PET passo a passo — https://vitrinecity.com/jardinagem/horta-em-garrafa-pet-passo-a-passo.html
+- [41] Como plantar alho em casa, em vaso ou no canteiro — https://vitrinecity.com/jardinagem/como-plantar-alho-em-casa-em-vaso-ou-no-canteiro.html
+- [42] Horta vertical em garrafa PET com segurança — https://vitrinecity.com/jardinagem/horta-vertical-em-garrafa-pet-com-seguranca.html
+- [44] Batata-doce em vaso: do plantio à colheita — https://vitrinecity.com/jardinagem/batata-doce-em-vaso-do-plantio-a-colheita.html
+- [52] Horta em apartamento: o que plantar primeiro — https://vitrinecity.com/jardinagem/horta-em-apartamento-o-que-plantar-primeiro.html
+- [58] Terra fraca: como recuperar um canteiro cansado — https://vitrinecity.com/jardinagem/terra-fraca-como-recuperar-um-canteiro-cansado.html
+- [62] Horta em apartamento: por onde começar sem gastar muito — https://vitrinecity.com/jardinagem/horta-em-apartamento-por-onde-comecar-sem-gastar-muito.html
+- [66] Terra fraca: sinais de que o solo precisa de ajuda e como melhorar — https://vitrinecity.com/jardinagem/terra-fraca-sinais-de-que-o-solo-precisa-de-ajuda-e-como-melhorar.html
+- [67] Como plantar gengibre em vaso — https://vitrinecity.com/jardinagem/como-plantar-gengibre-em-vaso.html
+- [68] Minhocas na horta: por que elas são um bom sinal — https://vitrinecity.com/jardinagem/minhocas-na-horta-por-que-elas-sao-um-bom-sinal.html
+- [76] Gotejamento caseiro com garrafa PET para os vasos — https://vitrinecity.com/jardinagem/gotejamento-caseiro-com-garrafa-pet-para-os-vasos.html
+- [78] Como guardar sementes para plantar depois — https://vitrinecity.com/jardinagem/como-guardar-sementes-para-plantar-depois.html
+- [80] Como adubar a horta com composto orgânico — https://vitrinecity.com/jardinagem/como-adubar-a-horta-com-composto-organico.html
+- [84] Terra fraca: sinais e como recuperar o solo — https://vitrinecity.com/jardinagem/terra-fraca-sinais-e-como-recuperar-o-solo.html
+- [86] Pragas mais comuns da horta e o que fazer — https://vitrinecity.com/jardinagem/pragas-mais-comuns-da-horta-e-o-que-fazer.html
+- [89] Como fazer uma composteira pequena em casa — https://vitrinecity.com/jardinagem/como-fazer-uma-composteira-pequena-em-casa.html
+- [91] Como plantar couve em canteiro e em vaso — https://vitrinecity.com/jardinagem/como-plantar-couve-em-canteiro-e-em-vaso.html
+- [92] Horta em garrafa PET: passo a passo seguro — https://vitrinecity.com/jardinagem/horta-em-garrafa-pet-passo-a-passo-seguro.html
+- [94] Terra para horta: como preparar uma boa mistura — https://vitrinecity.com/jardinagem/terra-para-horta-como-preparar-uma-boa-mistura.html
+- [95] Como plantar gengibre em casa — https://vitrinecity.com/jardinagem/como-plantar-gengibre-em-casa.html
+- [96] Pragas das couves: lagartas e pulgões, controle sem veneno — https://vitrinecity.com/jardinagem/pragas-das-couves-lagartas-e-pulgoes-controle-sem-veneno.html
+- [98] Irrigação por gotejamento caseira e simples — https://vitrinecity.com/jardinagem/irrigacao-por-gotejamento-caseira-e-simples.html
+- [102] Hortelã em vaso: como ela não invadir a horta toda — https://vitrinecity.com/jardinagem/hortela-em-vaso-como-ela-nao-invadir-a-horta-toda.html
+- [103] Como fazer um canteiro elevado simples — https://vitrinecity.com/jardinagem/como-fazer-um-canteiro-elevado-simples.html
+- [104] Batata-doce em vaso grande: é possível? — https://vitrinecity.com/jardinagem/batata-doce-em-vaso-grande-e-possivel.html
+- [106] Terra certa para temperos: mistura simples — https://vitrinecity.com/jardinagem/terra-certa-para-temperos-mistura-simples.html
+- [108] Pulgões na horta: o que fazer primeiro — https://vitrinecity.com/jardinagem/pulgoes-na-horta-o-que-fazer-primeiro.html
+- [110] Horta em apartamento pequeno: por onde começar — https://vitrinecity.com/jardinagem/horta-em-apartamento-pequeno-por-onde-comecar-2.html
+- [111] Como plantar coentro em vaso — https://vitrinecity.com/jardinagem/como-plantar-coentro-em-vaso.html
+- [113] Como fazer uma composteira pequena em casa — https://vitrinecity.com/jardinagem/como-fazer-uma-composteira-pequena-em-casa-2.html
+- [114] Salsinha: por que ela morre fácil e como evitar — https://vitrinecity.com/jardinagem/salsinha-por-que-ela-morre-facil-e-como-evitar.html
+- [115] Como proteger a horta de gatos e cachorros sem machucar os animais — https://vitrinecity.com/jardinagem/como-proteger-a-horta-de-gatos-e-cachorros-sem-machucar-os-animais.html
+- [117] Como plantar gengibre em vaso — https://vitrinecity.com/jardinagem/como-plantar-gengibre-em-vaso-2.html
+- [118] Ervas que podem ficar juntas no mesmo vaso — https://vitrinecity.com/jardinagem/ervas-que-podem-ficar-juntas-no-mesmo-vaso.html
+- [123] Como fazer um canteiro elevado — https://vitrinecity.com/jardinagem/como-fazer-um-canteiro-elevado.html
+- [125] Como atrair polinizadores para a horta — https://vitrinecity.com/jardinagem/como-atrair-polinizadores-para-a-horta.html
+- [126] Terra ácida e terra alcalina: noções básicas — https://vitrinecity.com/jardinagem/terra-acida-e-terra-alcalina-nocoes-basicas.html
+- [128] Rotação de culturas na horta pequena — https://vitrinecity.com/jardinagem/rotacao-de-culturas-na-horta-pequena.html
+- [131] Como plantar alho em casa — https://vitrinecity.com/jardinagem/como-plantar-alho-em-casa.html
+- [135] Como proteger a horta das formigas sem veneno — https://vitrinecity.com/jardinagem/como-proteger-a-horta-das-formigas-sem-veneno.html
+- [136] Irrigação por gotejamento caseira — https://vitrinecity.com/jardinagem/irrigacao-por-gotejamento-caseira.html
+- [137] Como saber se a terra precisa de calcário — https://vitrinecity.com/jardinagem/como-saber-se-a-terra-precisa-de-calcario.html
+- [141] Como plantar coentro sem segredo — https://vitrinecity.com/jardinagem/como-plantar-coentro-sem-segredo.html
+- [142] Horta em garrafa PET passo a passo — https://vitrinecity.com/jardinagem/horta-em-garrafa-pet-passo-a-passo-2.html
+- [144] Pragas no limoeiro: o que fazer primeiro — https://vitrinecity.com/jardinagem/pragas-no-limoeiro-o-que-fazer-primeiro.html
+- [145] Como plantar gengibre em casa — https://vitrinecity.com/jardinagem/como-plantar-gengibre-em-casa-2.html
+- [148] Como plantar abóbora no quintal — https://vitrinecity.com/jardinagem/como-plantar-abobora-no-quintal.html
+- [152] Horta em apartamento: por onde começar — https://vitrinecity.com/jardinagem/horta-em-apartamento-por-onde-comecar-2.html
+- [157] Como plantar cenoura — https://vitrinecity.com/jardinagem/como-plantar-cenoura.html
+- [160] Horta com crianças: primeiros passos — https://vitrinecity.com/jardinagem/horta-com-criancas-primeiros-passos.html
+- [161] Como plantar milho em casa — https://vitrinecity.com/jardinagem/como-plantar-milho-em-casa.html
+- [162] Como cuidar do pé de limão no vaso — https://vitrinecity.com/jardinagem/como-cuidar-do-pe-de-limao-no-vaso.html
+- [163] Como plantar gengibre em casa — https://vitrinecity.com/jardinagem/como-plantar-gengibre-em-casa-3.html
+- [166] Como plantar batata em saco ou balde — https://vitrinecity.com/jardinagem/como-plantar-batata-em-saco-ou-balde.html
+- [169] Como plantar coentro sem ele pendoar rápido — https://vitrinecity.com/jardinagem/como-plantar-coentro-sem-ele-pendoar-rapido.html
+- [170] Como fazer um canteiro elevado com materiais simples — https://vitrinecity.com/jardinagem/como-fazer-um-canteiro-elevado-com-materiais-simples.html
+- [172] Como fazer uma horta em garrafa PET — https://vitrinecity.com/jardinagem/como-fazer-uma-horta-em-garrafa-pet.html
+- [176] Como colher salsinha sem matar a planta — https://vitrinecity.com/jardinagem/como-colher-salsinha-sem-matar-a-planta.html
+- [177] Como plantar cenoura em vaso fundo — https://vitrinecity.com/jardinagem/como-plantar-cenoura-em-vaso-fundo.html
+- [178] Como proteger a horta do sol forte — https://vitrinecity.com/jardinagem/como-proteger-a-horta-do-sol-forte.html
+- [181] Como plantar cebolinha em vaso — https://vitrinecity.com/jardinagem/como-plantar-cebolinha-em-vaso.html
+- [182] Como plantar hortelã sem ela tomar conta do canteiro — https://vitrinecity.com/jardinagem/como-plantar-hortela-sem-ela-tomar-conta-do-canteiro.html
+- [183] Como plantar gengibre em vaso — https://vitrinecity.com/jardinagem/como-plantar-gengibre-em-vaso-3.html
+- [184] Como plantar abobrinha em vaso grande — https://vitrinecity.com/jardinagem/como-plantar-abobrinha-em-vaso-grande.html
+- [185] Como plantar alho em casa — https://vitrinecity.com/jardinagem/como-plantar-alho-em-casa-2.html
+- [187] Como proteger as mudas da chuva forte — https://vitrinecity.com/jardinagem/como-proteger-as-mudas-da-chuva-forte.html
+- [189] Como montar uma horta vertical na parede — https://vitrinecity.com/jardinagem/como-montar-uma-horta-vertical-na-parede.html
+- [191] Como plantar rúcula em vaso — https://vitrinecity.com/jardinagem/como-plantar-rucula-em-vaso.html
+- [194] Como plantar batata-doce em vaso grande ou saco de cultivo — https://vitrinecity.com/jardinagem/como-plantar-batata-doce-em-vaso-grande-ou-saco-de-cultivo.html
+- [203] Como fazer muda de jabuticaba (estaquia e alporquia) — https://vitrinecity.com/jardinagem/como-fazer-muda-de-jabuticaba-estaquia-e-alporquia.html
+- [204] Como plantar melancia no quintal — https://vitrinecity.com/jardinagem/como-plantar-melancia-no-quintal.html
+- [206] Adubo para grama: o gramado ao longo do ano — https://vitrinecity.com/jardinagem/adubo-para-grama-o-gramado-ao-longo-do-ano.html
+- [209] Adubo para bananeira: o que ela mais pede — https://vitrinecity.com/jardinagem/adubo-para-bananeira-o-que-ela-mais-pede.html
+- [210] Bokashi: como usar em vasos e canteiros — https://vitrinecity.com/jardinagem/bokashi-como-usar-em-vasos-e-canteiros.html
+- [211] Como montar um canteiro de hortaliças do zero no quintal? — https://vitrinecity.com/jardinagem/como-montar-um-canteiro-de-hortalicas-do-zero-no-quintal.html
+- [212] Espaçamento entre plantas: por que não apertar a horta? — https://vitrinecity.com/jardinagem/espacamento-entre-plantas-por-que-nao-apertar-a-horta.html
+- [213] Como fazer uma composteira com baldes, sem mau cheiro? — https://vitrinecity.com/jardinagem/como-fazer-uma-composteira-com-baldes-sem-mau-cheiro.html
+- [214] Gotejamento caseiro com garrafa PET: como montar e regular? — https://vitrinecity.com/jardinagem/gotejamento-caseiro-com-garrafa-pet-como-montar-e-regular.html
+- [218] Rotação de culturas no canteiro pequeno: como planejar? — https://vitrinecity.com/jardinagem/rotacao-de-culturas-no-canteiro-pequeno-como-planejar.html
+- [223] Ervas na janela da cozinha: quais plantar e como cuidar? — https://vitrinecity.com/jardinagem/ervas-na-janela-da-cozinha-quais-plantar-e-como-cuidar.html
+- [226] Como cultivar pimenta em vaso e saber a hora de colher? — https://vitrinecity.com/jardinagem/como-cultivar-pimenta-em-vaso-e-saber-a-hora-de-colher.html
+- [227] Como cuidar de um limoeiro em vaso grande para tentar colher frutos? — https://vitrinecity.com/jardinagem/como-cuidar-de-um-limoeiro-em-vaso-grande-para-tentar-colher-frutos.html
+- [228] Como plantar abacaxi em vaso a partir da coroa? — https://vitrinecity.com/jardinagem/como-plantar-abacaxi-em-vaso-a-partir-da-coroa.html
+- [229] Dá para plantar batata-doce em vaso e colher em casa? — https://vitrinecity.com/jardinagem/da-para-plantar-batata-doce-em-vaso-e-colher-em-casa.html
+- [234] Qual o tamanho de vaso certo para cada planta? — https://vitrinecity.com/jardinagem/qual-o-tamanho-de-vaso-certo-para-cada-planta.html
+- [237] Como montar uma horta vertical na varanda? — https://vitrinecity.com/jardinagem/como-montar-uma-horta-vertical-na-varanda.html
+- [239] Quando e como trocar a planta para um vaso maior? — https://vitrinecity.com/jardinagem/quando-e-como-trocar-a-planta-para-um-vaso-maior.html
+- [240] Como fazer um vaso autoirrigável com garrafa PET? — https://vitrinecity.com/jardinagem/como-fazer-um-vaso-autoirrigavel-com-garrafa-pet.html
+- [243] Pimenta em vaso: quais são os cuidados básicos? — https://vitrinecity.com/jardinagem/pimenta-em-vaso-quais-sao-os-cuidados-basicos.html
+- [249] Como fazer mudas de plantas em casa? — https://vitrinecity.com/jardinagem/como-fazer-mudas-de-plantas-em-casa.html
+- [251] Como começar uma horta na varanda do apartamento? — https://vitrinecity.com/jardinagem/como-comecar-uma-horta-na-varanda-do-apartamento.html
+- [252] Como plantar alho em casa? — https://vitrinecity.com/jardinagem/como-plantar-alho-em-casa-3.html
+- [254] Cactos: como cuidar sem matar a planta? — https://vitrinecity.com/jardinagem/cactos-como-cuidar-sem-matar-a-planta.html
+- [255] Jardim vertical simples: como montar em casa? — https://vitrinecity.com/jardinagem/jardim-vertical-simples-como-montar-em-casa.html
+- [257] Como plantar batata-doce em vaso? — https://vitrinecity.com/jardinagem/como-plantar-batata-doce-em-vaso.html
+- [259] Plantas para dentro de casa com pouca luz: como escolher e cuidar? — https://vitrinecity.com/jardinagem/plantas-para-dentro-de-casa-com-pouca-luz-como-escolher-e-cuidar.html
+- [260] Como saber se a planta precisa de um vaso maior? — https://vitrinecity.com/jardinagem/como-saber-se-a-planta-precisa-de-um-vaso-maior.html
+- [261] Plantas para quem viaja muito — https://vitrinecity.com/jardinagem/plantas-para-quem-viaja-muito.html
+- [263] Como montar e manter um minhocário caseiro? — https://vitrinecity.com/jardinagem/como-montar-e-manter-um-minhocario-caseiro.html
+- [265] Quando podar uma frutífera e como fazer isso com cuidado? — https://vitrinecity.com/jardinagem/quando-podar-uma-frutifera-e-como-fazer-isso-com-cuidado.html
+- [266] O que é enxertia e como começar com segurança? — https://vitrinecity.com/jardinagem/o-que-e-enxertia-e-como-comecar-com-seguranca.html
+- [267] Como proteger as plantas das formigas cortadeiras sem veneno pesado? — https://vitrinecity.com/jardinagem/como-proteger-as-plantas-das-formigas-cortadeiras-sem-veneno-pesado.html
+- [268] Como cuidar da luz e da rega da orquídea para favorecer uma nova floração? — https://vitrinecity.com/jardinagem/como-cuidar-da-luz-e-da-rega-da-orquidea-para-favorecer-uma-nova-floracao.html
+- [270] Como testar se o solo é ácido ou alcalino e saber se precisa corrigir? — https://vitrinecity.com/jardinagem/como-testar-se-o-solo-e-acido-ou-alcalino-e-saber-se-precisa-corrigir.html
+- [271] Quais plantas podem ser cultivadas juntas na horta? — https://vitrinecity.com/jardinagem/quais-plantas-podem-ser-cultivadas-juntas-na-horta.html
+
+### PLANTAS DE CASA (50)
+
+- [1] Plantas no banheiro: quais cuidados tomar? — https://vitrinecity.com/plantas-de-casa/plantas-no-banheiro-quais-cuidados-tomar.html
+- [3] Como fazer um terrário simples em casa? — https://vitrinecity.com/plantas-de-casa/como-fazer-um-terrario-simples-em-casa.html
+- [6] Plantas que aguentam sol forte no quintal: como escolher e cuidar? — https://vitrinecity.com/plantas-de-casa/plantas-que-aguentam-sol-forte-no-quintal-como-escolher-e-cuidar.html
+- [8] Horta em garrafa PET: como montar com segurança? — https://vitrinecity.com/plantas-de-casa/horta-em-garrafa-pet-como-montar-com-seguranca.html
+- [9] Zamioculca: cuidados básicos e o erro da rega em excesso — https://vitrinecity.com/plantas-de-casa/zamioculca-cuidados-basicos-e-o-erro-da-rega-em-excesso.html
+- [11] Lírio da paz com folha amarela: causas prováveis e o que fazer — https://vitrinecity.com/plantas-de-casa/lirio-da-paz-com-folha-amarela-causas-provaveis-e-o-que-fazer.html
+- [23] Hera inglesa em vaso — médio — https://vitrinecity.com/plantas-de-casa/hera-inglesa-em-vaso-medio.html
+- [26] Aglaonema — fácil a médio — https://vitrinecity.com/plantas-de-casa/aglaonema-facil-a-medio.html
+- [27] Muda de jiboia na água → terra — fácil — https://vitrinecity.com/plantas-de-casa/muda-de-jiboia-na-agua-terra-facil.html
+- [28] Plantas para banheiro (pouca luz + umidade) — fácil a médio — https://vitrinecity.com/plantas-de-casa/plantas-para-banheiro-pouca-luz-umidade-facil-a-medio.html
+- [40] Zamioculca: a planta que tolera esquecimento — https://vitrinecity.com/plantas-de-casa/zamioculca-a-planta-que-tolera-esquecimento.html
+- [41] Peperômias: os tipos mais comuns e como cuidar — https://vitrinecity.com/plantas-de-casa/peperomias-os-tipos-mais-comuns-e-como-cuidar.html
+- [53] Plantas na cozinha: quais aguentam o ambiente — https://vitrinecity.com/plantas-de-casa/plantas-na-cozinha-quais-aguentam-o-ambiente.html
+- [59] Como cuidar de calathea sem as folhas enrolarem — https://vitrinecity.com/plantas-de-casa/como-cuidar-de-calathea-sem-as-folhas-enrolarem.html
+- [64] Como cuidar de pilea (planta-da-amizade) — https://vitrinecity.com/plantas-de-casa/como-cuidar-de-pilea-planta-da-amizade.html
+- [65] Planta no quarto faz mal? Mitos e verdades — https://vitrinecity.com/plantas-de-casa/planta-no-quarto-faz-mal-mitos-e-verdades.html
+- [69] Como cuidar da costela-de-adão em apartamento — https://vitrinecity.com/plantas-de-casa/como-cuidar-da-costela-de-adao-em-apartamento.html
+- [70] Peperômia pendente: cuidados e poda leve — https://vitrinecity.com/plantas-de-casa/peperomia-pendente-cuidados-e-poda-leve.html
+- [78] Como escolher a primeira planta de verdade, além das suculentas — https://vitrinecity.com/plantas-de-casa/como-escolher-a-primeira-planta-de-verdade-alem-das-suculentas.html
+- [81] Como cuidar de violetas na janela — https://vitrinecity.com/plantas-de-casa/como-cuidar-de-violetas-na-janela.html
+- [82] Zamioculca: a planta para quem tem pouca luz — https://vitrinecity.com/plantas-de-casa/zamioculca-a-planta-para-quem-tem-pouca-luz.html
+- [84] Lírio-da-paz: os sinais de sede e de excesso de água — https://vitrinecity.com/plantas-de-casa/lirio-da-paz-os-sinais-de-sede-e-de-excesso-de-agua.html
+- [90] Plantas para o banheiro: quais aguentam a umidade — https://vitrinecity.com/plantas-de-casa/plantas-para-o-banheiro-quais-aguentam-a-umidade.html
+- [93] Como cuidar de cactos em apartamento — https://vitrinecity.com/plantas-de-casa/como-cuidar-de-cactos-em-apartamento.html
+- [102] Antúrio em casa: luz, rega e flores — https://vitrinecity.com/plantas-de-casa/anturio-em-casa-luz-rega-e-flores.html
+- [107] Como tirar o pó das plantas grandes sem machucar as folhas — https://vitrinecity.com/plantas-de-casa/como-tirar-o-po-das-plantas-grandes-sem-machucar-as-folhas.html
+- [109] Zamioculca: cuidados básicos para ela durar anos — https://vitrinecity.com/plantas-de-casa/zamioculca-cuidados-basicos-para-ela-durar-anos.html
+- [120] Jiboia: cuidados e como fazer mudas — https://vitrinecity.com/plantas-de-casa/jiboia-cuidados-e-como-fazer-mudas.html
+- [121] Zamioculca: a planta que quase não pede água — https://vitrinecity.com/plantas-de-casa/zamioculca-a-planta-que-quase-nao-pede-agua.html
+- [122] Plantar abacaxi em casa a partir da coroa — https://vitrinecity.com/plantas-de-casa/plantar-abacaxi-em-casa-a-partir-da-coroa.html
+- [123] Mamoeiro no quintal: do plantio à colheita — https://vitrinecity.com/plantas-de-casa/mamoeiro-no-quintal-do-plantio-a-colheita.html
+- [124] Como e quando podar a roseira — https://vitrinecity.com/plantas-de-casa/como-e-quando-podar-a-roseira.html
+- [126] Hortênsia: cuidados e a cor das flores — https://vitrinecity.com/plantas-de-casa/hortensia-cuidados-e-a-cor-das-flores.html
+- [127] Bananeira no quintal: cuidados, cacho e colheita — https://vitrinecity.com/plantas-de-casa/bananeira-no-quintal-cuidados-cacho-e-colheita.html
+- [128] Couve o ano todo: plantio, colheita folha a folha e pragas — https://vitrinecity.com/plantas-de-casa/couve-o-ano-todo-plantio-colheita-folha-a-folha-e-pragas.html
+- [132] Folhas caindo: causas comuns e o que observar — https://vitrinecity.com/plantas-de-casa/folhas-caindo-causas-comuns-e-o-que-observar.html
+- [135] Regar as plantas quando a casa fica fechada no fim de semana — https://vitrinecity.com/plantas-de-casa/regar-as-plantas-quando-a-casa-fica-fechada-no-fim-de-semana.html
+- [139] Como cuidar da zamioculca — https://vitrinecity.com/plantas-de-casa/como-cuidar-da-zamioculca.html
+- [145] Como limpar as folhas do jeito certo — https://vitrinecity.com/plantas-de-casa/como-limpar-as-folhas-do-jeito-certo.html
+- [154] Plantas pra mesa de trabalho — https://vitrinecity.com/plantas-de-casa/plantas-pra-mesa-de-trabalho.html
+- [159] Como cuidar de cactos dentro de casa — https://vitrinecity.com/plantas-de-casa/como-cuidar-de-cactos-dentro-de-casa.html
+- [163] Como cuidar de begônias — https://vitrinecity.com/plantas-de-casa/como-cuidar-de-begonias.html
+- [164] Plantas que combinam com o quarto do casal — https://vitrinecity.com/plantas-de-casa/plantas-que-combinam-com-o-quarto-do-casal.html
+- [169] Como cuidar de peperômia — https://vitrinecity.com/plantas-de-casa/como-cuidar-de-peperomia-2.html
+- [173] Como cuidar de fitônia — https://vitrinecity.com/plantas-de-casa/como-cuidar-de-fitonia.html
+- [175] Folhas amarelas na planta de dentro de casa: o que observar — https://vitrinecity.com/plantas-de-casa/folhas-amarelas-na-planta-de-dentro-de-casa-o-que-observar.html
+- [179] Como cuidar da jiboia dourada — https://vitrinecity.com/plantas-de-casa/como-cuidar-da-jiboia-dourada.html
+- [182] Folhas com pontas marrons: causas comuns e o que observar — https://vitrinecity.com/plantas-de-casa/folhas-com-pontas-marrons-causas-comuns-e-o-que-observar.html
+- [183] Como cuidar da hera dentro de casa — https://vitrinecity.com/plantas-de-casa/como-cuidar-da-hera-dentro-de-casa.html
+- [190] Como cuidar da maranta, a planta rezadeira — https://vitrinecity.com/plantas-de-casa/como-cuidar-da-maranta-a-planta-rezadeira.html
+
+## Prioridade 2 — GENÉRICA (208 páginas): foto genérica sem mostrar o tema do título — trocar em seguida, começando pelas páginas de espécie nomeada do início dos índices
+
+
+### JARDINAGEM (84)
+
+- [8] Orégano — https://vitrinecity.com/jardinagem/oregano.html
+- [10] Capim-limão (capim-cidreira — Cymbopogon citratus) — https://vitrinecity.com/jardinagem/capim-limao-capim-cidreira-cymbopogon-citratus.html
+- [13] Como plantar maracujá e fazer uma parreira simples? — https://vitrinecity.com/jardinagem/como-plantar-maracuja-e-fazer-uma-parreira-simples.html
+- [15] Como cuidar da acerola para dar frutos o ano todo? — https://vitrinecity.com/jardinagem/como-cuidar-da-acerola-para-dar-frutos-o-ano-todo.html
+- [16] Como plantar pitanga no quintal ou em vaso grande? — https://vitrinecity.com/jardinagem/como-plantar-pitanga-no-quintal-ou-em-vaso-grande.html
+- [20] Como fazer uma parreira de uva caseira? — https://vitrinecity.com/jardinagem/como-fazer-uma-parreira-de-uva-caseira.html
+- [22] Como plantar couve em casa — https://vitrinecity.com/jardinagem/como-plantar-couve-em-casa.html
+- [25] Como plantar pimenta em vaso — https://vitrinecity.com/jardinagem/como-plantar-pimenta-em-vaso.html
+- [27] Minhocário caseiro: começar do zero — https://vitrinecity.com/jardinagem/minhocario-caseiro-comecar-do-zero.html
+- [28] Como guardar sementes pro próximo plantio — https://vitrinecity.com/jardinagem/como-guardar-sementes-pro-proximo-plantio.html
+- [35] Formigas na horta: como afastar sem veneno — https://vitrinecity.com/jardinagem/formigas-na-horta-como-afastar-sem-veneno.html
+- [37] Como cuidar da horta quando você viaja — https://vitrinecity.com/jardinagem/como-cuidar-da-horta-quando-voce-viaja.html
+- [38] Solo pobre e duro: como recuperar aos poucos — https://vitrinecity.com/jardinagem/solo-pobre-e-duro-como-recuperar-aos-poucos.html
+- [39] Pimenta em vaso: do plantio à colheita — https://vitrinecity.com/jardinagem/pimenta-em-vaso-do-plantio-a-colheita.html
+- [43] Adubo líquido caseiro: como fazer e usar sem queimar a planta — https://vitrinecity.com/jardinagem/adubo-liquido-caseiro-como-fazer-e-usar-sem-queimar-a-planta.html
+- [45] Ervas que combinam na mesma jardineira — https://vitrinecity.com/jardinagem/ervas-que-combinam-na-mesma-jardineira.html
+- [46] Como proteger a horta do calor forte do verão — https://vitrinecity.com/jardinagem/como-proteger-a-horta-do-calor-forte-do-verao.html
+- [47] Sementeira caseira: como germinar sementes em bandeja — https://vitrinecity.com/jardinagem/sementeira-caseira-como-germinar-sementes-em-bandeja.html
+- [48] O solo precisa de calcário? Só a análise responde — https://vitrinecity.com/jardinagem/o-solo-precisa-de-calcario-so-a-analise-responde.html
+- [49] Ponto de colheita das hortaliças mais comuns — https://vitrinecity.com/jardinagem/ponto-de-colheita-das-hortalicas-mais-comuns.html
+- [50] Horta no outono e inverno: o que plantar no Brasil — https://vitrinecity.com/jardinagem/horta-no-outono-e-inverno-o-que-plantar-no-brasil.html
+- [54] Como controlar pulgões nas plantas sem veneno — https://vitrinecity.com/jardinagem/como-controlar-pulgoes-nas-plantas-sem-veneno.html
+- [56] Rega da horta: de manhã ou no fim da tarde? — https://vitrinecity.com/jardinagem/rega-da-horta-de-manha-ou-no-fim-da-tarde.html
+- [57] Como colher temperos sem matar a planta — https://vitrinecity.com/jardinagem/como-colher-temperos-sem-matar-a-planta.html
+- [59] Plantas companheiras: o que plantar junto na horta — https://vitrinecity.com/jardinagem/plantas-companheiras-o-que-plantar-junto-na-horta-2.html
+- [60] Como guardar sementes para a próxima safra — https://vitrinecity.com/jardinagem/como-guardar-sementes-para-a-proxima-safra.html
+- [63] Como afastar formigas da horta sem veneno — https://vitrinecity.com/jardinagem/como-afastar-formigas-da-horta-sem-veneno.html
+- [64] Ervas que podem dividir o mesmo vaso — https://vitrinecity.com/jardinagem/ervas-que-podem-dividir-o-mesmo-vaso.html
+- [65] Como colher cheiro-verde sem matar a planta — https://vitrinecity.com/jardinagem/como-colher-cheiro-verde-sem-matar-a-planta.html
+- [69] Como proteger mudas novas do sol forte — https://vitrinecity.com/jardinagem/como-proteger-mudas-novas-do-sol-forte.html
+- [70] Rega da horta no verão: horários e cuidados — https://vitrinecity.com/jardinagem/rega-da-horta-no-verao-horarios-e-cuidados.html
+- [71] Como começar uma horta em canteiro no quintal — https://vitrinecity.com/jardinagem/como-comecar-uma-horta-em-canteiro-no-quintal.html
+- [74] Ervas no parapeito da janela da cozinha — https://vitrinecity.com/jardinagem/ervas-no-parapeito-da-janela-da-cozinha.html
+- [75] Como proteger a horta das lagartas sem veneno — https://vitrinecity.com/jardinagem/como-proteger-a-horta-das-lagartas-sem-veneno.html
+- [77] Quando colher as hortaliças: sinais do ponto certo — https://vitrinecity.com/jardinagem/quando-colher-as-hortalicas-sinais-do-ponto-certo.html
+- [79] Horta no inverno: o que plantar na estação fria — https://vitrinecity.com/jardinagem/horta-no-inverno-o-que-plantar-na-estacao-fria.html
+- [88] Sementes ou mudas: o que vale mais a pena em cada caso — https://vitrinecity.com/jardinagem/sementes-ou-mudas-o-que-vale-mais-a-pena-em-cada-caso.html
+- [97] Como colher e guardar ervas e temperos — https://vitrinecity.com/jardinagem/como-colher-e-guardar-ervas-e-temperos.html
+- [99] Como saber a hora certa de colher as hortaliças — https://vitrinecity.com/jardinagem/como-saber-a-hora-certa-de-colher-as-hortalicas.html
+- [100] Horta no inverno: o que plantar na estação fria — https://vitrinecity.com/jardinagem/horta-no-inverno-o-que-plantar-na-estacao-fria-2.html
+- [105] Como cuidar de pimenteiras em vaso — https://vitrinecity.com/jardinagem/como-cuidar-de-pimenteiras-em-vaso.html
+- [107] Como colher rúcula sem matar a planta — https://vitrinecity.com/jardinagem/como-colher-rucula-sem-matar-a-planta.html
+- [109] Como guardar sementes para o próximo plantio — https://vitrinecity.com/jardinagem/como-guardar-sementes-para-o-proximo-plantio.html
+- [116] Terra cansada: como recuperar o canteiro — https://vitrinecity.com/jardinagem/terra-cansada-como-recuperar-o-canteiro.html
+- [120] Horta na sombra parcial: o que plantar — https://vitrinecity.com/jardinagem/horta-na-sombra-parcial-o-que-plantar.html
+- [124] Ervas para chá no quintal — https://vitrinecity.com/jardinagem/ervas-para-cha-no-quintal.html
+- [127] Como guardar sementes para o próximo plantio — https://vitrinecity.com/jardinagem/como-guardar-sementes-para-o-proximo-plantio-2.html
+- [129] Como proteger as mudas do sol forte — https://vitrinecity.com/jardinagem/como-proteger-as-mudas-do-sol-forte.html
+- [130] Colheita de ervas: quando e como cortar — https://vitrinecity.com/jardinagem/colheita-de-ervas-quando-e-como-cortar.html
+- [133] Como fazer adubo líquido caseiro com segurança — https://vitrinecity.com/jardinagem/como-fazer-adubo-liquido-caseiro-com-seguranca.html
+- [138] Plantas companheiras: o que plantar junto na horta — https://vitrinecity.com/jardinagem/plantas-companheiras-o-que-plantar-junto-na-horta-3.html
+- [140] Horta no inverno: o que plantar — https://vitrinecity.com/jardinagem/horta-no-inverno-o-que-plantar.html
+- [143] Como saber se a terra precisa de calcário — https://vitrinecity.com/jardinagem/como-saber-se-a-terra-precisa-de-calcario-2.html
+- [146] Cobertura morta no canteiro: pra que serve e como fazer — https://vitrinecity.com/jardinagem/cobertura-morta-no-canteiro-pra-que-serve-e-como-fazer.html
+- [147] Como guardar sementes pro ano que vem — https://vitrinecity.com/jardinagem/como-guardar-sementes-pro-ano-que-vem.html
+- [150] Horta de inverno: o que plantar no frio — https://vitrinecity.com/jardinagem/horta-de-inverno-o-que-plantar-no-frio.html
+- [153] Como saber se a muda está saudável na hora da compra — https://vitrinecity.com/jardinagem/como-saber-se-a-muda-esta-saudavel-na-hora-da-compra.html
+- [156] Pulgões na horta: o que fazer primeiro — https://vitrinecity.com/jardinagem/pulgoes-na-horta-o-que-fazer-primeiro-2.html
+- [159] Como colher hortaliças na hora certa — https://vitrinecity.com/jardinagem/como-colher-hortalicas-na-hora-certa.html
+- [164] Como reaproveitar a terra velha dos vasos — https://vitrinecity.com/jardinagem/como-reaproveitar-a-terra-velha-dos-vasos.html
+- [165] Plantas que atraem abelhas sem ferrão para o jardim — https://vitrinecity.com/jardinagem/plantas-que-atraem-abelhas-sem-ferrao-para-o-jardim.html
+- [167] Como cuidar da horta na época de muita chuva — https://vitrinecity.com/jardinagem/como-cuidar-da-horta-na-epoca-de-muita-chuva.html
+- [168] Como saber quando colher a mandioca — https://vitrinecity.com/jardinagem/como-saber-quando-colher-a-mandioca.html
+- [180] Como guardar sementes para o próximo plantio — https://vitrinecity.com/jardinagem/como-guardar-sementes-para-o-proximo-plantio-3.html
+- [188] Como saber a hora certa de colher ervas e temperos — https://vitrinecity.com/jardinagem/como-saber-a-hora-certa-de-colher-ervas-e-temperos.html
+- [190] Como aproveitar a água da chuva nas plantas com segurança — https://vitrinecity.com/jardinagem/como-aproveitar-a-agua-da-chuva-nas-plantas-com-seguranca.html
+- [193] Como fazer mudas de alecrim com galhos (estaquia) — https://vitrinecity.com/jardinagem/como-fazer-mudas-de-alecrim-com-galhos-estaquia.html
+- [195] Como adubar a horta com composto orgânico ao longo do ano — https://vitrinecity.com/jardinagem/como-adubar-a-horta-com-composto-organico-ao-longo-do-ano.html
+- [196] Como descobrir por que as folhas da planta estão amarelando — https://vitrinecity.com/jardinagem/como-descobrir-por-que-as-folhas-da-planta-estao-amarelando.html
+- [197] Como plantar coentro sem ele espigar rápido demais — https://vitrinecity.com/jardinagem/como-plantar-coentro-sem-ele-espigar-rapido-demais.html
+- [199] Como proteger as mudas dos pássaros sem machucar os bichos — https://vitrinecity.com/jardinagem/como-proteger-as-mudas-dos-passaros-sem-machucar-os-bichos.html
+- [215] Como proteger a horta do sol forte do verão? — https://vitrinecity.com/jardinagem/como-proteger-a-horta-do-sol-forte-do-verao.html
+- [216] Pragas na horta: pulgão e lagarta — como controlar sem veneno? — https://vitrinecity.com/jardinagem/pragas-na-horta-pulgao-e-lagarta-como-controlar-sem-veneno.html
+- [217] Como colher couve e cheiro-verde sem matar a planta? — https://vitrinecity.com/jardinagem/como-colher-couve-e-cheiro-verde-sem-matar-a-planta.html
+- [219] Como guardar sementes das próprias plantas para o próximo plantio? — https://vitrinecity.com/jardinagem/como-guardar-sementes-das-proprias-plantas-para-o-proximo-plantio.html
+- [220] Horta para quem tem dor nas costas: como fazer um canteiro elevado? — https://vitrinecity.com/jardinagem/horta-para-quem-tem-dor-nas-costas-como-fazer-um-canteiro-elevado.html
+- [235] Como fazer a drenagem do vaso para a raiz não apodrecer? — https://vitrinecity.com/jardinagem/como-fazer-a-drenagem-do-vaso-para-a-raiz-nao-apodrecer.html
+- [236] Como adubar plantas de vaso sem queimar as raízes? — https://vitrinecity.com/jardinagem/como-adubar-plantas-de-vaso-sem-queimar-as-raizes.html
+- [238] Como proteger os vasos da chuva forte e do vento? — https://vitrinecity.com/jardinagem/como-proteger-os-vasos-da-chuva-forte-e-do-vento.html
+- [244] Como cultivar manjericão, salsa e cebolinha em casa? — https://vitrinecity.com/jardinagem/como-cultivar-manjericao-salsa-e-cebolinha-em-casa.html
+- [245] Couve forte e sem pragas: quais cuidados ajudam? — https://vitrinecity.com/jardinagem/couve-forte-e-sem-pragas-quais-cuidados-ajudam.html
+- [256] Pragas mais comuns nas plantas: o que observar primeiro? — https://vitrinecity.com/jardinagem/pragas-mais-comuns-nas-plantas-o-que-observar-primeiro.html
+- [258] Como colher e guardar ervas frescas por mais tempo? — https://vitrinecity.com/jardinagem/como-colher-e-guardar-ervas-frescas-por-mais-tempo.html
+- [264] Por que cobrir o solo com folhas e palha? — https://vitrinecity.com/jardinagem/por-que-cobrir-o-solo-com-folhas-e-palha.html
+
+### PLANTAS DE CASA (124)
+
+- [4] Planta para presentear: como escolher sem errar? — https://vitrinecity.com/plantas-de-casa/planta-para-presentear-como-escolher-sem-errar.html
+- [7] Como limpar as folhas das plantas grandes? — https://vitrinecity.com/plantas-de-casa/como-limpar-as-folhas-das-plantas-grandes.html
+- [10] Jiboia: cultivar na água ou na terra? — https://vitrinecity.com/plantas-de-casa/jiboia-cultivar-na-agua-ou-na-terra.html
+- [12] Antúrio: cuidados para manter a planta saudável — https://vitrinecity.com/plantas-de-casa/anturio-cuidados-para-manter-a-planta-saudavel.html
+- [13] Peperômia: cuidados simples para dentro de casa — https://vitrinecity.com/plantas-de-casa/peperomia-cuidados-simples-para-dentro-de-casa.html
+- [14] Figueira-lira (fícus lyrata): luz certa e por que as folhas caem — https://vitrinecity.com/plantas-de-casa/figueira-lira-ficus-lyrata-luz-certa-e-por-que-as-folhas-caem.html
+- [15] Cacto dentro de casa: a luz de que ele precisa de verdade — https://vitrinecity.com/plantas-de-casa/cacto-dentro-de-casa-a-luz-de-que-ele-precisa-de-verdade.html
+- [16] Suculenta estiolada (esticada e fraca): o que aconteceu e o que dá para fazer — https://vitrinecity.com/plantas-de-casa/suculenta-estiolada-esticada-e-fraca-o-que-aconteceu-e-o-que-da-para-fazer.html
+- [17] Cochonilha nas plantas: como identificar e tratar com segurança — https://vitrinecity.com/plantas-de-casa/cochonilha-nas-plantas-como-identificar-e-tratar-com-seguranca.html
+- [18] Pulgão e ácaro em plantas de casa: controle seguro passo a passo — https://vitrinecity.com/plantas-de-casa/pulgao-e-acaro-em-plantas-de-casa-controle-seguro-passo-a-passo.html
+- [19] Peperômia — fácil — https://vitrinecity.com/plantas-de-casa/peperomia-facil.html
+- [20] Maranta (rezadeira) — médio — https://vitrinecity.com/plantas-de-casa/maranta-rezadeira-medio.html
+- [21] Calathea — médio — https://vitrinecity.com/plantas-de-casa/calathea-medio.html
+- [22] Fitônia — médio — https://vitrinecity.com/plantas-de-casa/fitonia-medio.html
+- [24] Palmeira ráfis — fácil a médio — https://vitrinecity.com/plantas-de-casa/palmeira-rafis-facil-a-medio.html
+- [25] Dracena — fácil — https://vitrinecity.com/plantas-de-casa/dracena-facil.html
+- [30] Como cuidar de peperômia — https://vitrinecity.com/plantas-de-casa/como-cuidar-de-peperomia.html
+- [31] Maranta e calathea: por que a folha enrola e como cuidar — https://vitrinecity.com/plantas-de-casa/maranta-e-calathea-por-que-a-folha-enrola-e-como-cuidar.html
+- [32] Como cuidar de hera dentro de casa — https://vitrinecity.com/plantas-de-casa/como-cuidar-de-hera-dentro-de-casa.html
+- [35] Vaso autoirrigável: quando ajuda e quando não resolve — https://vitrinecity.com/plantas-de-casa/vaso-autoirrigavel-quando-ajuda-e-quando-nao-resolve.html
+- [36] Como limpar as folhas das plantas de dentro de casa — https://vitrinecity.com/plantas-de-casa/como-limpar-as-folhas-das-plantas-de-dentro-de-casa.html
+- [37] Planta no quarto: o que é verdade e o que é mito — https://vitrinecity.com/plantas-de-casa/planta-no-quarto-o-que-e-verdade-e-o-que-e-mito.html
+- [38] Como escolher a primeira planta para apartamento — https://vitrinecity.com/plantas-de-casa/como-escolher-a-primeira-planta-para-apartamento.html
+- [39] Jiboia: o guia completo da planta mais fácil de ter — https://vitrinecity.com/plantas-de-casa/jiboia-o-guia-completo-da-planta-mais-facil-de-ter.html
+- [42] Plantas na cozinha: o que funciona perto do fogão e da pia — https://vitrinecity.com/plantas-de-casa/plantas-na-cozinha-o-que-funciona-perto-do-fogao-e-da-pia.html
+- [43] Planta e ar-condicionado: como proteger do ar seco e frio — https://vitrinecity.com/plantas-de-casa/planta-e-ar-condicionado-como-proteger-do-ar-seco-e-frio.html
+- [45] Plantas pendentes: espécies e como pendurar com segurança — https://vitrinecity.com/plantas-de-casa/plantas-pendentes-especies-e-como-pendurar-com-seguranca.html
+- [46] Planta nova em casa: a adaptação nos primeiros 30 dias — https://vitrinecity.com/plantas-de-casa/planta-nova-em-casa-a-adaptacao-nos-primeiros-30-dias.html
+- [47] Folhas amarelas: as causas além do excesso de água — https://vitrinecity.com/plantas-de-casa/folhas-amarelas-as-causas-alem-do-excesso-de-agua.html
+- [49] Como cuidar da peperômia dentro de casa — https://vitrinecity.com/plantas-de-casa/como-cuidar-da-peperomia-dentro-de-casa.html
+- [50] Maranta, a planta que &quot;reza&quot;: cuidados completos — https://vitrinecity.com/plantas-de-casa/maranta-a-planta-que-reza-cuidados-completos.html
+- [51] Begônia dentro de casa sem apodrecer — https://vitrinecity.com/plantas-de-casa/begonia-dentro-de-casa-sem-apodrecer.html
+- [52] Como dividir uma touceira e multiplicar a planta — https://vitrinecity.com/plantas-de-casa/como-dividir-uma-touceira-e-multiplicar-a-planta.html
+- [54] Sede ou afogada? Como diferenciar os sinais — https://vitrinecity.com/plantas-de-casa/sede-ou-afogada-como-diferenciar-os-sinais.html
+- [55] Vaso autoirrigável: como funciona e quando vale a pena — https://vitrinecity.com/plantas-de-casa/vaso-autoirrigavel-como-funciona-e-quando-vale-a-pena.html
+- [57] Singônio: cuidados e como fazer mudas — https://vitrinecity.com/plantas-de-casa/singonio-cuidados-e-como-fazer-mudas.html
+- [58] Como girar os vasos para a planta crescer por igual — https://vitrinecity.com/plantas-de-casa/como-girar-os-vasos-para-a-planta-crescer-por-igual.html
+- [60] Plantas para escritório sem janela: o que realmente aguenta — https://vitrinecity.com/plantas-de-casa/plantas-para-escritorio-sem-janela-o-que-realmente-aguenta.html
+- [63] Pontas marrons nas folhas: as causas mais comuns — https://vitrinecity.com/plantas-de-casa/pontas-marrons-nas-folhas-as-causas-mais-comuns.html
+- [66] Como adubar plantas de dentro de casa sem exagerar — https://vitrinecity.com/plantas-de-casa/como-adubar-plantas-de-dentro-de-casa-sem-exagerar.html
+- [67] Fungo branco no substrato: o que é e o que fazer — https://vitrinecity.com/plantas-de-casa/fungo-branco-no-substrato-o-que-e-e-o-que-fazer.html
+- [68] Por que girar os vasos de vez em quando — https://vitrinecity.com/plantas-de-casa/por-que-girar-os-vasos-de-vez-em-quando.html
+- [71] Planta-aranha ou clorofito: cuidados e como aproveitar as mudinhas — https://vitrinecity.com/plantas-de-casa/planta-aranha-ou-clorofito-cuidados-e-como-aproveitar-as-mudinhas.html
+- [72] Como saber se a planta está recebendo pouca luz — https://vitrinecity.com/plantas-de-casa/como-saber-se-a-planta-esta-recebendo-pouca-luz.html
+- [73] Folhas com bordas secas e crocantes: o que pode ser — https://vitrinecity.com/plantas-de-casa/folhas-com-bordas-secas-e-crocantes-o-que-pode-ser.html
+- [74] Como limpar as folhas das plantas de dentro de casa — https://vitrinecity.com/plantas-de-casa/como-limpar-as-folhas-das-plantas-de-dentro-de-casa-2.html
+- [75] Vaso grande demais para a planta: que problemas pode causar — https://vitrinecity.com/plantas-de-casa/vaso-grande-demais-para-a-planta-que-problemas-pode-causar.html
+- [76] Voltei de viagem e a planta está murcha: como recuperar com calma — https://vitrinecity.com/plantas-de-casa/voltei-de-viagem-e-a-planta-esta-murcha-como-recuperar-com-calma.html
+- [77] Plantas para quem viaja muito e passa dias fora — https://vitrinecity.com/plantas-de-casa/plantas-para-quem-viaja-muito-e-passa-dias-fora.html
+- [80] Jiboia: pendente no alto ou subindo no suporte? — https://vitrinecity.com/plantas-de-casa/jiboia-pendente-no-alto-ou-subindo-no-suporte.html
+- [83] Como cuidar de begônia dentro de casa — https://vitrinecity.com/plantas-de-casa/como-cuidar-de-begonia-dentro-de-casa.html
+- [85] Como cuidar de antúrio dentro de casa — https://vitrinecity.com/plantas-de-casa/como-cuidar-de-anturio-dentro-de-casa.html
+- [86] Plantas para a mesa de trabalho — https://vitrinecity.com/plantas-de-casa/plantas-para-a-mesa-de-trabalho.html
+- [87] Por que girar os vasos de vez em quando — https://vitrinecity.com/plantas-de-casa/por-que-girar-os-vasos-de-vez-em-quando-2.html
+- [88] Cochonilha e pulgão nas folhas: como identificar e o que fazer — https://vitrinecity.com/plantas-de-casa/cochonilha-e-pulgao-nas-folhas-como-identificar-e-o-que-fazer.html
+- [89] Como cuidar de violetas africanas — https://vitrinecity.com/plantas-de-casa/como-cuidar-de-violetas-africanas.html
+- [94] Plantas pendentes: ideias e cuidados — https://vitrinecity.com/plantas-de-casa/plantas-pendentes-ideias-e-cuidados.html
+- [96] Vaso sem furo: como usar como cachepô sem matar a planta — https://vitrinecity.com/plantas-de-casa/vaso-sem-furo-como-usar-como-cachepo-sem-matar-a-planta.html
+- [97] Como limpar as folhas e o que NÃO passar nelas — https://vitrinecity.com/plantas-de-casa/como-limpar-as-folhas-e-o-que-nao-passar-nelas.html
+- [98] Plantas para presentear: como escolher uma que a pessoa consiga cuidar — https://vitrinecity.com/plantas-de-casa/plantas-para-presentear-como-escolher-uma-que-a-pessoa-consiga-cuidar.html
+- [99] Como cuidar de peperômia dentro de casa — https://vitrinecity.com/plantas-de-casa/como-cuidar-de-peperomia-dentro-de-casa.html
+- [100] Plantas para a mesa de trabalho: opções e cuidados — https://vitrinecity.com/plantas-de-casa/plantas-para-a-mesa-de-trabalho-opcoes-e-cuidados.html
+- [101] Luz no inverno: como ajudar as plantas nos dias mais curtos — https://vitrinecity.com/plantas-de-casa/luz-no-inverno-como-ajudar-as-plantas-nos-dias-mais-curtos.html
+- [103] Como podar e guiar a hera dentro de casa — https://vitrinecity.com/plantas-de-casa/como-podar-e-guiar-a-hera-dentro-de-casa.html
+- [104] Plantas que pedem pouca água: opções para quem viaja — https://vitrinecity.com/plantas-de-casa/plantas-que-pedem-pouca-agua-opcoes-para-quem-viaja.html
+- [105] Como saber se a planta precisa de um vaso maior — https://vitrinecity.com/plantas-de-casa/como-saber-se-a-planta-precisa-de-um-vaso-maior.html
+- [106] Begônia dentro de casa: cuidados básicos — https://vitrinecity.com/plantas-de-casa/begonia-dentro-de-casa-cuidados-basicos.html
+- [108] Plantas para varanda com vento: escolhas e proteção — https://vitrinecity.com/plantas-de-casa/plantas-para-varanda-com-vento-escolhas-e-protecao.html
+- [110] Plantas para a cozinha: quais aguentam o vapor e a gordura — https://vitrinecity.com/plantas-de-casa/plantas-para-a-cozinha-quais-aguentam-o-vapor-e-a-gordura.html
+- [113] Plantas para quem viaja muito e fica dias fora — https://vitrinecity.com/plantas-de-casa/plantas-para-quem-viaja-muito-e-fica-dias-fora.html
+- [114] Espada-de-são-jorge: cuidados e onde colocar — https://vitrinecity.com/plantas-de-casa/espada-de-sao-jorge-cuidados-e-onde-colocar.html
+- [115] Erros ao adubar plantas de casa — https://vitrinecity.com/plantas-de-casa/erros-ao-adubar-plantas-de-casa.html
+- [116] Plantas pendentes para prateleira: opções e cuidados — https://vitrinecity.com/plantas-de-casa/plantas-pendentes-para-prateleira-opcoes-e-cuidados.html
+- [117] Como tentar recuperar uma planta murcha — https://vitrinecity.com/plantas-de-casa/como-tentar-recuperar-uma-planta-murcha.html
+- [118] Luz artificial para plantas: quando ajuda e quando não precisa — https://vitrinecity.com/plantas-de-casa/luz-artificial-para-plantas-quando-ajuda-e-quando-nao-precisa.html
+- [129] Peperômia: cuidados completos — https://vitrinecity.com/plantas-de-casa/peperomia-cuidados-completos.html
+- [130] Plantas para a mesa de trabalho em casa — https://vitrinecity.com/plantas-de-casa/plantas-para-a-mesa-de-trabalho-em-casa.html
+- [131] Como acostumar a planta a um novo lugar da casa — https://vitrinecity.com/plantas-de-casa/como-acostumar-a-planta-a-um-novo-lugar-da-casa.html
+- [133] Como escolher substrato pronto para plantas de dentro de casa — https://vitrinecity.com/plantas-de-casa/como-escolher-substrato-pronto-para-plantas-de-dentro-de-casa.html
+- [134] Plantas para corredor com pouca luz — https://vitrinecity.com/plantas-de-casa/plantas-para-corredor-com-pouca-luz.html
+- [136] Maranta: por que as folhas se mexem? — https://vitrinecity.com/plantas-de-casa/maranta-por-que-as-folhas-se-mexem.html
+- [137] Como limpar o vaso por dentro e por fora na troca — https://vitrinecity.com/plantas-de-casa/como-limpar-o-vaso-por-dentro-e-por-fora-na-troca.html
+- [138] Plantas para dar de presente: como escolher — https://vitrinecity.com/plantas-de-casa/plantas-para-dar-de-presente-como-escolher.html
+- [140] Plantas para a cozinha — https://vitrinecity.com/plantas-de-casa/plantas-para-a-cozinha.html
+- [141] Como saber se a planta precisa de mais luz — https://vitrinecity.com/plantas-de-casa/como-saber-se-a-planta-precisa-de-mais-luz.html
+- [142] Vasos autoirrigáveis: como funcionam e como usar — https://vitrinecity.com/plantas-de-casa/vasos-autoirrigaveis-como-funcionam-e-como-usar.html
+- [143] Como cuidar da peperômia — https://vitrinecity.com/plantas-de-casa/como-cuidar-da-peperomia.html
+- [144] Planta nova em casa: quarentena e adaptação — https://vitrinecity.com/plantas-de-casa/planta-nova-em-casa-quarentena-e-adaptacao.html
+- [146] Sinais de excesso de adubo nas plantas — https://vitrinecity.com/plantas-de-casa/sinais-de-excesso-de-adubo-nas-plantas.html
+- [147] Plantas para prateleira alta — https://vitrinecity.com/plantas-de-casa/plantas-para-prateleira-alta.html
+- [148] Como escolher a planta certa para cada cômodo — https://vitrinecity.com/plantas-de-casa/como-escolher-a-planta-certa-para-cada-comodo.html
+- [149] Como escolher plantas pra quem viaja muito — https://vitrinecity.com/plantas-de-casa/como-escolher-plantas-pra-quem-viaja-muito.html
+- [150] Planta na escada e no corredor: o que funciona — https://vitrinecity.com/plantas-de-casa/planta-na-escada-e-no-corredor-o-que-funciona.html
+- [151] Como recuperar uma planta com folhas amarelas — https://vitrinecity.com/plantas-de-casa/como-recuperar-uma-planta-com-folhas-amarelas.html
+- [153] Como fazer a planta crescer mais cheia e bonita — https://vitrinecity.com/plantas-de-casa/como-fazer-a-planta-crescer-mais-cheia-e-bonita.html
+- [155] Sinais de pragas nas folhas e o que fazer primeiro — https://vitrinecity.com/plantas-de-casa/sinais-de-pragas-nas-folhas-e-o-que-fazer-primeiro.html
+- [157] Planta nova em casa: os primeiros 30 dias — https://vitrinecity.com/plantas-de-casa/planta-nova-em-casa-os-primeiros-30-dias.html
+- [160] Plantas para o hall de entrada — https://vitrinecity.com/plantas-de-casa/plantas-para-o-hall-de-entrada.html
+- [161] Como saber se a planta precisa de mais luz — https://vitrinecity.com/plantas-de-casa/como-saber-se-a-planta-precisa-de-mais-luz-2.html
+- [162] Vasos autoirrigáveis: como funcionam e quando valem a pena — https://vitrinecity.com/plantas-de-casa/vasos-autoirrigaveis-como-funcionam-e-quando-valem-a-pena.html
+- [165] Como recuperar a planta depois das férias — https://vitrinecity.com/plantas-de-casa/como-recuperar-a-planta-depois-das-ferias.html
+- [166] Adubo em casa: o que pode e o que não pode colocar no vaso — https://vitrinecity.com/plantas-de-casa/adubo-em-casa-o-que-pode-e-o-que-nao-pode-colocar-no-vaso.html
+- [167] Como escolher a planta certa para cada cômodo — https://vitrinecity.com/plantas-de-casa/como-escolher-a-planta-certa-para-cada-comodo-2.html
+- [168] Cuidados com as plantas no outono — https://vitrinecity.com/plantas-de-casa/cuidados-com-as-plantas-no-outono.html
+- [170] Plantas para a mesa de trabalho — https://vitrinecity.com/plantas-de-casa/plantas-para-a-mesa-de-trabalho-2.html
+- [171] Como saber se a planta precisa de mais luz — https://vitrinecity.com/plantas-de-casa/como-saber-se-a-planta-precisa-de-mais-luz-3.html
+- [172] Vasos decorativos: como escolher sem prejudicar a planta — https://vitrinecity.com/plantas-de-casa/vasos-decorativos-como-escolher-sem-prejudicar-a-planta.html
+- [174] Plantas para prateleira alta — https://vitrinecity.com/plantas-de-casa/plantas-para-prateleira-alta-2.html
+- [176] Como limpar as folhas das plantas de dentro de casa — https://vitrinecity.com/plantas-de-casa/como-limpar-as-folhas-das-plantas-de-dentro-de-casa-3.html
+- [177] Plantas em casa com ar-condicionado — https://vitrinecity.com/plantas-de-casa/plantas-em-casa-com-ar-condicionado.html
+- [178] Como montar um trio de vasos na sala — https://vitrinecity.com/plantas-de-casa/como-montar-um-trio-de-vasos-na-sala.html
+- [180] Plantas para uma varanda com muito vento — https://vitrinecity.com/plantas-de-casa/plantas-para-uma-varanda-com-muito-vento.html
+- [181] Como saber se o vaso ficou pequeno demais para a planta — https://vitrinecity.com/plantas-de-casa/como-saber-se-o-vaso-ficou-pequeno-demais-para-a-planta.html
+- [184] Plantas para a mesa de cabeceira — https://vitrinecity.com/plantas-de-casa/plantas-para-a-mesa-de-cabeceira.html
+- [185] Como acostumar a planta a um lugar novo — https://vitrinecity.com/plantas-de-casa/como-acostumar-a-planta-a-um-lugar-novo.html
+- [186] Vasos autoirrigáveis: quando eles ajudam — https://vitrinecity.com/plantas-de-casa/vasos-autoirrigaveis-quando-eles-ajudam.html
+- [187] Como cuidar das plantas quando viajar por poucos dias — https://vitrinecity.com/plantas-de-casa/como-cuidar-das-plantas-quando-viajar-por-poucos-dias.html
+- [189] Como cuidar da peperômia dentro de casa — https://vitrinecity.com/plantas-de-casa/como-cuidar-da-peperomia-dentro-de-casa-2.html
+- [191] Como saber se a planta de dentro de casa está recebendo pouca luz — https://vitrinecity.com/plantas-de-casa/como-saber-se-a-planta-de-dentro-de-casa-esta-recebendo-pouca-luz.html
+- [192] Como limpar as folhas das plantas de casa — https://vitrinecity.com/plantas-de-casa/como-limpar-as-folhas-das-plantas-de-casa.html
+- [193] Como trocar a planta de vaso sem estressar a planta — https://vitrinecity.com/plantas-de-casa/como-trocar-a-planta-de-vaso-sem-estressar-a-planta.html
+- [195] Como acabar com os mosquitinhos dos vasos de dentro de casa — https://vitrinecity.com/plantas-de-casa/como-acabar-com-os-mosquitinhos-dos-vasos-de-dentro-de-casa.html
+- [197] Como regar as plantas de casa no inverno — https://vitrinecity.com/plantas-de-casa/como-regar-as-plantas-de-casa-no-inverno.html
+- [198] Como identificar e remover cochonilha das plantas de casa — https://vitrinecity.com/plantas-de-casa/como-identificar-e-remover-cochonilha-das-plantas-de-casa.html
