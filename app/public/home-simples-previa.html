@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Prévia da página inicial simples da Vitrine City — navegação direta, letras grandes, busca fácil e destaque apenas de lojas reais.">
+<title>Vitrine City — Prévia da Página Inicial Simples</title>
+<style>
+  :root{
+    --bg:#f8fafc;
+    --surface:#ffffff;
+    --ink:#0f172a;
+    --navy:#0b2860;
+    --muted:#334155;
+    --blue:#0f4db8;
+    --blue-dark:#0a398a;
+    --gold:#ffc628;
+    --focus:#d97706;
+    --green:#157347;
+    --green-dark:#0f5635;
+    --border:#cbd5e1;
+    --soft-blue:#eff6ff;
+    --soft-warn:#fffbeb;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    font-size:20px;
+    line-height:1.6;
+  }
+  .skip-link{
+    position:absolute;left:-9999px;top:8px;
+    background:var(--navy);color:#fff;
+    padding:16px 20px;border-radius:12px;
+    font-weight:700;text-decoration:none;z-index:100;
+  }
+  .skip-link:focus{left:12px;outline:4px solid var(--gold);outline-offset:3px}
+
+  a:focus-visible,button:focus-visible,input:focus-visible{
+    outline:4px solid var(--focus);
+    outline-offset:3px;
+  }
+
+  .preview-bar{
+    background:#e2e8f0;
+    color:var(--navy);
+    text-align:center;
+    padding:10px 16px;
+    font-size:15px;
+    font-weight:700;
+    border-bottom:1px solid var(--border);
+  }
+  .preview-bar a{color:var(--blue);font-weight:700}
+
+  header{
+    background:var(--navy);
+    color:#fff;
+    border-bottom:4px solid var(--gold);
+  }
+  .header-inner{
+    max-width:960px;
+    margin:0 auto;
+    padding:16px 20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    flex-wrap:wrap;
+  }
+  .brand{
+    color:#fff;
+    text-decoration:none;
+    font-size:1.7rem;
+    font-weight:800;
+    letter-spacing:-0.01em;
+    min-height:56px;
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+  }
+  .brand span{color:var(--gold)}
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    min-height:56px;
+    padding:14px 22px;
+    border-radius:14px;
+    font-size:19px;
+    font-weight:700;
+    text-decoration:none;
+    border:2px solid transparent;
+    cursor:pointer;
+    line-height:1.2;
+    text-align:center;
+  }
+  .btn-primary{background:var(--blue);color:#fff}
+  .btn-primary:hover{background:var(--blue-dark)}
+  .btn-whatsapp{background:var(--green);color:#fff}
+  .btn-whatsapp:hover{background:var(--green-dark)}
+  .btn-outline{background:#fff;color:var(--navy);border-color:var(--navy)}
+  .btn-outline:hover{background:var(--soft-blue)}
+  .btn-header-wa{
+    background:var(--gold);
+    color:var(--navy);
+    font-size:18px;
+  }
+  .btn-header-wa:hover{background:#f5b700}
+
+  main{
+    max-width:960px;
+    margin:0 auto;
+    padding:32px 20px 64px;
+  }
+
+  .hero{
+    background:var(--surface);
+    border:2px solid var(--border);
+    border-radius:22px;
+    padding:36px 28px;
+    text-align:center;
+    box-shadow:0 4px 16px rgba(15,23,42,.06);
+  }
+  .hero h1{
+    margin:0 0 10px;
+    font-size:clamp(1.9rem,4.8vw,2.6rem);
+    line-height:1.2;
+    color:var(--navy);
+  }
+  .hero p.lead{
+    margin:0 auto 24px;
+    max-width:620px;
+    color:var(--muted);
+    font-size:20px;
+  }
+
+  .search-form{
+    max-width:740px;
+    margin:0 auto;
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+  }
+  .search-label{
+    position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);
+  }
+  .search-input{
+    flex:1 1 320px;
+    min-height:60px;
+    padding:14px 20px;
+    font-size:20px;
+    color:var(--ink);
+    background:#fff;
+    border:2px solid var(--navy);
+    border-radius:14px;
+  }
+  .search-input::placeholder{color:#475569}
+  .search-actions{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+  }
+  .search-actions .btn{min-width:130px}
+  .btn-clear{
+    background:#f1f5f9;
+    color:var(--navy);
+    border:2px solid var(--navy);
+    display:none;
+  }
+  .btn-clear.visible{display:inline-flex}
+  .btn-clear:hover{background:#e2e8f0}
+
+  .quick-tips{
+    margin:18px auto 0;
+    max-width:740px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    font-size:17px;
+    color:var(--muted);
+  }
+  .chip{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:56px;
+    padding:10px 18px;
+    border-radius:999px;
+    border:2px solid var(--blue);
+    background:var(--soft-blue);
+    color:var(--navy);
+    font-size:18px;
+    font-weight:700;
+    cursor:pointer;
+  }
+  .chip:hover{background:#dbeafe}
+
+  .results-box{
+    max-width:740px;
+    margin:24px auto 0;
+    text-align:left;
+    display:none;
+  }
+  .results-box.active{display:block}
+  .results-count{
+    font-size:18px;
+    font-weight:700;
+    color:var(--navy);
+    margin:0 0 12px;
+  }
+  .result-list{
+    list-style:none;
+    padding:0;
+    margin:0;
+    display:grid;
+    gap:12px;
+  }
+  .result-item a{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    min-height:64px;
+    padding:16px 20px;
+    background:#fff;
+    border:2px solid var(--border);
+    border-left:6px solid var(--blue);
+    border-radius:14px;
+    text-decoration:none;
+    color:var(--navy);
+  }
+  .result-item a:hover{background:var(--soft-blue);border-color:var(--blue)}
+  .result-item strong{font-size:20px;line-height:1.3}
+  .result-item span{font-size:17px;color:var(--muted);margin-top:4px}
+
+  .empty-state{
+    background:var(--soft-warn);
+    border:2px solid #d97706;
+    border-radius:16px;
+    padding:24px;
+    color:var(--ink);
+  }
+  .empty-state h2{
+    margin:0 0 10px;
+    font-size:22px;
+    color:var(--navy);
+  }
+  .empty-state p{margin:0 0 18px;font-size:19px}
+  .empty-actions{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+  }
+
+  section.block{margin-top:42px}
+  section.block h2{
+    margin:0 0 8px;
+    font-size:clamp(1.45rem,3.5vw,1.9rem);
+    color:var(--navy);
+  }
+  section.block .sub{
+    margin:0 0 20px;
+    color:var(--muted);
+    font-size:19px;
+  }
+
+  .cat-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(270px,1fr));
+    gap:14px;
+  }
+  .cat-card{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    min-height:76px;
+    padding:16px 18px;
+    background:var(--surface);
+    border:2px solid var(--border);
+    border-radius:var(--radius);
+    text-decoration:none;
+    color:var(--navy);
+  }
+  .cat-card:hover{
+    border-color:var(--blue);
+    background:var(--soft-blue);
+  }
+  .cat-icon{
+    font-size:28px;
+    line-height:1;
+    flex:0 0 auto;
+  }
+  .cat-card strong{
+    display:block;
+    font-size:20px;
+    line-height:1.25;
+  }
+  .cat-card small{
+    display:block;
+    font-size:16px;
+    color:var(--muted);
+    margin-top:2px;
+  }
+
+  .store-card{
+    background:var(--surface);
+    border:2px solid #157347;
+    border-radius:20px;
+    overflow:hidden;
+    display:grid;
+    grid-template-columns:minmax(260px,1fr) 1.2fr;
+    box-shadow:0 4px 16px rgba(15,23,42,.06);
+  }
+  .store-media{
+    background:#163c28;
+    min-height:240px;
+  }
+  .store-media img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+  }
+  .store-body{
+    padding:26px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+  }
+  .store-badge{
+    display:inline-block;
+    align-self:flex-start;
+    background:#dcfce7;
+    color:#14532d;
+    border:1px solid #86efac;
+    border-radius:999px;
+    padding:6px 14px;
+    font-size:15px;
+    font-weight:800;
+    margin-bottom:12px;
+  }
+  .store-body h3{
+    margin:0 0 10px;
+    font-size:28px;
+    color:var(--navy);
+  }
+  .store-body p{
+    margin:0 0 20px;
+    color:var(--muted);
+    font-size:19px;
+  }
+  .store-actions{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+  }
+
+  .help-box{
+    background:var(--surface);
+    border:2px solid var(--navy);
+    border-radius:20px;
+    padding:28px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    flex-wrap:wrap;
+  }
+  .help-box h2{margin:0 0 6px}
+  .help-box p{margin:0;color:var(--muted);max-width:520px}
+  .help-actions{display:flex;gap:12px;flex-wrap:wrap}
+
+  footer{
+    background:var(--navy);
+    color:#e2e8f0;
+    padding:28px 20px;
+    text-align:center;
+    font-size:17px;
+  }
+  footer .foot-links{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    flex-wrap:wrap;
+    margin:14px 0 10px;
+  }
+  footer a{
+    color:var(--gold);
+    font-weight:700;
+    text-decoration:underline;
+    min-height:56px;
+    padding:10px 14px;
+    display:inline-flex;
+    align-items:center;
+  }
+
+  @media(max-width:720px){
+    body{font-size:19px}
+    .hero{padding:24px 18px}
+    .search-actions{width:100%}
+    .search-actions .btn{flex:1 1 100%}
+    .store-card{grid-template-columns:1fr}
+    .store-media{max-height:240px}
+    .store-actions .btn,.help-actions .btn,.empty-actions .btn{width:100%}
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+<div class="preview-bar" role="note">
+  Prévia da Página Inicial Simples (para QC do Ludo) · <a href="/">Ver página inicial atual</a>
+</div>
+
+<header>
+  <div class="header-inner">
+    <a class="brand" href="/home-simples-previa.html" aria-label="Vitrine City — Início">Vitrine <span>City</span></a>
+    <a class="btn btn-header-wa" href="https://wa.me/5562991000853" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="hero" aria-labelledby="titulo-busca">
+    <h1 id="titulo-busca">O que você procura hoje?</h1>
+    <p class="lead">Digite o que precisa abaixo ou toque em um dos assuntos grandes. Tudo simples e direto.</p>
+
+    <form class="search-form" id="busca-form" role="search" novalidate>
+      <label class="search-label" for="campo-busca">Buscar na Vitrine City</label>
+      <input
+        id="campo-busca"
+        class="search-input"
+        type="search"
+        name="q"
+        autocomplete="off"
+        placeholder="Ex.: oração, receita, cebolinha, terra, air fryer..."
+      >
+      <div class="search-actions">
+        <button class="btn btn-primary" type="submit">Buscar</button>
+        <button class="btn btn-clear" type="button" id="btn-limpar">Limpar</button>
+      </div>
+    </form>
+
+    <div class="quick-tips" aria-label="Sugestões rápidas de busca">
+      <span>Sugestões:</span>
+      <button type="button" class="chip" data-term="oração">Oração</button>
+      <button type="button" class="chip" data-term="ano novo">Cores no Ano Novo</button>
+      <button type="button" class="chip" data-term="pão de queijo">Pão de queijo</button>
+      <button type="button" class="chip" data-term="agrotécnica">Agrotécnica</button>
+    </div>
+
+    <div class="results-box" id="caixa-resultados" aria-live="polite" role="region" aria-label="Resultados da busca"></div>
+  </section>
+
+  <section class="block" aria-labelledby="titulo-assuntos">
+    <h2 id="titulo-assuntos">Escolha um assunto</h2>
+    <p class="sub">Toque em qualquer botão grande abaixo para ler ou ver opções.</p>
+
+    <div class="cat-grid">
+      <a class="cat-card" href="/oracoes/">
+        <span class="cat-icon" aria-hidden="true">🙏</span>
+        <div><strong>Orações</strong><small>Orações para a família, saúde e paz</small></div>
+      </a>
+      <a class="cat-card" href="/fe/">
+        <span class="cat-icon" aria-hidden="true">✝️</span>
+        <div><strong>Fé e devoções</strong><small>Salmos, terço, santos e reflexões</small></div>
+      </a>
+      <a class="cat-card" href="/receitas/">
+        <span class="cat-icon" aria-hidden="true">🍳</span>
+        <div><strong>Receitas</strong><small>Comida caseira passo a passo</small></div>
+      </a>
+      <a class="cat-card" href="/jardinagem/">
+        <span class="cat-icon" aria-hidden="true">🌱</span>
+        <div><strong>Jardinagem e horta</strong><small>Como plantar temperos, legumes e cuidar da horta</small></div>
+      </a>
+      <a class="cat-card" href="/plantas-de-casa/">
+        <span class="cat-icon" aria-hidden="true">🪴</span>
+        <div><strong>Plantas de casa</strong><small>Cuidados com vasos, rega e luz em casa</small></div>
+      </a>
+      <a class="cat-card" href="/casa-e-limpeza/">
+        <span class="cat-icon" aria-hidden="true">🧹</span>
+        <div><strong>Casa e limpeza</strong><small>Dicas práticas para limpar e organizar</small></div>
+      </a>
+      <a class="cat-card" href="/comparativos/">
+        <span class="cat-icon" aria-hidden="true">⚖️</span>
+        <div><strong>Comparativos</strong><small>Compare produtos antes de escolher</small></div>
+      </a>
+      <a class="cat-card" href="/guias-de-compra/">
+        <span class="cat-icon" aria-hidden="true">🛒</span>
+        <div><strong>Guias de compra</strong><small>Como escolher bem para a sua casa</small></div>
+      </a>
+      <a class="cat-card" href="/pesca-e-camping/">
+        <span class="cat-icon" aria-hidden="true">🎣</span>
+        <div><strong>Pesca e camping</strong><small>Dicas de pesqueiro, camping e causos</small></div>
+      </a>
+      <a class="cat-card" href="/roteiros-de-plantas/">
+        <span class="cat-icon" aria-hidden="true">🌿</span>
+        <div><strong>Roteiros de plantas</strong><small>Cuidados fáceis para cada espécie</small></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="titulo-loja-real">
+    <h2 id="titulo-loja-real">Loja real na Vitrine City</h2>
+    <p class="sub">Destaque exclusivo de loja real publicada na plataforma.</p>
+
+    <article class="store-card">
+      <div class="store-media">
+        <picture>
+          <source srcset="/assets/agrotecnica-premium-v2.webp" type="image/webp">
+          <img src="/assets/agrotecnica-premium.jpg" alt="Fachada da loja Agrotécnica na Vitrine City">
+        </picture>
+      </div>
+      <div class="store-body">
+        <span class="store-badge">LOJA REAL PUBLICADA</span>
+        <h3>Agrotécnica</h3>
+        <p>Produtos para jardinagem e cultivo em casa: terra vegetal, substratos, adubos, NPK, esterco bovino, bokashi e calcário.</p>
+        <div class="store-actions">
+          <a class="btn btn-primary" href="/loja-agrotecnica.html">Conhecer a Agrotécnica</a>
+          <a class="btn btn-outline" href="/loja">Ver catálogo da loja</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="block" aria-labelledby="titulo-ajuda">
+    <div class="help-box">
+      <div>
+        <h2 id="titulo-ajuda">Precisa de ajuda?</h2>
+        <p>Se quiser tirar uma dúvida ou falar com a equipe da Vitrine City, toque no botão verde para abrir nosso WhatsApp oficial.</p>
+      </div>
+      <div class="help-actions">
+        <a class="btn btn-whatsapp" href="https://wa.me/5562991000853" target="_blank" rel="noopener">WhatsApp oficial · (62) 99100-0853</a>
+        <a class="btn btn-outline" href="/para-empresas.html">Tenho uma loja</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div><strong>Vitrine City</strong> · operada por Agrotécnica Consultoria e Vendas Ltda.</div>
+  <div class="foot-links">
+    <a href="/loja">Catálogo de lojas</a>
+    <a href="/para-empresas.html">Para empresas</a>
+    <a href="/privacy.html">Privacidade</a>
+    <a href="/">Página inicial atual</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const CATALOGO = [
+    {titulo:"Agrotécnica — Loja real de plantas e jardinagem", desc:"Terra vegetal, substratos, adubos, NPK, esterco bovino, bokashi e calcário.", url:"/loja-agrotecnica.html", tags:"agrotecnica loja real terra adubo npk substrato jardim plantas vaso comprar"},
+    {titulo:"Catálogo da loja (VC Entregas)", desc:"Veja os produtos disponíveis nas lojas reais da Vitrine City.", url:"/loja", tags:"loja catalogo produtos comprar entregas agrotecnica bicarbonato terra npk"},
+    {titulo:"Significado das cores no Ano Novo", desc:"Guia completo das 10 cores da virada: branco, amarelo, verde, azul, vermelho, rosa e mais.", url:"/fe/significado-das-cores-no-ano-novo.html", tags:"ano novo virada cores significado branco amarelo verde roupa festa fe"},
+    {titulo:"Oração para o ano novo que vai começar", desc:"Oração de gratidão e esperança para a virada do ano.", url:"/fe/oracao-para-o-ano-novo-que-vai-comecar.html", tags:"oracao ano novo virada fe familia gratidao"},
+    {titulo:"Salmo 71 completo", desc:"Texto integral do Salmo 71 para leitura e oração.", url:"/fe/salmo-71-completo.html", tags:"salmo 71 biblia fe leitura deus oracao"},
+    {titulo:"Oração por quem vai fazer uma cirurgia", desc:"Oração pedindo calma, proteção e boa recuperação.", url:"/oracoes/oracao-por-quem-vai-fazer-uma-cirurgia-3.html", tags:"oracao cirurgia saude hospital medico protecao"},
+    {titulo:"Pão de queijo mineiro com casquinha dourada", desc:"Receita tradicional passo a passo para o café da tarde.", url:"/receitas/pao-de-queijo-mineiro-com-casquinha-dourada-e-interior-macio.html", tags:"receita pao de queijo mineiro cafe lanche forno"},
+    {titulo:"Brigadeiro de colher no ponto certo", desc:"Receita simples e cremosa de brigadeiro caseiro.", url:"/receitas/brigadeiro-de-colher-no-ponto-certo.html", tags:"receita doce brigadeiro chocolate sobremesa"},
+    {titulo:"Como plantar cebolinha em vaso", desc:"Passo a passo para ter tempero fresco em casa.", url:"/jardinagem/como-plantar-cebolinha-em-vaso.html", tags:"jardinagem horta cebolinha tempero vaso plantar"},
+    {titulo:"Como cuidar da samambaia dentro de casa", desc:"Luz, rega e dicas simples para manter a samambaia bonita.", url:"/plantas-de-casa/como-cuidar-da-samambaia-dentro-de-casa.html", tags:"plantas de casa samambaia rega vaso sombra"},
+    {titulo:"Como fazer a faxina de fim de ano sem se cansar demais", desc:"Roteiro prático por etapas para limpar a casa com calma.", url:"/casa-e-limpeza/como-fazer-a-faxina-de-fim-de-ano-sem-se-cansar-demais.html", tags:"casa limpeza faxina fim de ano organizar"},
+    {titulo:"Air fryer ou forno elétrico: qual escolher?", desc:"Comparativo direto para ajudar na decisão de compra.", url:"/comparativos/air-fryer-ou-forno-eletrico-qual-escolher.html", tags:"comparativos air fryer forno eletrico cozinha escolher"},
+    {titulo:"Seção Orações", desc:"Todas as orações publicadas na Vitrine City.", url:"/oracoes/", tags:"oracoes rezar familia saude paz dormir manha"},
+    {titulo:"Seção Fé e devoções", desc:"Salmos, terço, santos, novenas e textos de fé.", url:"/fe/", tags:"fe devocoes salmos terco rosario santos igreja"},
+    {titulo:"Seção Receitas", desc:"Receitas caseiras simples para o dia a dia.", url:"/receitas/", tags:"receitas comida bolo pao arroz feijao cozinha"},
+    {titulo:"Seção Jardinagem e horta", desc:"Guias para plantar e cuidar de hortas em vasos e quintal.", url:"/jardinagem/", tags:"jardinagem horta plantar adubo terra sementes temperos"},
+    {titulo:"Seção Plantas de casa", desc:"Como cuidar de plantas ornamentais dentro de casa.", url:"/plantas-de-casa/", tags:"plantas de casa vasos folhas rega sombra"},
+    {titulo:"Seção Casa e limpeza", desc:"Dicas simples de limpeza e organização doméstica.", url:"/casa-e-limpeza/", tags:"casa limpeza organizar banheiro cozinha roupas"},
+    {titulo:"Seção Comparativos", desc:"Comparações práticas entre aparelhos e utilidades.", url:"/comparativos/", tags:"comparativos comparar eletrodomesticos qual escolher"},
+    {titulo:"Seção Guias de compra", desc:"Orientações claras para escolher produtos para casa.", url:"/guias-de-compra/", tags:"guias de compra escolher produtos casa"},
+    {titulo:"Seção Pesca e camping", desc:"Dicas de pescaria, acampamento e causos.", url:"/pesca-e-camping/", tags:"pesca camping barraca fogueira peixe pesqueiro"},
+    {titulo:"Seção Roteiros de plantas", desc:"Roteiros de cuidado por espécie de planta.", url:"/roteiros-de-plantas/", tags:"roteiros plantas zamioculca costela de adao hortela"},
+    {titulo:"Colocar minha loja na Vitrine City", desc:"Informações oficiais para lojistas e empresas.", url:"/para-empresas.html", tags:"empresas lojista anunciar colocar minha loja vitrine"}
+  ];
+
+  const form = document.getElementById("busca-form");
+  const input = document.getElementById("campo-busca");
+  const clearBtn = document.getElementById("btn-limpar");
+  const box = document.getElementById("caixa-resultados");
+
+  function norm(s){
+    return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+  }
+  function esc(s){
+    return (s || "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  }
+
+  function buscar(raw){
+    const q = norm(raw);
+    clearBtn.classList.toggle("visible", raw.trim().length > 0);
+    if(!q){
+      box.classList.remove("active");
+      box.innerHTML = "";
+      return;
+    }
+    const termos = q.split(/\s+/).filter(Boolean);
+    const matches = CATALOGO.filter(item => {
+      const alvo = norm(item.titulo + " " + item.desc + " " + item.tags);
+      return termos.every(t => alvo.includes(t));
+    });
+
+    box.classList.add("active");
+    if(matches.length === 0){
+      box.innerHTML =
+        '<div class="empty-state">' +
+          '<h2>Não encontramos nada com "' + esc(raw.trim()) + '".</h2>' +
+          '<p>Sem problema! Tente usar uma palavra mais curta (como <strong>oração</strong>, <strong>receita</strong>, <strong>terra</strong> ou <strong>plantas</strong>) ou escolha uma opção abaixo:</p>' +
+          '<div class="empty-actions">' +
+            '<button type="button" class="btn btn-primary" id="btn-reset-vazio">Limpar busca</button>' +
+            '<a class="btn btn-outline" href="/oracoes/">Ver Orações</a>' +
+            '<a class="btn btn-outline" href="/receitas/">Ver Receitas</a>' +
+            '<a class="btn btn-outline" href="/loja-agrotecnica.html">Ver Agrotécnica</a>' +
+            '<a class="btn btn-whatsapp" href="https://wa.me/5562991000853" target="_blank" rel="noopener">Pedir ajuda no WhatsApp</a>' +
+          '</div>' +
+        '</div>';
+      document.getElementById("btn-reset-vazio").addEventListener("click", limpar);
+      return;
+    }
+
+    const plural = matches.length === 1 ? "1 resultado encontrado:" : matches.length + " resultados encontrados:";
+    box.innerHTML =
+      '<p class="results-count">' + plural + '</p>' +
+      '<ul class="result-list">' +
+      matches.slice(0, 8).map(m =>
+        '<li class="result-item"><a href="' + m.url + '"><strong>' + esc(m.titulo) + '</strong><span>' + esc(m.desc) + '</span></a></li>'
+      ).join("") +
+      '</ul>';
+  }
+
+  function limpar(){
+    input.value = "";
+    buscar("");
+    input.focus();
+  }
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    buscar(input.value);
+  });
+  input.addEventListener("input", function(){
+    buscar(input.value);
+  });
+  clearBtn.addEventListener("click", limpar);
+
+  document.querySelectorAll(".chip").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      input.value = btn.getAttribute("data-term") || "";
+      buscar(input.value);
+      input.focus();
+    });
+  });
+})();
+</script>
+</body>
+</html>
