@@ -1,0 +1,19 @@
+name: Teste OPENAI_API_KEY
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Chamar a API da OpenAI com o segredo
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          code=$(curl -s -o /tmp/resp.json -w "%{http_code}" https://api.openai.com/v1/models -H "Authorization: Bearer $OPENAI_API_KEY")
+          echo "HTTP status: $code"
+          if [ "$code" = "200" ]; then
+            echo "SUCESSO: a chave respondeu."
+          else
+            echo "FALHA na chamada."
+            exit 1
+          fi
