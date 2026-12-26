@@ -35,7 +35,7 @@ body.painel-catalogo{margin:0;background:#05080f;color:#fff;font-family:system-u
 .painel-cadastro input{width:100%;min-height:60px;padding:12px 14px;border-radius:12px;border:2px solid #94a3b8;background:#fff;color:#111;font-size:21px}
 .painel-cadastro button{width:100%;min-height:64px;margin-top:16px;border-radius:14px;border:2px solid #fff;background:#d4a017;color:#111;font-size:22px;font-weight:800;cursor:pointer}
 .painel-msg{font-size:19px;margin-top:12px;min-height:26px}
-.painel-rodape{position:fixed;left:0;right:0;bottom:0;z-index:9000;display:grid;grid-template-columns:repeat(4,1fr);background:#0b1220;border-top:2px solid #d4a017;padding:8px 6px calc(8px + env(safe-area-inset-bottom))}
+.painel-rodape{position:fixed;left:0;right:0;bottom:0;z-index:9000;display:grid;grid-template-columns:repeat(5,1fr);background:#0b1220;border-top:2px solid #d4a017;padding:8px 6px calc(8px + env(safe-area-inset-bottom))}
 .painel-rodape a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:64px;border-radius:12px;color:#fff;text-decoration:none;font-size:17px;font-weight:700;text-align:center;padding:6px 2px}
 .painel-rodape a span{font-size:26px;line-height:1}
 .painel-rodape a:hover,.painel-rodape a:focus-visible{background:#d4a017;color:#111;outline:3px solid #fff}
