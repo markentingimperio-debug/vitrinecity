@@ -1,0 +1,13 @@
+name: Teste DataForSEO
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validar credenciais DataForSEO
+        env:
+          DFS_LOGIN: ${{ secrets.DATAFORSEO_LOGIN }}
+          DFS_PASS: ${{ secrets.DATAFORSEO_PASSWORD }}
+        run: |
+          curl -s -w "\nHTTP %{http_code}\n" -u "$DFS_LOGIN:$DFS_PASS" https://api.dataforseo.com/v3/appendix/user_data
