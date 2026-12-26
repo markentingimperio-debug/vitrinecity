@@ -1,0 +1,19 @@
+name: Teste FAL_KEY
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Consultar preco na fal com o segredo
+        env:
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+        run: |
+          code=$(curl -s -o /tmp/resp.json -w "%{http_code}" "https://api.fal.ai/v1/models/pricing?endpoint_id=fal-ai/flux/schnell" -H "Authorization: Key $FAL_KEY")
+          echo "HTTP status: $code"
+          if [ "$code" = "200" ]; then
+            echo "SUCESSO: a chave respondeu."
+          else
+            echo "FALHA na chamada."
+            exit 1
+          fi
