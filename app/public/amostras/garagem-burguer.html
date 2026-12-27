@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>Amostra Vitrine City — Garagem Burguer (Anápolis/GO)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f2edf6;
+        --roxo: #5b1a86;
+        --roxo-escuro: #2a0a45;
+        --roxo-medio: #3d1160;
+        --verde: #1da851;
+        --verde-escuro: #14803d;
+        --amarelo: #ffd21f;
+        --texto: #241233;
+        --texto-suave: #5d4a72;
+        --branco: #ffffff;
+        --borda: #ddd2ea;
+      }
+      * { box-sizing: border-box; }
+      html { font-size: 19px; }
+      body {
+        margin: 0;
+        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--texto);
+        line-height: 1.5;
+        padding-bottom: calc(96px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      img { max-width: 100%; display: block; }
+      a { color: var(--roxo); }
+
+      /* ---------- Faixa superior ---------- */
+      .faixa {
+        background: linear-gradient(135deg, var(--roxo-escuro), var(--roxo-medio));
+        color: #fff;
+        padding: 20px 16px 22px;
+        text-align: center;
+      }
+      .faixa .selo {
+        display: inline-block;
+        background: var(--amarelo);
+        color: #2a0a45;
+        font-weight: 800;
+        font-size: 0.78rem;
+        letter-spacing: 0.14em;
+        padding: 5px 14px;
+        border-radius: 999px;
+        margin-bottom: 12px;
+      }
+      .faixa p {
+        margin: 0 auto;
+        max-width: 760px;
+        font-size: 1.02rem;
+        font-weight: 500;
+      }
+      .faixa .preco-faixa {
+        margin-top: 10px;
+        font-weight: 800;
+        font-size: 1.08rem;
+        color: var(--amarelo);
+      }
+
+      .wrap { max-width: 1020px; margin: 0 auto; padding: 20px 14px 8px; }
+
+      /* ---------- Cartão da loja ---------- */
+      .cartao {
+        background: var(--branco);
+        border-radius: 20px;
+        box-shadow: 0 10px 34px rgba(42, 10, 69, 0.13);
+        overflow: hidden;
+      }
+      .breadcrumb {
+        padding: 16px 22px 4px;
+        font-size: 0.92rem;
+        color: var(--texto-suave);
+        font-weight: 600;
+      }
+      .breadcrumb strong { color: var(--roxo); }
+      .capa { position: relative; margin-top: 12px; }
+      .capa img { width: 100%; height: 340px; object-fit: cover; }
+      .selo-status {
+        position: absolute;
+        top: 16px;
+        left: 16px;
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        background: rgba(255, 255, 255, 0.96);
+        color: var(--texto);
+        font-weight: 800;
+        font-size: 0.95rem;
+        padding: 9px 16px;
+        border-radius: 999px;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+      }
+      .selo-status .ponto { width: 13px; height: 13px; border-radius: 50%; background: var(--verde); flex: none; }
+      .selo-status.fechado .ponto { background: #d33a2c; }
+      .corpo { padding: 22px 22px 26px; }
+      h1 { font-size: 2.1rem; line-height: 1.15; margin: 0 0 4px; font-weight: 800; color: var(--roxo-escuro); }
+      .categoria { margin: 0 0 20px; font-size: 1.05rem; color: var(--texto-suave); font-weight: 600; }
+
+      .acoes { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-bottom: 8px; }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 60px;
+        padding: 12px 16px;
+        border-radius: 14px;
+        font-family: inherit;
+        font-size: 1.02rem;
+        font-weight: 800;
+        text-decoration: none;
+        text-align: center;
+        cursor: pointer;
+        border: 2px solid transparent;
+      }
+      .btn svg { width: 24px; height: 24px; flex: none; }
+      .btn-verde { background: var(--verde); color: #fff; }
+      .btn-verde:hover { background: var(--verde-escuro); }
+      .btn-roxo { background: var(--roxo); color: #fff; }
+      .btn-roxo:hover { background: var(--roxo-medio); }
+      .btn-branco { background: #fff; color: var(--roxo); border-color: var(--roxo); }
+      .btn-branco:hover { background: #f4eef9; }
+
+      .grade { display: grid; grid-template-columns: 1fr 340px; gap: 30px; margin-top: 18px; }
+      h2 { font-size: 1.35rem; font-weight: 800; color: var(--roxo-escuro); margin: 22px 0 12px; }
+      h2:first-child { margin-top: 6px; }
+
+      .item-cardapio {
+        border: 1px solid var(--borda);
+        border-radius: 14px;
+        padding: 16px 18px;
+        margin-bottom: 12px;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        justify-content: space-between;
+      }
+      .item-cardapio h3 { margin: 0 0 3px; font-size: 1.05rem; font-weight: 700; }
+      .item-cardapio p { margin: 0; color: var(--texto-suave); font-size: 0.95rem; }
+      .item-cardapio .btn { min-height: 56px; flex: none; font-size: 0.95rem; padding: 10px 18px; }
+
+      .sobre p { margin: 0 0 12px; }
+
+      .lateral .bloco {
+        background: #faf7fc;
+        border: 1px solid var(--borda);
+        border-radius: 14px;
+        padding: 18px;
+        margin-bottom: 16px;
+      }
+      .lateral h2 { margin-top: 0; font-size: 1.15rem; display: flex; align-items: center; gap: 9px; }
+      .lateral h2 svg { width: 22px; height: 22px; color: var(--roxo); flex: none; }
+      table.horarios { width: 100%; border-collapse: collapse; font-size: 0.98rem; }
+      table.horarios td { padding: 7px 0; border-bottom: 1px solid var(--borda); }
+      table.horarios tr:last-child td { border-bottom: none; }
+      table.horarios td:last-child { text-align: right; font-weight: 700; white-space: nowrap; }
+      table.horarios tr.hoje td { color: var(--roxo); font-weight: 800; }
+      .endereco-txt { margin: 0 0 14px; font-size: 1rem; }
+      .lateral .btn { width: 100%; }
+
+      /* ---------- Benefícios / preço ---------- */
+      .beneficios { padding: 30px 6px 6px; }
+      .beneficios h2 { font-size: 1.5rem; text-align: center; margin: 0 0 20px; }
+      .lista-beneficios { list-style: none; margin: 0 auto 26px; padding: 0; max-width: 720px; }
+      .lista-beneficios li {
+        display: flex;
+        gap: 14px;
+        align-items: flex-start;
+        background: var(--branco);
+        border-radius: 14px;
+        padding: 16px 18px;
+        margin-bottom: 10px;
+        font-weight: 600;
+        box-shadow: 0 3px 12px rgba(42, 10, 69, 0.07);
+      }
+      .lista-beneficios .check {
+        flex: none;
+        width: 30px; height: 30px;
+        border-radius: 50%;
+        background: var(--verde);
+        color: #fff;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 1px;
+      }
+      .lista-beneficios .check svg { width: 17px; height: 17px; }
+      .cartao-preco {
+        background: linear-gradient(135deg, var(--roxo-escuro), var(--roxo));
+        color: #fff;
+        border-radius: 20px;
+        padding: 28px 24px;
+        text-align: center;
+        max-width: 720px;
+        margin: 0 auto;
+        box-shadow: 0 12px 30px rgba(42, 10, 69, 0.28);
+      }
+      .cartao-preco .rotulo { font-size: 0.85rem; font-weight: 800; letter-spacing: 0.16em; color: var(--amarelo); margin: 0 0 6px; }
+      .cartao-preco .valor { font-size: 2.5rem; font-weight: 800; margin: 0 0 10px; line-height: 1.1; }
+      .cartao-preco .valor small { font-size: 1.1rem; font-weight: 700; }
+      .cartao-preco p { margin: 0 auto 20px; max-width: 520px; font-size: 1rem; }
+      .cartao-preco .btn { min-height: 64px; font-size: 1.1rem; padding: 14px 30px; }
+
+      footer {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 26px 20px 10px;
+        text-align: center;
+        color: var(--texto-suave);
+        font-size: 0.9rem;
+      }
+
+      /* ---------- Barra fixa inferior ---------- */
+      .barra-fixa {
+        position: fixed;
+        left: 0; right: 0; bottom: 0;
+        background: var(--branco);
+        border-top: 1px solid var(--borda);
+        box-shadow: 0 -6px 20px rgba(42, 10, 69, 0.12);
+        padding: 10px 14px calc(10px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        z-index: 50;
+      }
+      .barra-fixa .info { min-width: 0; flex: 1 1 auto; }
+      .barra-fixa .nome { font-weight: 800; font-size: 1.02rem; color: var(--roxo-escuro); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .barra-fixa .status { font-size: 0.88rem; color: var(--texto-suave); font-weight: 600; display: flex; align-items: center; gap: 7px; }
+      .barra-fixa .status .ponto { width: 10px; height: 10px; border-radius: 50%; background: var(--verde); flex: none; }
+      .barra-fixa .status.fechado .ponto { background: #d33a2c; }
+      .barra-fixa .btn { margin-left: auto; min-height: 56px; flex: none; }
+
+      @media (max-width: 760px) {
+        .capa img { height: 230px; }
+        .acoes { grid-template-columns: 1fr; }
+        .grade { grid-template-columns: 1fr; gap: 6px; }
+        .item-cardapio { flex-direction: column; align-items: stretch; text-align: left; }
+        .item-cardapio .btn { width: 100%; }
+        h1 { font-size: 1.8rem; }
+        .barra-fixa .nome { font-size: 0.95rem; }
+        .barra-fixa .btn { font-size: 0.95rem; padding: 10px 14px; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- (1) Faixa superior -->
+    <div class="faixa">
+      <span class="selo">AMOSTRA</span>
+      <p>Modelo de página de aluguel da Vitrine City — é assim que a página da Garagem Burguer aparece pra quem busca hamburgueria em Anápolis no Google.</p>
+      <p class="preco-faixa">R$ 297 por mês · todas as cidades</p>
+    </div>
+
+    <div class="wrap">
+
+      <!-- (2) Cartão da loja -->
+      <article class="cartao">
+        <nav class="breadcrumb" aria-label="Você está em">Vitrine City › Anápolis – GO › <strong>Hamburguerias</strong></nav>
+
+        <div class="capa">
+          <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=1200&q=80" alt="Hambúrguer artesanal ilustrativo, com queijo derretido, alface e tomate" />
+          <span class="selo-status" id="seloStatus"><span class="ponto"></span><span id="seloStatusTexto">Conferindo horário…</span></span>
+        </div>
+
+        <div class="corpo">
+          <h1>Garagem Burguer</h1>
+          <p class="categoria">Hamburgueria · Anápolis – GO</p>
+
+          <div class="acoes">
+            <a class="btn btn-verde" href="https://wa.me/556293372576?text=Ol%C3%A1%2C%20Garagem%20Burguer!%20Vim%20pela%20Vitrine%20City%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.24-8.25 8.24m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.22-.08-.37-.12-.53.13-.16.24-.62.8-.76.97-.14.16-.27.18-.5.06-.24-.13-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.34-1.67-.14-.25-.02-.38.1-.51.11-.11.25-.28.37-.42.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.53-1.28-.74-1.76-.2-.47-.4-.4-.53-.41h-.46c-.16 0-.41.06-.62.24-.22.19-.84.82-.84 2.03 0 1.21.89 2.38 1.01 2.55.12.16 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.8-1.15.33-.57.33-1.06.23-1.16-.1-.1-.23-.16-.48-.28"/></svg>
+              Pedir no WhatsApp
+            </a>
+            <a class="btn btn-roxo" href="tel:+556293372576">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
+              Ligar agora
+            </a>
+            <a class="btn btn-branco" href="https://www.google.com/maps/search/?api=1&amp;query=Garagem%20Burguer%20S%C3%A3o%20Jo%C3%A3o%20An%C3%A1polis%20GO" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              Como chegar
+            </a>
+          </div>
+
+          <div class="grade">
+            <div class="principal">
+              <section aria-labelledby="titulo-cardapio">
+                <h2 id="titulo-cardapio">Cardápio</h2>
+
+                <div class="item-cardapio">
+                  <div>
+                    <h3>Hambúrguer artesanal da casa</h3>
+                    <p>Carne suculenta, queijo, alface, tomate e molho especial.</p>
+                  </div>
+                  <a class="btn btn-verde" href="https://wa.me/556293372576?text=Ol%C3%A1%2C%20Garagem%20Burguer!%20Vim%20pela%20Vitrine%20City%20e%20quero%20pedir%20um%20Hamb%C3%BArguer%20artesanal%20da%20casa." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                </div>
+
+                <div class="item-cardapio">
+                  <div>
+                    <h3>Hambúrguer com bacon e cheddar</h3>
+                    <p>Bacon crocante e cheddar cremoso derretido sobre a carne.</p>
+                  </div>
+                  <a class="btn btn-verde" href="https://wa.me/556293372576?text=Ol%C3%A1%2C%20Garagem%20Burguer!%20Vim%20pela%20Vitrine%20City%20e%20quero%20pedir%20um%20Hamb%C3%BArguer%20com%20bacon%20e%20cheddar." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                </div>
+
+                <div class="item-cardapio">
+                  <div>
+                    <h3>Batata frita crocante</h3>
+                    <p>Porção pra acompanhar o lanche.</p>
+                  </div>
+                  <a class="btn btn-verde" href="https://wa.me/556293372576?text=Ol%C3%A1%2C%20Garagem%20Burguer!%20Vim%20pela%20Vitrine%20City%20e%20quero%20pedir%20uma%20Batata%20frita%20crocante." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                </div>
+
+                <div class="item-cardapio">
+                  <div>
+                    <h3>Monte do seu jeito</h3>
+                    <p>Escolha pão, carne, queijos e adicionais.</p>
+                  </div>
+                  <a class="btn btn-verde" href="https://wa.me/556293372576?text=Ol%C3%A1%2C%20Garagem%20Burguer!%20Vim%20pela%20Vitrine%20City%20e%20quero%20montar%20um%20hamb%C3%BArguer%20do%20meu%20jeito." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                </div>
+              </section>
+
+              <section class="sobre" aria-labelledby="titulo-sobre">
+                <h2 id="titulo-sobre">Sobre a loja</h2>
+                <p>A Garagem Burguer é a hamburgueria do bairro São João, em Anápolis – GO, pra quem gosta de lanche caprichado, montado na hora do pedido. Cada hambúrguer sai da chapa direto pra sua mesa ou pra sua casa, com ingredientes fresquinhos e aquele molho especial que é a marca da casa.</p>
+                <p>Pedir é simples: é só chamar no WhatsApp, escolher do cardápio ou montar o lanche do seu jeito e aguardar. Sem baixar aplicativo, sem cadastro — em poucos toques o seu pedido já está a caminho.</p>
+              </section>
+            </div>
+
+            <aside class="lateral">
+              <div class="bloco">
+                <h2>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"/></svg>
+                  Horários
+                </h2>
+                <table class="horarios">
+                  <tr data-dia="1"><td>Segunda-feira</td><td>18h00 – 23h30</td></tr>
+                  <tr data-dia="2"><td>Terça-feira</td><td>18h00 – 23h30</td></tr>
+                  <tr data-dia="3"><td>Quarta-feira</td><td>18h00 – 23h30</td></tr>
+                  <tr data-dia="4"><td>Quinta-feira</td><td>18h00 – 23h30</td></tr>
+                  <tr data-dia="5"><td>Sexta-feira</td><td>18h00 – 23h30</td></tr>
+                  <tr data-dia="6"><td>Sábado</td><td>18h00 – 23h30</td></tr>
+                  <tr data-dia="0"><td>Domingo</td><td>18h00 – 23h00</td></tr>
+                </table>
+              </div>
+
+              <div class="bloco">
+                <h2>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                  Endereço
+                </h2>
+                <p class="endereco-txt">São João — Anápolis/GO (endereço completo a confirmar)</p>
+                <a class="btn btn-roxo" href="https://www.google.com/maps/search/?api=1&amp;query=Garagem%20Burguer%20S%C3%A3o%20Jo%C3%A3o%20An%C3%A1polis%20GO" target="_blank" rel="noopener">Abrir no mapa</a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </article>
+
+      <!-- (3) Benefícios + preço -->
+      <section class="beneficios" aria-labelledby="titulo-beneficios">
+        <h2 id="titulo-beneficios">O que a Garagem Burguer recebe por R$ 297/mês</h2>
+        <ul class="lista-beneficios">
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>Página do negócio com a cidade, aparecendo pra quem busca no Google</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>WhatsApp da loja em todos os botões de pedido</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>Tráfego local incluso de R$ 5/dia pra trazer cliente da região</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>Cardápio, horários e endereço completos na página</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>Feita pra qualquer idade usar: letra e botões grandes, no máximo 2 toques até o pedido</li>
+        </ul>
+
+        <div class="cartao-preco">
+          <p class="rotulo">ALUGUEL DA PÁGINA</p>
+          <p class="valor">R$ 297<small>/mês</small></p>
+          <p>Preço de lançamento, válido pra todas as cidades. Página + WhatsApp da loja + tráfego local de R$ 5/dia inclusos.</p>
+          <a class="btn btn-verde" href="https://wa.me/5562991000853?text=Vi%20a%20amostra%20da%20p%C3%A1gina%20da%20Garagem%20Burguer%20na%20Vitrine%20City%20e%20quero%20uma%20p%C3%A1gina%20assim%20pro%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Quero uma página assim</a>
+        </div>
+      </section>
+
+      <!-- (4) Rodapé -->
+      <footer>
+        <p>Página de demonstração da Vitrine City montada com os dados públicos da Garagem Burguer: nome, bairro e telefone são os que aparecem no Google. Os horários, o cardápio e as fotos são ilustrativos — na ativação, entram os horários, o cardápio e as fotos oficiais da loja.</p>
+      </footer>
+    </div>
+
+    <!-- (5) Barra fixa inferior -->
+    <div class="barra-fixa">
+      <div class="info">
+        <div class="nome">Garagem Burguer</div>
+        <div class="status" id="statusBarra"><span class="ponto"></span><span id="statusBarraTexto">Conferindo horário…</span></div>
+      </div>
+      <a class="btn btn-verde" href="https://wa.me/556293372576?text=Ol%C3%A1%2C%20Garagem%20Burguer!%20Vim%20pela%20Vitrine%20City%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Falar com a loja</a>
+    </div>
+
+    <script>
+      // Horários ilustrativos (iguais à tabela): seg–sáb 18h00–23h30, dom 18h00–23h00
+      (function () {
+        var HORARIOS = {
+          0: [18 * 60, 23 * 60],       // domingo: 18h00–23h00
+          1: [18 * 60, 23 * 60 + 30],  // segunda
+          2: [18 * 60, 23 * 60 + 30],  // terça
+          3: [18 * 60, 23 * 60 + 30],  // quarta
+          4: [18 * 60, 23 * 60 + 30],  // quinta
+          5: [18 * 60, 23 * 60 + 30],  // sexta
+          6: [18 * 60, 23 * 60 + 30]   // sábado
+        };
+
+        function atualizar() {
+          var agora = new Date(
+            new Date().toLocaleString("en-US", { timeZone: "America/Sao_Paulo" })
+          );
+          var dia = agora.getDay();
+          var minutos = agora.getHours() * 60 + agora.getMinutes();
+          var faixa = HORARIOS[dia];
+          var aberto = faixa && minutos >= faixa[0] && minutos < faixa[1];
+
+          var selo = document.getElementById("seloStatus");
+          var seloTexto = document.getElementById("seloStatusTexto");
+          var barra = document.getElementById("statusBarra");
+          var barraTexto = document.getElementById("statusBarraTexto");
+
+          if (aberto) {
+            seloTexto.textContent = "Aberto agora";
+            barraTexto.textContent = "Aberto agora · Anápolis – GO";
+            selo.classList.remove("fechado");
+            barra.classList.remove("fechado");
+          } else {
+            seloTexto.textContent = "Fechado agora";
+            barraTexto.textContent = "Fechado agora · Anápolis – GO";
+            selo.classList.add("fechado");
+            barra.classList.add("fechado");
+          }
+
+          var linhas = document.querySelectorAll("table.horarios tr[data-dia]");
+          for (var i = 0; i < linhas.length; i++) {
+            if (parseInt(linhas[i].getAttribute("data-dia"), 10) === dia) {
+              linhas[i].classList.add("hoje");
+            } else {
+              linhas[i].classList.remove("hoje");
+            }
+          }
+        }
+
+        atualizar();
+        setInterval(atualizar, 60000);
+      })();
+    </script>
+  </body>
+</html>

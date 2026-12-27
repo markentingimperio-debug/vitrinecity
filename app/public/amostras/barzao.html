@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>Lanchonete e Restaurante do Barzão — Anápolis/GO | Vitrine City</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --lilac: #f2edf6;
+        --purple: #5b1a86;
+        --purple-dark: #2a0a45;
+        --purple-mid: #3d1160;
+        --wa: #1da851;
+        --wa-dark: #15803d;
+        --ink: #241b2e;
+        --ink-soft: #554a66;
+        --line: #e3d9ef;
+        --card: #ffffff;
+        --yellow: #ffd21f;
+        --radius: 18px;
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 19px;
+        line-height: 1.5;
+        background: var(--lilac);
+        color: var(--ink);
+        padding-bottom: calc(96px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      a { color: inherit; }
+      img { display: block; max-width: 100%; }
+
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+
+      /* ---------- Faixa superior (amostra) ---------- */
+      .sample-bar {
+        background: linear-gradient(135deg, var(--purple-dark), var(--purple-mid));
+        color: #fff;
+      }
+      .sample-bar .wrap {
+        display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+        padding-top: 16px; padding-bottom: 16px;
+      }
+      .sample-badge {
+        background: var(--yellow); color: #241a00;
+        font-weight: 900; font-size: 15px; letter-spacing: .06em;
+        padding: 7px 14px; border-radius: 999px; white-space: nowrap;
+      }
+      .sample-bar p { margin: 0; flex: 1 1 320px; font-size: 17px; line-height: 1.45; }
+      .sample-price { font-weight: 800; font-size: 17px; white-space: nowrap; color: #e9d5ff; }
+
+      /* ---------- Cartão principal ---------- */
+      .store-card {
+        background: var(--card);
+        border-radius: var(--radius);
+        box-shadow: 0 10px 34px rgba(42, 10, 69, .12);
+        margin-top: 22px;
+        overflow: hidden;
+      }
+      .breadcrumb {
+        padding: 16px 24px 0;
+        font-size: 16px; color: var(--ink-soft);
+      }
+      .breadcrumb b { color: var(--purple); font-weight: 700; }
+      .cover { position: relative; margin: 16px 24px 0; border-radius: 14px; overflow: hidden; }
+      .cover img { width: 100%; height: 340px; object-fit: cover; }
+      .open-badge {
+        position: absolute; top: 14px; left: 14px;
+        display: inline-flex; align-items: center; gap: 9px;
+        background: rgba(255,255,255,.96); color: var(--ink);
+        font-weight: 800; font-size: 16px;
+        padding: 9px 16px; border-radius: 999px;
+        box-shadow: 0 4px 14px rgba(0,0,0,.25);
+      }
+      .open-dot { width: 13px; height: 13px; border-radius: 50%; background: var(--wa); flex: none; }
+      .open-badge.closed .open-dot { background: #d33; }
+      .cover-note {
+        position: absolute; bottom: 12px; right: 14px;
+        background: rgba(20, 8, 34, .72); color: #fff;
+        font-size: 13.5px; padding: 4px 10px; border-radius: 8px;
+      }
+      .store-head { padding: 20px 24px 0; }
+      h1 { font-size: clamp(30px, 5vw, 42px); line-height: 1.12; margin: 0 0 6px; font-weight: 900; letter-spacing: -.01em; }
+      .store-sub { margin: 0; font-size: 19px; color: var(--ink-soft); font-weight: 600; }
+
+      .actions {
+        display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+        padding: 20px 24px 4px;
+      }
+      .btn {
+        display: flex; align-items: center; justify-content: center; gap: 10px;
+        min-height: 62px; padding: 12px 14px;
+        border-radius: 14px; font-weight: 800; font-size: 19px;
+        text-decoration: none; text-align: center; line-height: 1.2;
+        border: 2px solid transparent;
+      }
+      .btn svg { flex: none; }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: var(--wa-dark); }
+      .btn-call { background: var(--purple); color: #fff; }
+      .btn-call:hover { background: var(--purple-mid); }
+      .btn-map { background: #fff; color: var(--purple); border-color: var(--purple); }
+      .btn-map:hover { background: var(--lilac); }
+
+      .store-body {
+        display: grid; grid-template-columns: 1fr 340px; gap: 34px;
+        padding: 26px 24px 30px;
+      }
+      h2 { font-size: 26px; font-weight: 900; margin: 30px 0 14px; }
+      h2:first-child { margin-top: 0; }
+      .menu-list { display: grid; gap: 14px; }
+      .menu-item {
+        border: 1.5px solid var(--line); border-radius: 14px;
+        padding: 16px 18px;
+        display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px;
+      }
+      .menu-item h3 { margin: 0; font-size: 21px; font-weight: 800; }
+      .menu-item p { margin: 2px 0 0; color: var(--ink-soft); font-size: 17px; width: 100%; }
+      .menu-item .btn-order {
+        margin-left: auto;
+        display: inline-flex; align-items: center; gap: 8px;
+        background: var(--wa); color: #fff; text-decoration: none;
+        font-weight: 800; font-size: 16.5px;
+        padding: 10px 16px; min-height: 48px; border-radius: 10px; white-space: nowrap;
+      }
+      .menu-item .btn-order:hover { background: var(--wa-dark); }
+      .about p { margin: 0 0 14px; font-size: 19px; }
+
+      .side-box { border: 1.5px solid var(--line); border-radius: 14px; padding: 18px 20px; margin-bottom: 18px; }
+      .side-box h2 { font-size: 22px; margin: 0 0 12px; }
+      .hours { width: 100%; border-collapse: collapse; font-size: 17.5px; }
+      .hours td { padding: 7px 0; border-bottom: 1px solid var(--line); }
+      .hours tr:last-child td { border-bottom: none; }
+      .hours td:last-child { text-align: right; font-weight: 700; white-space: nowrap; }
+      .hours tr.today td { color: var(--purple); font-weight: 800; }
+      .side-box p { margin: 0 0 12px; font-size: 18px; }
+      .btn-side {
+        display: flex; align-items: center; justify-content: center; gap: 9px;
+        min-height: 54px; width: 100%;
+        background: #fff; color: var(--purple); border: 2px solid var(--purple);
+        border-radius: 12px; font-weight: 800; font-size: 18px; text-decoration: none;
+      }
+      .btn-side:hover { background: var(--lilac); }
+
+      /* ---------- Benefícios / preço ---------- */
+      .offer { padding: 38px 0 6px; }
+      .offer h2 { font-size: clamp(26px, 4vw, 34px); margin: 0 0 20px; }
+      .offer-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 22px; align-items: stretch; }
+      .benefits { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+      .benefits li {
+        background: #fff; border-radius: 14px; padding: 16px 18px;
+        display: flex; gap: 14px; align-items: flex-start;
+        font-size: 18.5px; font-weight: 600;
+        box-shadow: 0 4px 16px rgba(42,10,69,.07);
+      }
+      .benefits .check {
+        flex: none; width: 30px; height: 30px; border-radius: 50%;
+        background: var(--purple); color: #fff;
+        display: flex; align-items: center; justify-content: center; margin-top: 1px;
+      }
+      .price-card {
+        background: linear-gradient(150deg, var(--purple-mid), var(--purple-dark));
+        color: #fff; border-radius: var(--radius); padding: 26px 26px 28px;
+        display: flex; flex-direction: column;
+      }
+      .price-card .plan-label { font-size: 15px; font-weight: 800; letter-spacing: .1em; color: #d9b8ff; margin: 0 0 8px; }
+      .price-card .price { font-size: 46px; font-weight: 900; line-height: 1; margin: 0 0 4px; }
+      .price-card .price small { font-size: 20px; font-weight: 700; }
+      .price-card p { margin: 10px 0 20px; font-size: 17.5px; color: #eadcff; }
+      .price-card .btn-wa { margin-top: auto; min-height: 62px; font-size: 20px; }
+
+      footer { padding: 34px 0 10px; }
+      footer p {
+        margin: 0; font-size: 15.5px; color: var(--ink-soft);
+        border-top: 1.5px solid var(--line); padding-top: 18px;
+      }
+
+      /* ---------- Barra fixa inferior ---------- */
+      .sticky-bar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+        background: #fff; border-top: 1.5px solid var(--line);
+        box-shadow: 0 -6px 22px rgba(42,10,69,.12);
+        padding: 10px 16px calc(10px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      .sticky-inner { max-width: 1080px; margin: 0 auto; display: flex; align-items: center; gap: 14px; }
+      .sticky-info { flex: 1; min-width: 0; }
+      .sticky-info strong { display: block; font-size: 17.5px; line-height: 1.25; }
+      .sticky-info span { display: flex; align-items: center; gap: 7px; font-size: 15px; color: var(--ink-soft); font-weight: 600; }
+      .sticky-info .open-dot { width: 10px; height: 10px; }
+      .sticky-info .open-dot.closed { background: #d33; }
+      .sticky-bar .btn-wa { min-height: 56px; padding: 10px 22px; font-size: 18px; border-radius: 12px; white-space: nowrap; }
+
+      @media (max-width: 860px) {
+        .store-body { grid-template-columns: 1fr; gap: 8px; }
+        .offer-grid { grid-template-columns: 1fr; }
+        .cover img { height: 230px; }
+      }
+      @media (max-width: 640px) {
+        body { font-size: 18px; }
+        .sample-bar .wrap { padding-top: 11px; padding-bottom: 11px; gap: 8px 12px; }
+        .sample-badge { order: 1; }
+        .sample-price { order: 2; margin-left: auto; font-size: 15.5px; }
+        .sample-bar p { order: 3; flex-basis: 100%; font-size: 15.5px; }
+        .store-card { margin-top: 14px; }
+        .breadcrumb { padding-top: 12px; }
+        .cover { margin-top: 12px; }
+        .cover img { height: 175px; }
+        .store-head { padding-top: 16px; }
+        h1 { font-size: 28px; }
+        .actions { grid-template-columns: 1fr 1fr; gap: 10px; padding-top: 16px; }
+        .actions .btn-wa { grid-column: 1 / -1; }
+        .breadcrumb, .store-head, .actions, .store-body { padding-left: 18px; padding-right: 18px; }
+        .cover { margin-left: 18px; margin-right: 18px; }
+        .menu-item .btn-order { margin-left: 0; width: 100%; justify-content: center; }
+        .sticky-bar { padding-top: 8px; padding-bottom: calc(8px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
+        .sticky-info strong { font-size: 15px; line-height: 1.2; }
+        .sticky-info span { font-size: 13.5px; }
+        .sticky-bar .btn-wa { min-height: 52px; padding: 8px 15px; font-size: 16.5px; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- (1) Faixa superior -->
+    <div class="sample-bar">
+      <div class="wrap">
+        <span class="sample-badge">AMOSTRA</span>
+        <p>Modelo de página de aluguel da Vitrine City — é assim que a página da Lanchonete e Restaurante do Barzão aparece pra quem busca restaurante em Anápolis no Google.</p>
+        <span class="sample-price">R$ 297 por mês · todas as cidades</span>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <!-- (2) Cartão da loja -->
+      <article class="store-card">
+        <nav class="breadcrumb" aria-label="Você está aqui">
+          <b>Vitrine City</b> &nbsp;›&nbsp; Anápolis – GO &nbsp;›&nbsp; Lanchonetes e restaurantes
+        </nav>
+
+        <div class="cover">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Foto ilustrativa do balcão de comida caseira de um restaurante brasileiro, com travessas de arroz, feijão, carnes e acompanhamentos" />
+          <span class="open-badge" id="openBadge"><span class="open-dot"></span><span id="openBadgeText">Verificando horário…</span></span>
+          <span class="cover-note">Foto ilustrativa</span>
+        </div>
+
+        <div class="store-head">
+          <h1>Lanchonete e Restaurante do Barzão</h1>
+          <p class="store-sub">Lanchonete e restaurante · Anápolis – GO</p>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn-wa" href="https://wa.me/556239763131?text=Ol%C3%A1%2C%20Barz%C3%A3o!%20Vim%20pela%20Vitrine%20City%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2m0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.22-.08-.38-.12-.54.13-.16.24-.62.76-.76.94-.14.17-.28.2-.53.06-.25-.12-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.54-1.31-.76-1.8-.2-.43-.4-.38-.54-.38h-.46c-.16 0-.41.06-.62.25-.21.2-.81.79-.81 1.95 0 1.17.85 2.29.96 2.45.12.16 1.68 2.56 4.06 3.59.57.24 1.01.39 1.36.5.57.18 1.09.16 1.5.1.46-.07 1.47-.6 1.79-1.23.32-.64.32-1.18.22-1.3-.09-.11-.23-.18-.48-.3"/></svg>
+            Pedir no WhatsApp
+          </a>
+          <a class="btn btn-call" href="tel:+556239763131">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></svg>
+            Ligar agora
+          </a>
+          <a class="btn btn-map" href="https://www.google.com/maps/search/?api=1&amp;query=Lanchonete%20e%20Restaurante%20do%20Barz%C3%A3o%20An%C3%A1polis%20GO" target="_blank" rel="noopener">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+            Como chegar
+          </a>
+        </div>
+
+        <div class="store-body">
+          <div class="store-main">
+            <section aria-labelledby="menuTitle">
+              <h2 id="menuTitle">Cardápio</h2>
+              <div class="menu-list">
+                <div class="menu-item">
+                  <h3>Prato feito do dia</h3>
+                  <a class="btn-order" href="https://wa.me/556239763131?text=Ol%C3%A1%2C%20Barz%C3%A3o!%20Quero%20pedir%20o%20prato%20feito%20do%20dia." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                  <p>Comida caseira, com cardápio que muda todo dia.</p>
+                </div>
+                <div class="menu-item">
+                  <h3>Marmita pra levar</h3>
+                  <a class="btn-order" href="https://wa.me/556239763131?text=Ol%C3%A1%2C%20Barz%C3%A3o!%20Quero%20pedir%20uma%20marmita%20pra%20levar." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                  <p>Monte a sua e retire sem espera.</p>
+                </div>
+                <div class="menu-item">
+                  <h3>Lanches e sanduíches</h3>
+                  <a class="btn-order" href="https://wa.me/556239763131?text=Ol%C3%A1%2C%20Barz%C3%A3o!%20Quero%20pedir%20um%20lanche." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                  <p>Pra qualquer hora do dia.</p>
+                </div>
+                <div class="menu-item">
+                  <h3>Suco natural</h3>
+                  <a class="btn-order" href="https://wa.me/556239763131?text=Ol%C3%A1%2C%20Barz%C3%A3o!%20Quero%20pedir%20um%20suco%20natural." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                  <p>Feito na hora, nos sabores do dia.</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="about" aria-labelledby="aboutTitle">
+              <h2 id="aboutTitle">Sobre a loja</h2>
+              <p>A Lanchonete e Restaurante do Barzão é o ponto de comida caseira de Anápolis – GO: almoço caprichado todo dia, com prato feito e marmita pra quem precisa comer bem sem perder tempo. O cardápio muda diariamente, sempre com aquele tempero de comida feita em casa.</p>
+              <p>E não é só no almoço: tem lanche e sanduíche pra qualquer hora do dia e suco natural feito na hora. Pra pedir é simples — é só chamar no WhatsApp, fazer o pedido e retirar na loja, sem complicação.</p>
+            </section>
+          </div>
+
+          <aside class="store-side">
+            <div class="side-box">
+              <h2>Horários</h2>
+              <table class="hours">
+                <tr data-days="1,2,3,4,5,6"><td>Segunda a sábado</td><td>06h00 – 22h00</td></tr>
+                <tr data-days="0"><td>Domingo</td><td>08h00 – 14h00</td></tr>
+              </table>
+            </div>
+            <div class="side-box">
+              <h2>Endereço</h2>
+              <p>Anápolis/GO<br />(endereço a confirmar)</p>
+              <a class="btn-side" href="https://www.google.com/maps/search/?api=1&amp;query=Lanchonete%20e%20Restaurante%20do%20Barz%C3%A3o%20An%C3%A1polis%20GO" target="_blank" rel="noopener">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                Abrir no mapa
+              </a>
+            </div>
+          </aside>
+        </div>
+      </article>
+
+      <!-- (3) Benefícios + preço -->
+      <section class="offer" aria-labelledby="offerTitle">
+        <h2 id="offerTitle">O que a Lanchonete e Restaurante do Barzão recebe por R$ 297/mês</h2>
+        <div class="offer-grid">
+          <ul class="benefits">
+            <li><span class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Página do negócio + cidade aparecendo nas buscas do Google</li>
+            <li><span class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>WhatsApp da loja em todos os botões — o cliente chama direto, sem intermediário</li>
+            <li><span class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Tráfego local incluso de R$ 5/dia pra gente da cidade encontrar a loja</li>
+            <li><span class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Cardápio, horários e endereço completos e sempre atualizados</li>
+            <li><span class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Feita pra qualquer idade usar: letra e botões grandes, no máximo 2 toques até falar com a loja</li>
+          </ul>
+
+          <div class="price-card">
+            <p class="plan-label">ALUGUEL DA PÁGINA</p>
+            <p class="price">R$ 297<small>/mês</small></p>
+            <p>Preço de lançamento, válido pra todas as cidades. Página + WhatsApp da loja + tráfego local de R$ 5/dia inclusos.</p>
+            <a class="btn btn-wa" href="https://wa.me/5562991000853?text=Vi%20a%20amostra%20da%20p%C3%A1gina%20da%20Lanchonete%20e%20Restaurante%20do%20Barz%C3%A3o%20na%20Vitrine%20City%20e%20quero%20uma%20p%C3%A1gina%20assim%20pro%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Quero uma página assim</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- (4) Rodapé -->
+      <footer>
+        <p>Página de demonstração da Vitrine City montada com os dados públicos da Lanchonete e Restaurante do Barzão: nome e telefone são os que aparecem no Google. Os horários, o cardápio e as fotos são ilustrativos — na ativação, entram os horários, o cardápio e as fotos oficiais da loja.</p>
+      </footer>
+    </div>
+
+    <!-- (5) Barra fixa inferior -->
+    <div class="sticky-bar">
+      <div class="sticky-inner">
+        <div class="sticky-info">
+          <strong>Lanchonete e Restaurante do Barzão</strong>
+          <span><span class="open-dot" id="stickyDot"></span><span id="stickyStatus">Anápolis – GO</span></span>
+        </div>
+        <a class="btn btn-wa" href="https://wa.me/556239763131?text=Ol%C3%A1%2C%20Barz%C3%A3o!%20Vim%20pela%20Vitrine%20City%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Falar com a loja</a>
+      </div>
+    </div>
+
+    <script>
+      // Horários ilustrativos: seg–sáb 06h00–22h00 · dom 08h00–14h00 (America/Sao_Paulo)
+      function storeStatus() {
+        var now = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Sao_Paulo" }));
+        var day = now.getDay(); // 0 = domingo
+        var mins = now.getHours() * 60 + now.getMinutes();
+        var open, close;
+        if (day === 0) { open = 8 * 60; close = 14 * 60; }
+        else { open = 6 * 60; close = 22 * 60; }
+        return { openNow: mins >= open && mins < close, day: day };
+      }
+
+      function renderStatus() {
+        var s = storeStatus();
+        var badge = document.getElementById("openBadge");
+        var badgeText = document.getElementById("openBadgeText");
+        var stickyStatus = document.getElementById("stickyStatus");
+        var stickyDot = document.getElementById("stickyDot");
+        if (s.openNow) {
+          badge.classList.remove("closed");
+          badgeText.textContent = "Aberto agora";
+          stickyStatus.textContent = "Aberto agora · Anápolis – GO";
+          stickyDot.classList.remove("closed");
+        } else {
+          badge.classList.add("closed");
+          badgeText.textContent = "Fechado no momento";
+          stickyStatus.textContent = "Fechado agora · Anápolis – GO";
+          stickyDot.classList.add("closed");
+        }
+        // Destaca a linha do dia de hoje na tabela de horários
+        var rows = document.querySelectorAll(".hours tr[data-days]");
+        for (var i = 0; i < rows.length; i++) {
+          var days = rows[i].getAttribute("data-days").split(",");
+          rows[i].classList.toggle("today", days.indexOf(String(s.day)) !== -1);
+        }
+      }
+
+      renderStatus();
+      setInterval(renderStatus, 60000);
+    </script>
+  </body>
+</html>

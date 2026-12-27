@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Amostra Vitrine City — Lanche do Pardal (Anápolis/GO)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+
+      :root {
+        --bg: #f2edf6;
+        --surface: #ffffff;
+        --surface-2: #f7f2fa;
+        --ink: #221331;
+        --ink-2: #5d4f70;
+        --line: #e1d5ec;
+        --brand: #5b1a86;
+        --brand-ink: #ffffff;
+        --wa: #1da851;
+        --wa-dark: #157a3b;
+        --wa-ink: #ffffff;
+        --open: #1da851;
+        --closed: #c23b2e;
+        --deep: #2a0a45;
+        --deep-ink: #f0e7fa;
+        --price-bg: #3d1160;
+        --shadow: 0 10px 30px rgba(42, 10, 69, .14);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #120a1c;
+          --surface: #1e1230;
+          --surface-2: #271939;
+          --ink: #f3edfa;
+          --ink-2: #bfb0d4;
+          --line: #3b2a54;
+          --brand: #cf9ef2;
+          --brand-ink: #2a0a45;
+          --deep: #1c0730;
+          --deep-ink: #f0e7fa;
+          --price-bg: #2c1150;
+          --shadow: 0 10px 30px rgba(0,0,0,.45);
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 19px;
+        line-height: 1.5;
+      }
+      img { display: block; max-width: 100%; }
+      a { color: inherit; }
+
+      .wrap { max-width: 1060px; margin: 0 auto; padding: 0 16px; }
+
+      /* ---------- Faixa da amostra ---------- */
+      .sample-bar {
+        background: var(--deep);
+        color: var(--deep-ink);
+      }
+      .sample-bar .wrap {
+        display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px;
+        padding-top: 14px; padding-bottom: 14px;
+      }
+      .sample-tag {
+        background: #ffb340; color: #231600;
+        font-weight: 900; font-size: 15px; letter-spacing: .06em;
+        padding: 6px 12px; border-radius: 999px; white-space: nowrap;
+      }
+      .sample-bar p { margin: 0; font-size: 17px; flex: 1 1 320px; }
+      .sample-bar strong { color: #fff; }
+      .sample-price {
+        font-weight: 900; font-size: 20px; color: #fff; white-space: nowrap;
+      }
+      .sample-price small { display: block; font-weight: 600; font-size: 13.5px; color: #cdb2e8; letter-spacing: .02em; }
+
+      /* ---------- Página do locatário ---------- */
+      .page-frame {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        box-shadow: var(--shadow);
+        overflow: hidden;
+        margin: 22px auto 0;
+      }
+      .crumbs {
+        padding: 14px 22px 0;
+        font-size: 16px; color: var(--ink-2); font-weight: 600;
+      }
+      .crumbs b { color: var(--brand); font-weight: 800; }
+
+      .hero { position: relative; margin-top: 12px; }
+      .hero img { width: 100%; height: clamp(240px, 46vw, 430px); object-fit: cover; }
+      @media (max-width: 640px) {
+        /* Capa um pouco mais baixa no celular: os botões de ação sobem e
+           não ficam atrás da barra fixa inferior na primeira tela. */
+        .hero img { height: 196px; }
+        .biz-head { padding-top: 18px; }
+        .actions { padding-top: 14px; }
+      }
+      .hero-badge {
+        position: absolute; left: 16px; bottom: 16px;
+        display: inline-flex; align-items: center; gap: 9px;
+        background: rgba(16, 6, 26, .88); color: #fff;
+        font-weight: 800; font-size: 17px;
+        padding: 10px 16px; border-radius: 999px;
+      }
+      .hero-badge .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--open); flex: none; }
+      .hero-badge.closed .dot { background: var(--closed); }
+
+      .biz-head { padding: 22px 22px 6px; }
+      .biz-head h1 {
+        margin: 0; font-size: clamp(30px, 5.4vw, 44px); line-height: 1.12; font-weight: 900; letter-spacing: -.01em;
+      }
+      .biz-head .cat { margin: 6px 0 0; font-size: 20px; color: var(--ink-2); font-weight: 600; }
+      .status-line { margin: 10px 0 0; font-size: 18px; font-weight: 700; }
+      .status-line .open-txt { color: var(--open); }
+      .status-line .closed-txt { color: var(--closed); }
+      .status-line span.sep { color: var(--ink-2); font-weight: 600; }
+
+      .actions {
+        display: grid; gap: 12px;
+        grid-template-columns: 1fr;
+        padding: 18px 22px 22px;
+      }
+      @media (min-width: 640px) {
+        .actions { grid-template-columns: 1.6fr 1fr 1fr; }
+      }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+        min-height: 60px; padding: 12px 18px;
+        border-radius: 14px; border: 2px solid transparent;
+        font: inherit; font-weight: 800; font-size: 19px;
+        text-decoration: none; cursor: pointer; text-align: center;
+      }
+      .btn svg { flex: none; }
+      .btn-wa { background: var(--wa); color: var(--wa-ink); }
+      .btn-wa:hover { background: var(--wa-dark); }
+      .btn-call { background: var(--brand); color: var(--brand-ink); }
+      .btn-ghost { background: var(--surface); border-color: var(--line); color: var(--ink); }
+
+      .cols { display: grid; gap: 0; grid-template-columns: 1fr; }
+      @media (min-width: 860px) {
+        .cols { grid-template-columns: 1.5fr 1fr; }
+        .col-side { border-left: 1px solid var(--line); }
+      }
+      section.blk { padding: 22px; border-top: 1px solid var(--line); }
+      section.blk h2 { margin: 0 0 14px; font-size: 24px; font-weight: 900; }
+
+      .svc { display: flex; gap: 16px; padding: 16px 0; border-top: 1px solid var(--line); align-items: flex-start; }
+      .svc:first-of-type { border-top: 0; padding-top: 2px; }
+      .svc img { width: 108px; height: 84px; object-fit: cover; border-radius: 12px; flex: none; }
+      .svc .txt { flex: 1; min-width: 0; }
+      .svc h3 { margin: 0; font-size: 20px; font-weight: 800; }
+      .svc p { margin: 4px 0 10px; color: var(--ink-2); font-size: 17px; }
+      .svc .ask {
+        display: inline-flex; align-items: center; gap: 8px;
+        min-height: 48px; padding: 8px 16px;
+        background: var(--surface-2); border: 2px solid var(--wa); color: var(--wa-dark);
+        border-radius: 999px; font-weight: 800; font-size: 17px; text-decoration: none;
+      }
+      @media (prefers-color-scheme: dark) { .svc .ask { color: #5fd68a; } }
+
+      .about p { margin: 0; font-size: 18.5px; }
+      .about p + p { margin-top: 10px; }
+
+      table.hours { width: 100%; border-collapse: collapse; font-size: 18px; }
+      table.hours td { padding: 9px 0; border-top: 1px solid var(--line); }
+      table.hours tr:first-child td { border-top: 0; }
+      table.hours td:last-child { text-align: right; font-weight: 800; white-space: nowrap; }
+      table.hours tr.today td { color: var(--brand); font-weight: 800; }
+      .addr { font-size: 18.5px; margin: 0 0 14px; }
+
+      /* ---------- O que o aluguel inclui ---------- */
+      .rent { margin: 30px auto 0; }
+      .rent h2 { font-size: clamp(26px, 4.6vw, 36px); font-weight: 900; margin: 0 0 6px; line-height: 1.15; }
+      .rent .lead { margin: 0 0 20px; color: var(--ink-2); font-size: 19px; max-width: 62ch; }
+      .rent-grid { display: grid; gap: 18px; grid-template-columns: 1fr; align-items: start; }
+      @media (min-width: 860px) { .rent-grid { grid-template-columns: 1.35fr 1fr; } }
+      .includes { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 8px 22px; }
+      .includes li {
+        list-style: none; display: flex; gap: 14px; align-items: flex-start;
+        padding: 16px 0; border-top: 1px solid var(--line); font-size: 18.5px;
+      }
+      .includes li:first-child { border-top: 0; }
+      .includes ul { margin: 0; padding: 0; }
+      .includes .check {
+        flex: none; width: 30px; height: 30px; border-radius: 50%;
+        background: var(--wa); color: #fff; display: grid; place-items: center; margin-top: 2px;
+      }
+      .includes b { display: block; font-size: 19px; }
+      .includes span { color: var(--ink-2); }
+
+      .price-card {
+        background: var(--price-bg); color: #fff; border-radius: 18px; padding: 26px 24px;
+      }
+      .price-card .lbl { font-size: 16px; font-weight: 700; color: #cdb2e8; margin: 0; letter-spacing: .04em; }
+      .price-card .val { font-size: 52px; font-weight: 900; line-height: 1.05; margin: 6px 0 2px; }
+      .price-card .val small { font-size: 20px; font-weight: 700; color: #cdb2e8; }
+      .price-card .note { margin: 8px 0 20px; font-size: 17px; color: #e6d9f5; }
+      .price-card .btn { width: 100%; }
+
+      footer { padding: 30px 0 110px; color: var(--ink-2); font-size: 16px; }
+      footer p { margin: 0; max-width: 70ch; }
+
+      /* ---------- Barra fixa WhatsApp (da página do locatário) ---------- */
+      .sticky-wa {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+        padding: 10px 14px calc(10px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        background: color-mix(in srgb, var(--surface) 92%, transparent);
+        backdrop-filter: blur(8px);
+        border-top: 1px solid var(--line);
+      }
+      .sticky-wa .inner { max-width: 1060px; margin: 0 auto; display: flex; align-items: center; gap: 14px; }
+      .sticky-wa .who { display: none; }
+      @media (min-width: 640px) {
+        .sticky-wa .who { display: block; line-height: 1.25; }
+        .sticky-wa .who b { display: block; font-size: 18px; }
+        .sticky-wa .who span { color: var(--ink-2); font-size: 15.5px; font-weight: 600; }
+      }
+      .sticky-wa .btn { flex: 1; min-height: 58px; }
+    </style>
+  </head>
+  <body>
+
+    <!-- Faixa que identifica a amostra -->
+    <div class="sample-bar">
+      <div class="wrap">
+        <span class="sample-tag">AMOSTRA</span>
+        <p>Modelo de <strong>página de aluguel da Vitrine City</strong> — é assim que a página do Lanche do Pardal aparece pra quem busca lanchonete em Anápolis no Google.</p>
+        <div class="sample-price">R$ 297<small>por mês · todas as cidades</small></div>
+      </div>
+    </div>
+
+    <div class="wrap">
+
+      <!-- ======= PÁGINA DO LOCATÁRIO (Lanche do Pardal) ======= -->
+      <article class="page-frame" aria-label="Página do Lanche do Pardal">
+        <p class="crumbs">Vitrine City &nbsp;›&nbsp; Anápolis – GO &nbsp;›&nbsp; <b>Lanchonetes</b></p>
+
+        <div class="hero">
+          <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1200&q=80" alt="Balcão de lanchonete: atendente entregando um sanduíche e um suco natural ao cliente, com a vitrine de lanches ao lado" />
+          <span class="hero-badge" id="heroBadge"><span class="dot"></span><span id="heroBadgeTxt">Aberto agora</span></span>
+        </div>
+
+        <div class="biz-head">
+          <h1>Lanche do Pardal</h1>
+          <p class="cat">Lanchonete · Anápolis – GO</p>
+          <p class="status-line">
+            <span id="statusTxt" class="open-txt">Aberto agora</span>
+            <span class="sep" id="statusDetail"> · fecha às 22h00</span>
+          </p>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn-wa" href="https://wa.me/556233147015?text=Ol%C3%A1%2C%20Lanche%20do%20Pardal!%20Vim%20pela%20Vitrine%20City%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+            Pedir no WhatsApp
+          </a>
+          <a class="btn btn-call" href="tel:+556233147015">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+            Ligar agora
+          </a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Lanche+do+Pardal+An%C3%A1polis+GO" target="_blank" rel="noopener">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/></svg>
+            Como chegar
+          </a>
+        </div>
+
+        <div class="cols">
+          <div class="col-main">
+            <section class="blk">
+              <h2>Cardápio</h2>
+
+              <div class="svc">
+                <img src="https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=800&q=80" alt="Sanduíche da casa cortado ao meio, com recheio caprichado de carne, queijo, presunto e salada" />
+                <div class="txt">
+                  <h3>Sanduíche da casa</h3>
+                  <p>Pão fresquinho, recheio caprichado e molho especial.</p>
+                  <a class="ask" href="https://wa.me/556233147015?text=Ol%C3%A1!%20Quero%20pedir%20um%20sandu%C3%ADche%20da%20casa." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                </div>
+              </div>
+
+              <div class="svc">
+                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80" alt="Bandeja de salgados fritos, com pastéis e coxinhas em forminhas de papel" />
+                <div class="txt">
+                  <h3>Salgados assados e fritos</h3>
+                  <p>Coxinha, pastel, empada e mais, saindo toda hora.</p>
+                  <a class="ask" href="https://wa.me/556233147015?text=Ol%C3%A1!%20Quero%20pedir%20salgados.%20Quais%20est%C3%A3o%20saindo%20agora%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                </div>
+              </div>
+
+              <div class="svc">
+                <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80" alt="Copo de suco natural de laranja com canudo, ao lado de laranjas frescas" />
+                <div class="txt">
+                  <h3>Suco natural</h3>
+                  <p>Feito na hora, sabores do dia.</p>
+                  <a class="ask" href="https://wa.me/556233147015?text=Ol%C3%A1!%20Quero%20pedir%20um%20suco%20natural.%20Quais%20os%20sabores%20de%20hoje%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                </div>
+              </div>
+
+              <div class="svc">
+                <div class="txt">
+                  <h3>Combo lanche + suco</h3>
+                  <p>Pergunte a combinação do dia.</p>
+                  <a class="ask" href="https://wa.me/556233147015?text=Ol%C3%A1!%20Quero%20o%20combo%20lanche%20%2B%20suco.%20Qual%20a%20combina%C3%A7%C3%A3o%20de%20hoje%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                </div>
+              </div>
+            </section>
+
+            <section class="blk about">
+              <h2>Sobre a loja</h2>
+              <p>O Lanche do Pardal é a lanchonete de quem mora em Anápolis: sanduíche caprichado montado na hora, salgados assados e fritos saindo toda hora e suco natural feito na hora, do café da manhã ao fim do dia.</p>
+              <p>O atendimento é rápido e sem complicação: chame no WhatsApp, faça o seu pedido e já deixe tudo pronto pra retirar — sem fila e sem espera.</p>
+            </section>
+          </div>
+
+          <div class="col-side">
+            <section class="blk">
+              <h2>Horários</h2>
+              <table class="hours" id="hoursTable">
+                <tr data-days="1,2,3,4,5,6"><td>Segunda a sábado</td><td>07h00 – 22h00</td></tr>
+                <tr data-days="0"><td>Domingo</td><td>14h00 – 22h00</td></tr>
+              </table>
+            </section>
+
+            <section class="blk">
+              <h2>Endereço</h2>
+              <p class="addr">Anápolis/GO (endereço a confirmar)</p>
+              <a class="btn btn-ghost" style="width:100%" href="https://www.google.com/maps/search/?api=1&amp;query=Lanche+do+Pardal+An%C3%A1polis+GO" target="_blank" rel="noopener">Abrir no mapa</a>
+            </section>
+          </div>
+        </div>
+      </article>
+
+      <!-- ======= O QUE O ALUGUEL INCLUI ======= -->
+      <div class="rent">
+        <h2>O que o Lanche do Pardal recebe por R$ 297/mês</h2>
+        <p class="lead">Uma página com o nome do negócio + a cidade, feita pra aparecer quando o morador busca “lanchonete em Anápolis” no Google — simples de usar, com letra grande e o WhatsApp da loja sempre na frente.</p>
+
+        <div class="rent-grid">
+          <div class="includes">
+            <ul>
+              <li>
+                <span class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <div><b>Página do negócio + cidade no Google</b><span>Ex.: “lanchonete em Anápolis”, “lanche em Anápolis” — a página é montada pra ser encontrada nessas buscas.</span></div>
+              </li>
+              <li>
+                <span class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <div><b>WhatsApp da loja em todos os botões</b><span>O cliente cai direto na conversa da loja — inclusive com o pedido já escrito na mensagem.</span></div>
+              </li>
+              <li>
+                <span class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <div><b>Tráfego local incluso</b><span>R$ 5 por dia de divulgação na cidade já estão dentro do aluguel.</span></div>
+              </li>
+              <li>
+                <span class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <div><b>Cardápio, horários e endereço completos</b><span>Fotos dos produtos, cardápio com botão de pedido, horário de funcionamento e botão “como chegar”.</span></div>
+              </li>
+              <li>
+                <span class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <div><b>Feita pra qualquer idade usar</b><span>Letra grande, botões grandes e no máximo 2 toques até falar com a loja.</span></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="price-card">
+            <p class="lbl">ALUGUEL DA PÁGINA</p>
+            <p class="val">R$ 297<small>/mês</small></p>
+            <p class="note">Preço de lançamento, válido pra todas as cidades. Página + WhatsApp da loja + tráfego local de R$ 5/dia inclusos.</p>
+            <a class="btn btn-wa" href="https://wa.me/5562991000853?text=Vi%20a%20amostra%20da%20p%C3%A1gina%20do%20Lanche%20do%20Pardal%20na%20Vitrine%20City%20e%20quero%20uma%20p%C3%A1gina%20assim%20pro%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+              Quero uma página assim
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <p>Página de demonstração da Vitrine City montada com os dados públicos do Lanche do Pardal: nome e telefone são os que aparecem no Google. Os horários, o cardápio e as fotos são ilustrativos — na ativação, entram os horários, o cardápio e as fotos oficiais da loja.</p>
+      </footer>
+    </div>
+
+    <!-- Barra fixa: botão de WhatsApp da página do locatário -->
+    <div class="sticky-wa">
+      <div class="inner">
+        <div class="who"><b>Lanche do Pardal</b><span id="stickyStatus">Aberto agora · Anápolis – GO</span></div>
+        <a class="btn btn-wa" href="https://wa.me/556233147015?text=Ol%C3%A1%2C%20Lanche%20do%20Pardal!%20Vim%20pela%20Vitrine%20City%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+          Falar com a loja
+        </a>
+      </div>
+    </div>
+
+    <script>
+      // Aberto/fechado calculado pelos horários da página, no fuso de Brasília.
+      (function () {
+        // [abre, fecha] em minutos do dia; null = fechado
+        var SCHEDULE = {
+          0: [840, 1320],          // domingo 14h–22h
+          1: [420, 1320], 2: [420, 1320], 3: [420, 1320], 4: [420, 1320], 5: [420, 1320], // seg–sex 7h–22h
+          6: [420, 1320]           // sábado 7h–22h
+        };
+        function fmt(min) {
+          var h = Math.floor(min / 60), m = min % 60;
+          return h + "h" + (m ? ("0" + m).slice(-2) : "00");
+        }
+        function nowSP() {
+          var parts = new Intl.DateTimeFormat("en-US", {
+            timeZone: "America/Sao_Paulo", weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false
+          }).formatToParts(new Date());
+          var map = {};
+          parts.forEach(function (p) { map[p.type] = p.value; });
+          var days = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+          var hour = parseInt(map.hour, 10) % 24;
+          return { day: days[map.weekday], mins: hour * 60 + parseInt(map.minute, 10) };
+        }
+        var DAY_NAMES = { 0: "domingo", 1: "segunda", 2: "terça", 3: "quarta", 4: "quinta", 5: "sexta", 6: "sábado" };
+
+        function update() {
+          var n = nowSP();
+          var today = SCHEDULE[n.day];
+          var badge = document.getElementById("heroBadge");
+          var badgeTxt = document.getElementById("heroBadgeTxt");
+          var statusTxt = document.getElementById("statusTxt");
+          var statusDetail = document.getElementById("statusDetail");
+          var sticky = document.getElementById("stickyStatus");
+          var open = today && n.mins >= today[0] && n.mins < today[1];
+
+          if (open) {
+            badge.classList.remove("closed");
+            badgeTxt.textContent = "Aberto agora";
+            statusTxt.textContent = "Aberto agora";
+            statusTxt.className = "open-txt";
+            statusDetail.textContent = " · fecha às " + fmt(today[1]);
+            sticky.textContent = "Aberto agora · Anápolis – GO";
+          } else {
+            var label = null;
+            if (today && n.mins < today[0]) label = "abre hoje às " + fmt(today[0]);
+            else {
+              for (var i = 1; i <= 7; i++) {
+                var d = (n.day + i) % 7;
+                if (SCHEDULE[d]) { label = "abre " + (i === 1 ? "amanhã" : DAY_NAMES[d]) + " às " + fmt(SCHEDULE[d][0]); break; }
+              }
+            }
+            badge.classList.add("closed");
+            badgeTxt.textContent = "Fechado no momento";
+            statusTxt.textContent = "Fechado";
+            statusTxt.className = "closed-txt";
+            statusDetail.textContent = label ? " · " + label : "";
+            sticky.textContent = "Fechado agora · Anápolis – GO";
+          }
+
+          var rows = document.querySelectorAll("#hoursTable tr");
+          rows.forEach(function (r) {
+            var days = r.getAttribute("data-days").split(",").map(Number);
+            r.classList.toggle("today", days.indexOf(n.day) >= 0);
+          });
+        }
+        update();
+        setInterval(update, 60000);
+      })();
+    </script>
+  </body>
+</html>

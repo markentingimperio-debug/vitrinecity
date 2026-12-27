@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>Amostra Vitrine City — Pamonharia Peixoto (Silvânia/GO)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f2edf6;
+        --roxo: #5b1a86;
+        --roxo-escuro: #2a0a45;
+        --roxo-medio: #3d1160;
+        --verde: #1da851;
+        --verde-escuro: #147a3c;
+        --amarelo: #ffc61a;
+        --branco: #ffffff;
+        --texto: #241b2e;
+        --texto-suave: #5c5170;
+        --borda: #ddd2ea;
+      }
+      * { box-sizing: border-box; }
+      html { font-size: 19px; }
+      body {
+        margin: 0;
+        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--texto);
+        line-height: 1.5;
+        padding-bottom: calc(96px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      img { display: block; max-width: 100%; }
+      a { color: var(--roxo); }
+
+      /* ---------- Faixa superior da amostra ---------- */
+      .faixa-amostra {
+        background: linear-gradient(135deg, var(--roxo-escuro), var(--roxo-medio));
+        color: #fff;
+        padding: 20px 16px 22px;
+      }
+      .faixa-amostra .conteudo {
+        max-width: 1080px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 18px;
+      }
+      .selo-amostra {
+        background: var(--amarelo);
+        color: #2a0a45;
+        font-weight: 900;
+        letter-spacing: 0.08em;
+        font-size: 0.82rem;
+        padding: 7px 14px;
+        border-radius: 999px;
+        white-space: nowrap;
+      }
+      .faixa-amostra p {
+        margin: 0;
+        flex: 1 1 320px;
+        font-size: 1rem;
+        font-weight: 500;
+      }
+      .faixa-preco {
+        font-weight: 800;
+        font-size: 1.05rem;
+        white-space: nowrap;
+        background: rgba(255, 255, 255, 0.12);
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        padding: 8px 16px;
+        border-radius: 999px;
+      }
+
+      /* ---------- Cartão principal ---------- */
+      .envoltorio { max-width: 1080px; margin: 0 auto; padding: 20px 16px 8px; }
+      .cartao {
+        background: var(--branco);
+        border-radius: 20px;
+        box-shadow: 0 10px 34px rgba(42, 10, 69, 0.13);
+        overflow: hidden;
+      }
+      .breadcrumb {
+        padding: 16px 22px 0;
+        font-size: 0.92rem;
+        font-weight: 600;
+        color: var(--texto-suave);
+      }
+      .breadcrumb strong { color: var(--roxo); font-weight: 700; }
+      .breadcrumb .sep { margin: 0 6px; color: #b7a8cc; }
+
+      .capa { position: relative; margin-top: 14px; }
+      .capa img { width: 100%; height: clamp(220px, 42vw, 420px); object-fit: cover; }
+      .selo-status {
+        position: absolute;
+        top: 16px;
+        left: 16px;
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        font-weight: 800;
+        font-size: 0.98rem;
+        padding: 10px 18px;
+        border-radius: 999px;
+        color: #fff;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+      }
+      .selo-status .ponto { width: 12px; height: 12px; border-radius: 50%; background: #fff; flex: none; }
+      .selo-status.aberto { background: var(--verde-escuro); }
+      .selo-status.fechado { background: #8a2432; }
+
+      .cabecalho-loja { padding: 24px 22px 6px; }
+      h1 { margin: 0; font-size: 2.15rem; font-weight: 900; line-height: 1.12; color: var(--roxo-escuro); }
+      .tipo-local { margin: 8px 0 0; font-size: 1.08rem; font-weight: 600; color: var(--texto-suave); }
+      .linha-status { margin: 10px 0 0; font-size: 1rem; font-weight: 700; display: flex; align-items: center; gap: 9px; }
+      .linha-status .ponto { width: 12px; height: 12px; border-radius: 50%; flex: none; }
+      .linha-status.aberto { color: var(--verde-escuro); }
+      .linha-status.aberto .ponto { background: var(--verde); }
+      .linha-status.fechado { color: #8a2432; }
+      .linha-status.fechado .ponto { background: #b03a48; }
+      .linha-status .detalhe { color: var(--texto-suave); font-weight: 600; }
+
+      /* ---------- Botões de ação ---------- */
+      .acoes {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        padding: 20px 22px 26px;
+      }
+      .botao {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 60px;
+        padding: 12px 16px;
+        border-radius: 14px;
+        font-size: 1.05rem;
+        font-weight: 800;
+        text-decoration: none;
+        text-align: center;
+        border: 2px solid transparent;
+        cursor: pointer;
+      }
+      .botao svg { width: 26px; height: 26px; flex: none; }
+      .botao-whats { background: var(--verde); color: #fff; }
+      .botao-whats:hover { background: var(--verde-escuro); }
+      .botao-ligar { background: var(--roxo); color: #fff; }
+      .botao-ligar:hover { background: var(--roxo-medio); }
+      .botao-mapa { background: #fff; color: var(--roxo); border-color: var(--roxo); }
+      .botao-mapa:hover { background: #f4eefb; }
+
+      /* ---------- Corpo em duas colunas ---------- */
+      .corpo {
+        display: grid;
+        grid-template-columns: 1fr 340px;
+        gap: 34px;
+        padding: 4px 22px 30px;
+        border-top: 1px solid var(--borda);
+      }
+      .corpo h2 {
+        margin: 22px 0 14px;
+        font-size: 1.45rem;
+        font-weight: 900;
+        color: var(--roxo-escuro);
+      }
+      .corpo h2:first-child { margin-top: 18px; }
+
+      .item-cardapio {
+        display: grid;
+        grid-template-columns: 128px 1fr;
+        gap: 16px;
+        padding: 16px 0;
+        border-bottom: 1px solid var(--borda);
+      }
+      .item-cardapio:last-child { border-bottom: none; }
+      .item-cardapio img {
+        width: 128px;
+        height: 128px;
+        object-fit: cover;
+        border-radius: 14px;
+      }
+      .item-cardapio h3 { margin: 2px 0 5px; font-size: 1.18rem; font-weight: 800; }
+      .item-cardapio p { margin: 0 0 12px; color: var(--texto-suave); font-size: 0.98rem; }
+      .botao-pedir {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 52px;
+        padding: 10px 20px;
+        border-radius: 12px;
+        background: var(--verde);
+        color: #fff;
+        font-weight: 800;
+        font-size: 1rem;
+        text-decoration: none;
+      }
+      .botao-pedir:hover { background: var(--verde-escuro); }
+      .botao-pedir svg { width: 22px; height: 22px; }
+
+      .sobre p { margin: 0 0 14px; font-size: 1.02rem; }
+
+      /* ---------- Coluna lateral ---------- */
+      .lateral .bloco {
+        background: #faf7fd;
+        border: 1px solid var(--borda);
+        border-radius: 16px;
+        padding: 18px 18px 20px;
+        margin-top: 18px;
+      }
+      .lateral .bloco h2 { margin-top: 0; font-size: 1.22rem; display: flex; align-items: center; gap: 9px; }
+      .lateral .bloco h2 svg { width: 24px; height: 24px; color: var(--roxo); flex: none; }
+      .tabela-horarios { width: 100%; border-collapse: collapse; font-size: 1rem; }
+      .tabela-horarios td { padding: 8px 0; border-bottom: 1px solid var(--borda); vertical-align: top; }
+      .tabela-horarios tr:last-child td { border-bottom: none; }
+      .tabela-horarios td.hora { text-align: right; font-weight: 700; white-space: nowrap; padding-left: 10px; }
+      .tabela-horarios tr.hoje td { color: var(--roxo); font-weight: 800; }
+      .agora {
+        margin: 12px 0 0;
+        font-weight: 800;
+        font-size: 0.98rem;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .agora .ponto { width: 11px; height: 11px; border-radius: 50%; flex: none; }
+      .agora.aberto { color: var(--verde-escuro); }
+      .agora.aberto .ponto { background: var(--verde); }
+      .agora.fechado { color: #8a2432; }
+      .agora.fechado .ponto { background: #b03a48; }
+      .endereco-texto { margin: 0 0 14px; font-size: 1.02rem; font-weight: 600; }
+      .botao-mapa-lateral { width: 100%; }
+
+      /* ---------- Benefícios + preço ---------- */
+      .beneficios { max-width: 1080px; margin: 0 auto; padding: 30px 16px 6px; }
+      .beneficios h2 {
+        margin: 0 0 18px;
+        font-size: 1.6rem;
+        font-weight: 900;
+        color: var(--roxo-escuro);
+        line-height: 1.25;
+      }
+      .grade-beneficios {
+        display: grid;
+        grid-template-columns: 1.25fr 1fr;
+        gap: 22px;
+        align-items: start;
+      }
+      .lista-beneficios { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+      .lista-beneficios li {
+        background: #fff;
+        border-radius: 14px;
+        padding: 16px 18px;
+        display: flex;
+        gap: 13px;
+        align-items: flex-start;
+        font-size: 1.02rem;
+        font-weight: 600;
+        box-shadow: 0 3px 12px rgba(42, 10, 69, 0.07);
+      }
+      .lista-beneficios .check {
+        flex: none;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        background: var(--verde);
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 1px;
+      }
+      .lista-beneficios .check svg { width: 17px; height: 17px; }
+      .cartao-preco {
+        background: linear-gradient(150deg, var(--roxo-medio), var(--roxo-escuro));
+        color: #fff;
+        border-radius: 20px;
+        padding: 26px 24px 28px;
+        box-shadow: 0 12px 30px rgba(42, 10, 69, 0.28);
+      }
+      .cartao-preco .rotulo {
+        margin: 0;
+        font-size: 0.85rem;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+        color: var(--amarelo);
+      }
+      .cartao-preco .preco { margin: 8px 0 4px; font-size: 2.5rem; font-weight: 900; line-height: 1.05; }
+      .cartao-preco .preco small { font-size: 1.15rem; font-weight: 700; }
+      .cartao-preco .descricao { margin: 10px 0 22px; font-size: 1rem; color: #e9ddf7; }
+      .botao-quero { width: 100%; background: var(--verde); color: #fff; font-size: 1.12rem; }
+      .botao-quero:hover { background: var(--verde-escuro); }
+
+      /* ---------- Rodapé ---------- */
+      footer {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 26px 20px 30px;
+        color: var(--texto-suave);
+        font-size: 0.92rem;
+      }
+
+      /* ---------- Barra fixa inferior ---------- */
+      .barra-fixa {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: #fff;
+        border-top: 1px solid var(--borda);
+        box-shadow: 0 -6px 22px rgba(42, 10, 69, 0.13);
+        padding: 10px 16px calc(10px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        z-index: 50;
+      }
+      .barra-fixa .conteudo {
+        max-width: 1080px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .barra-fixa .quem { flex: 1 1 auto; min-width: 0; }
+      .barra-fixa .nome { font-weight: 900; font-size: 1.05rem; color: var(--roxo-escuro); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .barra-fixa .status { font-size: 0.92rem; font-weight: 700; display: flex; align-items: center; gap: 7px; }
+      .barra-fixa .status .ponto { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+      .barra-fixa .status.aberto { color: var(--verde-escuro); }
+      .barra-fixa .status.aberto .ponto { background: var(--verde); }
+      .barra-fixa .status.fechado { color: #8a2432; }
+      .barra-fixa .status.fechado .ponto { background: #b03a48; }
+      .barra-fixa .botao { min-height: 56px; flex: none; }
+
+      /* ---------- Celular ---------- */
+      @media (max-width: 760px) {
+        h1 { font-size: 1.8rem; }
+        .acoes { grid-template-columns: 1fr; }
+        .corpo { grid-template-columns: 1fr; gap: 6px; }
+        .grade-beneficios { grid-template-columns: 1fr; }
+        .item-cardapio { grid-template-columns: 104px 1fr; }
+        .item-cardapio img { width: 104px; height: 104px; }
+        .faixa-preco { white-space: normal; }
+        .barra-fixa .conteudo { gap: 10px; }
+        .barra-fixa .nome { white-space: normal; line-height: 1.15; font-size: 0.95rem; }
+        .barra-fixa .status { font-size: 0.82rem; line-height: 1.3; }
+        .barra-fixa .botao { padding: 10px 12px; font-size: 0.95rem; gap: 7px; min-height: 52px; }
+        .barra-fixa .botao svg { width: 22px; height: 22px; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- (1) Faixa superior da amostra -->
+    <div class="faixa-amostra">
+      <div class="conteudo">
+        <span class="selo-amostra">AMOSTRA</span>
+        <p>Modelo de página de aluguel da Vitrine City — é assim que a página da Pamonharia Peixoto aparece pra quem busca pamonharia em Silvânia no Google.</p>
+        <span class="faixa-preco">R$ 297 por mês · todas as cidades</span>
+      </div>
+    </div>
+
+    <!-- (2) Cartão da loja -->
+    <div class="envoltorio">
+      <article class="cartao">
+        <nav class="breadcrumb" aria-label="Você está aqui">
+          <strong>Vitrine City</strong><span class="sep">›</span>Silvânia – GO<span class="sep">›</span>Pamonharias
+        </nav>
+
+        <div class="capa">
+          <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=1200&q=80" alt="Pamonhas de milho verde na palha, uma aberta mostrando o recheio cremoso, sobre mesa de madeira" />
+          <span class="selo-status aberto" id="seloCapa"><span class="ponto"></span><span id="seloCapaTexto">Aberto agora</span></span>
+        </div>
+
+        <div class="cabecalho-loja">
+          <h1>Pamonharia Peixoto</h1>
+          <p class="tipo-local">Pamonharia · Silvânia – GO</p>
+          <p class="linha-status aberto" id="linhaStatus">
+            <span class="ponto"></span>
+            <span id="linhaStatusTexto">Aberto agora</span>
+            <span class="detalhe" id="linhaStatusDetalhe"></span>
+          </p>
+        </div>
+
+        <div class="acoes">
+          <a class="botao botao-whats" href="https://wa.me/5562998017426?text=Ol%C3%A1%2C%20Pamonharia%20Peixoto%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.19-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.15-8.11 4.5 0 8.14 3.64 8.14 8.11 0 4.47-3.64 8.12-8.14 8.12zm4.46-6.08c-.25-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.54.13-.16.24-.62.79-.76.95-.14.16-.28.18-.53.06-.25-.12-1.03-.38-1.96-1.21-.73-.65-1.21-1.45-1.36-1.69-.14-.25-.01-.38.11-.51.11-.11.25-.28.37-.42.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.54-1.32-.8-1.9-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.06-.69.25-.24.19-.92.9-.92 2.2 0 1.29.94 2.54 1.07 2.72.13.18 1.85 2.83 4.49 3.97.63.27 1.12.43 1.5.56.63.2 1.21.17 1.66.1.51-.07 1.55-.47 1.9-.99.35-.52.35-1.16.24-1.27-.1-.11-.23-.17-.48-.29z"/></svg>
+            Pedir no WhatsApp
+          </a>
+          <a class="botao botao-ligar" href="tel:+5562998017426">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
+            Ligar agora
+          </a>
+          <a class="botao botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Pamonharia%20Peixoto%20Silv%C3%A2nia%20GO" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+            Como chegar
+          </a>
+        </div>
+
+        <div class="corpo">
+          <div class="principal">
+            <section aria-labelledby="titulo-cardapio">
+              <h2 id="titulo-cardapio">Cardápio</h2>
+
+              <div class="item-cardapio">
+                <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=800&q=80" alt="Pamonha doce fatiada sobre a palha de milho" />
+                <div>
+                  <h3>Pamonha doce</h3>
+                  <p>A tradicional, feita com milho fresquinho.</p>
+                  <a class="botao-pedir" href="https://wa.me/5562998017426?text=Ol%C3%A1%2C%20Pamonharia%20Peixoto%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20pedir%3A%20Pamonha%20doce." target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.19-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.15-8.11 4.5 0 8.14 3.64 8.14 8.11 0 4.47-3.64 8.12-8.14 8.12zm4.46-6.08c-.25-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.54.13-.16.24-.62.79-.76.95-.14.16-.28.18-.53.06-.25-.12-1.03-.38-1.96-1.21-.73-.65-1.21-1.45-1.36-1.69-.14-.25-.01-.38.11-.51.11-.11.25-.28.37-.42.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.54-1.32-.8-1.9-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.06-.69.25-.24.19-.92.9-.92 2.2 0 1.29.94 2.54 1.07 2.72.13.18 1.85 2.83 4.49 3.97.63.27 1.12.43 1.5.56.63.2 1.21.17 1.66.1.51-.07 1.55-.47 1.9-.99.35-.52.35-1.16.24-1.27-.1-.11-.23-.17-.48-.29z"/></svg>
+                    Pedir no WhatsApp
+                  </a>
+                </div>
+              </div>
+
+              <div class="item-cardapio">
+                <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=800&q=80" alt="Pamonhas salgadas abertas na palha ao lado de uma espiga de milho" />
+                <div>
+                  <h3>Pamonha salgada</h3>
+                  <p>Com queijo, do jeitinho goiano.</p>
+                  <a class="botao-pedir" href="https://wa.me/5562998017426?text=Ol%C3%A1%2C%20Pamonharia%20Peixoto%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20pedir%3A%20Pamonha%20salgada." target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.19-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.15-8.11 4.5 0 8.14 3.64 8.14 8.11 0 4.47-3.64 8.12-8.14 8.12zm4.46-6.08c-.25-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.54.13-.16.24-.62.79-.76.95-.14.16-.28.18-.53.06-.25-.12-1.03-.38-1.96-1.21-.73-.65-1.21-1.45-1.36-1.69-.14-.25-.01-.38.11-.51.11-.11.25-.28.37-.42.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.54-1.32-.8-1.9-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.06-.69.25-.24.19-.92.9-.92 2.2 0 1.29.94 2.54 1.07 2.72.13.18 1.85 2.83 4.49 3.97.63.27 1.12.43 1.5.56.63.2 1.21.17 1.66.1.51-.07 1.55-.47 1.9-.99.35-.52.35-1.16.24-1.27-.1-.11-.23-.17-.48-.29z"/></svg>
+                    Pedir no WhatsApp
+                  </a>
+                </div>
+              </div>
+
+              <div class="item-cardapio">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80" alt="Tigelas de curau de milho cremoso polvilhado com canela" />
+                <div>
+                  <h3>Curau de milho</h3>
+                  <p>Cremoso, pra comer de colher.</p>
+                  <a class="botao-pedir" href="https://wa.me/5562998017426?text=Ol%C3%A1%2C%20Pamonharia%20Peixoto%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20pedir%3A%20Curau%20de%20milho." target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.19-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.15-8.11 4.5 0 8.14 3.64 8.14 8.11 0 4.47-3.64 8.12-8.14 8.12zm4.46-6.08c-.25-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.54.13-.16.24-.62.79-.76.95-.14.16-.28.18-.53.06-.25-.12-1.03-.38-1.96-1.21-.73-.65-1.21-1.45-1.36-1.69-.14-.25-.01-.38.11-.51.11-.11.25-.28.37-.42.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.54-1.32-.8-1.9-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.06-.69.25-.24.19-.92.9-.92 2.2 0 1.29.94 2.54 1.07 2.72.13.18 1.85 2.83 4.49 3.97.63.27 1.12.43 1.5.56.63.2 1.21.17 1.66.1.51-.07 1.55-.47 1.9-.99.35-.52.35-1.16.24-1.27-.1-.11-.23-.17-.48-.29z"/></svg>
+                    Pedir no WhatsApp
+                  </a>
+                </div>
+              </div>
+
+              <div class="item-cardapio">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Bolo de milho com uma fatia servida ao lado de uma xícara de café" />
+                <div>
+                  <h3>Bolo de milho</h3>
+                  <p>Fatia generosa pra acompanhar o café.</p>
+                  <a class="botao-pedir" href="https://wa.me/5562998017426?text=Ol%C3%A1%2C%20Pamonharia%20Peixoto%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20pedir%3A%20Bolo%20de%20milho." target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.19-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.15-8.11 4.5 0 8.14 3.64 8.14 8.11 0 4.47-3.64 8.12-8.14 8.12zm4.46-6.08c-.25-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.54.13-.16.24-.62.79-.76.95-.14.16-.28.18-.53.06-.25-.12-1.03-.38-1.96-1.21-.73-.65-1.21-1.45-1.36-1.69-.14-.25-.01-.38.11-.51.11-.11.25-.28.37-.42.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.54-1.32-.8-1.9-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.06-.69.25-.24.19-.92.9-.92 2.2 0 1.29.94 2.54 1.07 2.72.13.18 1.85 2.83 4.49 3.97.63.27 1.12.43 1.5.56.63.2 1.21.17 1.66.1.51-.07 1.55-.47 1.9-.99.35-.52.35-1.16.24-1.27-.1-.11-.23-.17-.48-.29z"/></svg>
+                    Pedir no WhatsApp
+                  </a>
+                </div>
+              </div>
+            </section>
+
+            <section class="sobre" aria-labelledby="titulo-sobre">
+              <h2 id="titulo-sobre">Sobre a loja</h2>
+              <p>A Pamonharia Peixoto é o ponto do milho em Silvânia – GO: pamonha doce, pamonha salgada com queijo, curau cremoso e bolo de milho, tudo feito com milho fresquinho, do jeitinho que a tradição goiana manda. É aquele sabor de roça que acompanha o café da manhã, o lanche da tarde e as encomendas pra família toda.</p>
+              <p>Pra pedir, é simples: chame no WhatsApp, faça seu pedido e combine a retirada ou a encomenda. Quem busca pamonharia em Silvânia encontra a Peixoto aqui, com cardápio, horários e o botão de pedir sempre à mão.</p>
+            </section>
+          </div>
+
+          <aside class="lateral">
+            <div class="bloco">
+              <h2>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"/></svg>
+                Horários
+              </h2>
+              <table class="tabela-horarios">
+                <tr data-dias="1,2,3,4,5,6">
+                  <td>Segunda a sábado</td>
+                  <td class="hora">08h00–18h00</td>
+                </tr>
+                <tr data-dias="0">
+                  <td>Domingo</td>
+                  <td class="hora">08h00–12h00</td>
+                </tr>
+              </table>
+              <p class="agora aberto" id="agoraHorarios"><span class="ponto"></span><span id="agoraHorariosTexto">Aberto agora</span></p>
+            </div>
+
+            <div class="bloco">
+              <h2>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                Endereço
+              </h2>
+              <p class="endereco-texto">Silvânia/GO (endereço a confirmar)</p>
+              <a class="botao botao-mapa botao-mapa-lateral" href="https://www.google.com/maps/search/?api=1&amp;query=Pamonharia%20Peixoto%20Silv%C3%A2nia%20GO" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                Abrir no mapa
+              </a>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </div>
+
+    <!-- (3) Benefícios + preço -->
+    <section class="beneficios" aria-labelledby="titulo-beneficios">
+      <h2 id="titulo-beneficios">O que a Pamonharia Peixoto recebe por R$ 297/mês</h2>
+      <div class="grade-beneficios">
+        <ul class="lista-beneficios">
+          <li>
+            <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+            <span>Página do negócio + cidade no Google, pronta pra quem busca pamonharia em Silvânia.</span>
+          </li>
+          <li>
+            <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+            <span>WhatsApp da loja em todos os botões — o cliente pede sem sair da página.</span>
+          </li>
+          <li>
+            <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+            <span>Tráfego local incluso de R$ 5/dia pra trazer gente da cidade até a página.</span>
+          </li>
+          <li>
+            <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+            <span>Cardápio, horários e endereço completos e sempre atualizados.</span>
+          </li>
+          <li>
+            <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+            <span>Feita pra qualquer idade usar: letra e botões grandes, no máximo 2 toques até o pedido.</span>
+          </li>
+        </ul>
+
+        <div class="cartao-preco">
+          <p class="rotulo">ALUGUEL DA PÁGINA</p>
+          <p class="preco">R$ 297<small>/mês</small></p>
+          <p class="descricao">Preço de lançamento, válido pra todas as cidades. Página + WhatsApp da loja + tráfego local de R$ 5/dia inclusos.</p>
+          <a class="botao botao-quero" href="https://wa.me/5562991000853?text=Vi%20a%20amostra%20da%20p%C3%A1gina%20da%20Pamonharia%20Peixoto%20na%20Vitrine%20City%20e%20quero%20uma%20p%C3%A1gina%20assim%20pro%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.19-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.15-8.11 4.5 0 8.14 3.64 8.14 8.11 0 4.47-3.64 8.12-8.14 8.12zm4.46-6.08c-.25-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.54.13-.16.24-.62.79-.76.95-.14.16-.28.18-.53.06-.25-.12-1.03-.38-1.96-1.21-.73-.65-1.21-1.45-1.36-1.69-.14-.25-.01-.38.11-.51.11-.11.25-.28.37-.42.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.54-1.32-.8-1.9-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.06-.69.25-.24.19-.92.9-.92 2.2 0 1.29.94 2.54 1.07 2.72.13.18 1.85 2.83 4.49 3.97.63.27 1.12.43 1.5.56.63.2 1.21.17 1.66.1.51-.07 1.55-.47 1.9-.99.35-.52.35-1.16.24-1.27-.1-.11-.23-.17-.48-.29z"/></svg>
+            Quero uma página assim
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- (4) Rodapé -->
+    <footer>
+      <p>Página de demonstração da Vitrine City montada com os dados públicos da Pamonharia Peixoto: nome e telefone são os que aparecem no Google. Os horários, o cardápio e as fotos são ilustrativos — na ativação, entram os horários, o cardápio e as fotos oficiais da loja.</p>
+    </footer>
+
+    <!-- (5) Barra fixa inferior -->
+    <div class="barra-fixa">
+      <div class="conteudo">
+        <div class="quem">
+          <div class="nome">Pamonharia Peixoto</div>
+          <div class="status aberto" id="statusBarra">
+            <span class="ponto"></span>
+            <span id="statusBarraTexto">Aberto agora · Silvânia – GO</span>
+          </div>
+        </div>
+        <a class="botao botao-whats" href="https://wa.me/5562998017426?text=Ol%C3%A1%2C%20Pamonharia%20Peixoto%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.12.82.83-3.04-.19-.31a8.08 8.08 0 0 1-1.24-4.28c0-4.47 3.64-8.11 8.15-8.11 4.5 0 8.14 3.64 8.14 8.11 0 4.47-3.64 8.12-8.14 8.12zm4.46-6.08c-.25-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.54.13-.16.24-.62.79-.76.95-.14.16-.28.18-.53.06-.25-.12-1.03-.38-1.96-1.21-.73-.65-1.21-1.45-1.36-1.69-.14-.25-.01-.38.11-.51.11-.11.25-.28.37-.42.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.54-1.32-.8-1.9-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.06-.69.25-.24.19-.92.9-.92 2.2 0 1.29.94 2.54 1.07 2.72.13.18 1.85 2.83 4.49 3.97.63.27 1.12.43 1.5.56.63.2 1.21.17 1.66.1.51-.07 1.55-.47 1.9-.99.35-.52.35-1.16.24-1.27-.1-.11-.23-.17-.48-.29z"/></svg>
+          Falar com a loja
+        </a>
+      </div>
+    </div>
+
+    <script>
+      // Horários da loja (ilustrativos) — mesma tabela exibida na página.
+      // Domingo (0): 08h00–12h00 · Segunda a sábado (1–6): 08h00–18h00
+      var HORARIOS = {
+        0: { abre: 8 * 60, fecha: 12 * 60 },
+        1: { abre: 8 * 60, fecha: 18 * 60 },
+        2: { abre: 8 * 60, fecha: 18 * 60 },
+        3: { abre: 8 * 60, fecha: 18 * 60 },
+        4: { abre: 8 * 60, fecha: 18 * 60 },
+        5: { abre: 8 * 60, fecha: 18 * 60 },
+        6: { abre: 8 * 60, fecha: 18 * 60 }
+      };
+
+      function formataHora(min) {
+        var h = Math.floor(min / 60), m = min % 60;
+        return (h < 10 ? "0" + h : h) + "h" + (m < 10 ? "0" + m : m);
+      }
+
+      function agoraEmSaoPaulo() {
+        var partes = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Sao_Paulo",
+          weekday: "short",
+          hour: "2-digit",
+          minute: "2-digit",
+          hourCycle: "h23"
+        }).formatToParts(new Date());
+        var mapaDia = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+        var dia = 0, hora = 0, minuto = 0;
+        for (var i = 0; i < partes.length; i++) {
+          if (partes[i].type === "weekday") dia = mapaDia[partes[i].value];
+          if (partes[i].type === "hour") hora = parseInt(partes[i].value, 10) % 24;
+          if (partes[i].type === "minute") minuto = parseInt(partes[i].value, 10);
+        }
+        return { dia: dia, minutos: hora * 60 + minuto };
+      }
+
+      function atualizarStatus() {
+        var agora = agoraEmSaoPaulo();
+        var hoje = HORARIOS[agora.dia];
+        var aberto = agora.minutos >= hoje.abre && agora.minutos < hoje.fecha;
+
+        var detalhe = "";
+        if (aberto) {
+          detalhe = "· fecha às " + formataHora(hoje.fecha);
+        } else if (agora.minutos < hoje.abre) {
+          detalhe = "· abre hoje às " + formataHora(hoje.abre);
+        } else {
+          var amanha = HORARIOS[(agora.dia + 1) % 7];
+          detalhe = "· abre amanhã às " + formataHora(amanha.abre);
+        }
+
+        var textoCurto = aberto ? "Aberto agora" : "Fechado agora";
+        var classe = aberto ? "aberto" : "fechado";
+
+        var selo = document.getElementById("seloCapa");
+        selo.className = "selo-status " + classe;
+        document.getElementById("seloCapaTexto").textContent = textoCurto;
+
+        var linha = document.getElementById("linhaStatus");
+        linha.className = "linha-status " + classe;
+        document.getElementById("linhaStatusTexto").textContent = textoCurto;
+        document.getElementById("linhaStatusDetalhe").textContent = detalhe;
+
+        var agoraEl = document.getElementById("agoraHorarios");
+        agoraEl.className = "agora " + classe;
+        document.getElementById("agoraHorariosTexto").textContent = textoCurto + " " + detalhe;
+
+        var barra = document.getElementById("statusBarra");
+        barra.className = "status " + classe;
+        document.getElementById("statusBarraTexto").textContent = textoCurto + " · Silvânia – GO";
+
+        // Destaca o dia de hoje na tabela de horários
+        var linhas = document.querySelectorAll(".tabela-horarios tr[data-dias]");
+        for (var i = 0; i < linhas.length; i++) {
+          var dias = linhas[i].getAttribute("data-dias").split(",");
+          var ehHoje = false;
+          for (var j = 0; j < dias.length; j++) {
+            if (parseInt(dias[j], 10) === agora.dia) ehHoje = true;
+          }
+          if (ehHoje) linhas[i].classList.add("hoje");
+          else linhas[i].classList.remove("hoje");
+        }
+      }
+
+      atualizarStatus();
+      setInterval(atualizarStatus, 60000);
+    </script>
+  </body>
+</html>

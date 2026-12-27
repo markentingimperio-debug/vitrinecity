@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>Amostra Vitrine City — Golden's Hamburgueria (Anápolis/GO)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f2edf6;
+        --purple: #5b1a86;
+        --purple-dark: #2a0a45;
+        --purple-deep: #3d1160;
+        --green: #1da851;
+        --green-dark: #147a3b;
+        --yellow: #ffd21f;
+        --ink: #221631;
+        --ink-soft: #574a66;
+        --card: #ffffff;
+        --line: #e3d9ee;
+        --bottom-padding: 0px;
+      }
+      * { box-sizing: border-box; }
+      html { font-size: 19px; }
+      body {
+        margin: 0;
+        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.5;
+        padding-bottom: calc(104px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      img { display: block; max-width: 100%; }
+      a { color: var(--purple); }
+
+      .wrap { max-width: 1060px; margin: 0 auto; padding: 0 16px; }
+
+      /* ---------- Faixa superior (amostra) ---------- */
+      .sample-band {
+        background: linear-gradient(135deg, var(--purple-dark), var(--purple-deep));
+        color: #fff;
+        padding: 20px 0 22px;
+      }
+      .sample-band .wrap { display: flex; flex-direction: column; gap: 10px; }
+      .sample-top { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+      .badge-amostra {
+        background: var(--yellow);
+        color: #2a0a45;
+        font-weight: 900;
+        letter-spacing: .08em;
+        font-size: .78rem;
+        padding: 7px 14px;
+        border-radius: 999px;
+        text-transform: uppercase;
+      }
+      .sample-price { font-weight: 800; font-size: 1rem; }
+      .sample-band p { margin: 0; font-size: 1.02rem; max-width: 62ch; }
+      .sample-band p strong { font-weight: 800; }
+
+      /* ---------- Cartão da loja ---------- */
+      .store-card {
+        background: var(--card);
+        border-radius: 20px;
+        box-shadow: 0 10px 34px rgba(42, 10, 69, .13);
+        margin-top: 22px;
+        overflow: hidden;
+      }
+      .breadcrumb {
+        padding: 16px 22px 4px;
+        font-size: .92rem;
+        color: var(--ink-soft);
+        font-weight: 600;
+      }
+      .breadcrumb b { color: var(--purple); font-weight: 700; }
+      .cover { position: relative; margin: 14px 22px 0; border-radius: 16px; overflow: hidden; }
+      .cover img { width: 100%; height: 340px; object-fit: cover; object-position: center 30%; }
+      .status-badge {
+        position: absolute; left: 14px; bottom: 14px;
+        display: inline-flex; align-items: center; gap: 9px;
+        background: rgba(255,255,255,.97);
+        border-radius: 999px;
+        padding: 10px 18px;
+        font-weight: 800; font-size: .95rem;
+        box-shadow: 0 4px 16px rgba(0,0,0,.28);
+      }
+      .status-dot { width: 13px; height: 13px; border-radius: 50%; background: var(--green); flex: none; }
+      .status-badge.closed .status-dot { background: #c0392b; }
+      .status-badge .until { font-weight: 600; color: var(--ink-soft); }
+      .status-badge > span { white-space: nowrap; }
+
+      .store-body { display: grid; grid-template-columns: 1fr 320px; gap: 30px; padding: 24px 22px 28px; }
+      h1 { font-size: 2.05rem; line-height: 1.12; margin: 0 0 6px; font-weight: 900; letter-spacing: -.01em; }
+      .store-kind { margin: 0 0 20px; color: var(--ink-soft); font-weight: 600; font-size: 1.02rem; }
+
+      .actions { display: flex; flex-direction: column; gap: 12px; margin-bottom: 30px; }
+      .btn {
+        display: flex; align-items: center; justify-content: center; gap: 11px;
+        min-height: 60px; padding: 12px 20px;
+        border-radius: 14px; font-weight: 800; font-size: 1.08rem;
+        text-decoration: none; text-align: center;
+        border: 2px solid transparent;
+      }
+      .btn svg { flex: none; }
+      .btn-whats { background: var(--green); color: #fff; }
+      .btn-whats:hover { background: var(--green-dark); }
+      .btn-call { background: var(--purple); color: #fff; }
+      .btn-call:hover { background: var(--purple-deep); }
+      .btn-route { background: #fff; color: var(--purple); border-color: var(--purple); }
+      .btn-route:hover { background: #f4eefb; }
+
+      h2.section-title { font-size: 1.42rem; font-weight: 900; margin: 0 0 6px; }
+      .section-sub { margin: 0 0 16px; color: var(--ink-soft); font-size: .98rem; }
+
+      .menu-list { display: flex; flex-direction: column; gap: 14px; margin-bottom: 32px; }
+      .menu-item {
+        display: flex; gap: 16px; align-items: stretch;
+        border: 1px solid var(--line); border-radius: 16px; padding: 14px;
+      }
+      .menu-item img { width: 118px; height: 118px; object-fit: cover; border-radius: 12px; flex: none; }
+      .menu-info { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+      .menu-info h3 { margin: 2px 0 4px; font-size: 1.08rem; font-weight: 800; line-height: 1.25; }
+      .menu-info p { margin: 0 0 12px; color: var(--ink-soft); font-size: .95rem; }
+      .menu-info .btn { margin-top: auto; min-height: 52px; font-size: 1rem; padding: 10px 16px; align-self: flex-start; }
+
+      .about p { margin: 0 0 14px; font-size: 1.02rem; }
+      .about p:last-child { margin-bottom: 0; }
+
+      /* Coluna lateral */
+      .side { display: flex; flex-direction: column; gap: 16px; }
+      .side-box { border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+      .side-box h2 { font-size: 1.15rem; font-weight: 900; margin: 0 0 12px; display: flex; align-items: center; gap: 9px; }
+      .hours { width: 100%; border-collapse: collapse; font-size: .98rem; }
+      .hours td { padding: 7px 0; border-bottom: 1px solid var(--line); }
+      .hours tr:last-child td { border-bottom: none; }
+      .hours td:last-child { text-align: right; font-weight: 700; white-space: nowrap; }
+      .hours tr.today td { color: var(--purple); font-weight: 800; }
+      .hours-note { margin: 10px 0 0; font-size: .88rem; color: var(--ink-soft); }
+      .side-box .addr { margin: 0 0 14px; font-size: 1rem; }
+      .side-box .btn { width: 100%; min-height: 56px; font-size: 1rem; }
+
+      /* ---------- Benefícios / preço ---------- */
+      .offer { padding: 38px 0 6px; }
+      .offer h2 { font-size: 1.55rem; font-weight: 900; line-height: 1.2; margin: 0 0 20px; max-width: 26ch; }
+      .offer-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 22px; align-items: stretch; }
+      .benefits { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+      .benefits li {
+        background: #fff; border-radius: 14px; padding: 16px 18px;
+        display: flex; gap: 13px; align-items: flex-start;
+        font-size: 1.02rem; font-weight: 600;
+        box-shadow: 0 3px 12px rgba(42,10,69,.06);
+      }
+      .benefits .check {
+        flex: none; width: 30px; height: 30px; border-radius: 50%;
+        background: var(--purple); color: #fff;
+        display: flex; align-items: center; justify-content: center; margin-top: 1px;
+      }
+      .price-card {
+        background: linear-gradient(150deg, var(--purple-deep), var(--purple-dark));
+        color: #fff; border-radius: 20px; padding: 26px 24px;
+        display: flex; flex-direction: column;
+      }
+      .price-card .plan-label { font-weight: 800; letter-spacing: .1em; font-size: .82rem; text-transform: uppercase; color: #e7c8ff; margin: 0 0 8px; }
+      .price-card .price { font-size: 2.6rem; font-weight: 900; line-height: 1; margin: 0 0 4px; }
+      .price-card .price small { font-size: 1.15rem; font-weight: 700; }
+      .price-card p { margin: 10px 0 0; font-size: 1rem; color: #efe6fa; }
+      .price-card .btn { margin-top: auto; padding-top: 14px; }
+      .price-card .btn-whats { margin-top: 22px; }
+
+      /* ---------- Rodapé ---------- */
+      footer { padding: 30px 0 10px; }
+      footer p { margin: 0; font-size: .9rem; color: var(--ink-soft); max-width: 78ch; }
+
+      /* ---------- Barra fixa inferior ---------- */
+      .bottom-bar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+        background: #fff; border-top: 1px solid var(--line);
+        box-shadow: 0 -6px 22px rgba(42,10,69,.12);
+        padding: 12px 16px calc(12px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      .bottom-bar .inner { max-width: 1060px; margin: 0 auto; display: flex; align-items: center; gap: 16px; }
+      .bottom-bar .who { min-width: 0; }
+      .bottom-bar .name { font-weight: 900; font-size: 1.05rem; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .bottom-bar .status { font-size: .92rem; font-weight: 700; color: var(--green-dark); display: flex; align-items: center; gap: 7px; }
+      .bottom-bar .status .status-dot { width: 10px; height: 10px; }
+      .bottom-bar .status.closed { color: #b03a2e; }
+      .bottom-bar .status.closed .status-dot { background: #c0392b; }
+      .bottom-bar .btn { margin-left: auto; min-height: 58px; flex: none; }
+
+      @media (max-width: 820px) {
+        .store-body { grid-template-columns: 1fr; }
+        .offer-grid { grid-template-columns: 1fr; }
+        .cover img { height: 240px; }
+        h1 { font-size: 1.75rem; }
+        .offer h2 { font-size: 1.35rem; }
+      }
+      @media (max-width: 520px) {
+        .menu-item { flex-direction: column; }
+        .menu-item img { width: 100%; height: 170px; }
+        .menu-info .btn { align-self: stretch; }
+        .status-badge { font-size: .85rem; padding: 8px 14px; gap: 4px 7px; left: 10px; bottom: 10px; flex-wrap: wrap; max-width: calc(100% - 20px); }
+        .status-badge .until { white-space: normal; }
+        .cover img { height: 215px; }
+        .bottom-bar .who { flex: 1; }
+        .bottom-bar .name { font-size: .95rem; white-space: normal; line-height: 1.15; }
+        .bottom-bar .status { font-size: .85rem; }
+        .bottom-bar .btn { font-size: 1rem; padding: 12px 16px; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- (1) Faixa superior da amostra -->
+    <div class="sample-band">
+      <div class="wrap">
+        <div class="sample-top">
+          <span class="badge-amostra">Amostra</span>
+          <span class="sample-price">R$ 297 por mês · todas as cidades</span>
+        </div>
+        <p>Modelo de página de aluguel da <strong>Vitrine City</strong> — é assim que a página da <strong>Golden's Hamburgueria</strong> aparece pra quem busca hamburgueria em Anápolis no Google.</p>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <!-- (2) Cartão da loja -->
+      <article class="store-card">
+        <nav class="breadcrumb" aria-label="Você está aqui">Vitrine City <b>›</b> Anápolis – GO <b>›</b> Hamburguerias</nav>
+
+        <div class="cover">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80" alt="Hambúrguer artesanal com queijo derretido, cebola caramelizada e picles — foto ilustrativa da Golden's Hamburgueria" />
+          <span class="status-badge" id="coverBadge"><span class="status-dot"></span><span id="coverStatus">Conferindo o horário…</span><span class="until" id="coverUntil"></span></span>
+        </div>
+
+        <div class="store-body">
+          <div class="main-col">
+            <h1>Golden's Hamburgueria</h1>
+            <p class="store-kind">Hamburgueria · Anápolis – GO</p>
+
+            <div class="actions">
+              <a class="btn btn-whats" href="https://wa.me/5562994522291?text=Ol%C3%A1%2C%20Golden%27s%20Hamburgueria!%20Vim%20pela%20Vitrine%20City%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.22-.08-.38-.12-.54.13-.16.24-.62.8-.76.97-.14.16-.28.18-.53.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.28.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.54-1.32-.8-1.9-.21-.5-.42-.43-.58-.44h-.5c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.12s.9 2.5 1.02 2.67c.13.17 1.76 2.68 4.26 3.76.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.8-1.19.32-.59.32-1.09.22-1.19-.1-.1-.22-.16-.47-.28"/></svg>
+                Pedir no WhatsApp
+              </a>
+              <a class="btn btn-call" href="tel:+5562994522291">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></svg>
+                Ligar agora
+              </a>
+              <a class="btn btn-route" href="https://www.google.com/maps/search/?api=1&amp;query=Golden%27s%20Hamburgueria%20An%C3%A1polis%20GO" target="_blank" rel="noopener">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                Como chegar
+              </a>
+            </div>
+
+            <h2 class="section-title">Cardápio</h2>
+            <p class="section-sub">Itens ilustrativos. Toque no botão do lanche que você quer e o pedido já vai escrito no WhatsApp da loja.</p>
+
+            <div class="menu-list">
+              <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80" alt="Hambúrguer artesanal da casa com queijo, alface e tomate — foto ilustrativa" loading="lazy" />
+                <div class="menu-info">
+                  <h3>Hambúrguer artesanal da casa</h3>
+                  <p>Carne suculenta, queijo, alface, tomate e molho especial.</p>
+                  <a class="btn btn-whats" href="https://wa.me/5562994522291?text=Ol%C3%A1%2C%20Golden%27s%20Hamburgueria!%20Vim%20pela%20Vitrine%20City%20e%20quero%20pedir%3A%20Hamb%C3%BArguer%20artesanal%20da%20casa." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=800&q=80" alt="Hambúrguer com cheddar derretido escorrendo sobre a carne — foto ilustrativa" loading="lazy" />
+                <div class="menu-info">
+                  <h3>Hambúrguer com bacon e cheddar</h3>
+                  <p>Bacon crocante e cheddar cremoso derretido sobre a carne.</p>
+                  <a class="btn btn-whats" href="https://wa.me/5562994522291?text=Ol%C3%A1%2C%20Golden%27s%20Hamburgueria!%20Vim%20pela%20Vitrine%20City%20e%20quero%20pedir%3A%20Hamb%C3%BArguer%20com%20bacon%20e%20cheddar." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=800&q=80" alt="Porção de batata frita crocante e dourada — foto ilustrativa" loading="lazy" />
+                <div class="menu-info">
+                  <h3>Batata frita crocante</h3>
+                  <p>Porção pra acompanhar o lanche, dourada e crocante.</p>
+                  <a class="btn btn-whats" href="https://wa.me/5562994522291?text=Ol%C3%A1%2C%20Golden%27s%20Hamburgueria!%20Vim%20pela%20Vitrine%20City%20e%20quero%20pedir%3A%20Batata%20frita%20crocante." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=800&q=80" alt="Hambúrguer artesanal montado com ingredientes escolhidos pelo cliente — foto ilustrativa" loading="lazy" />
+                <div class="menu-info">
+                  <h3>Monte do seu jeito</h3>
+                  <p>Escolha pão, carne, queijos e adicionais e monte o seu lanche.</p>
+                  <a class="btn btn-whats" href="https://wa.me/5562994522291?text=Ol%C3%A1%2C%20Golden%27s%20Hamburgueria!%20Vim%20pela%20Vitrine%20City%20e%20quero%20montar%20um%20hamb%C3%BArguer%20do%20meu%20jeito." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                </div>
+              </div>
+            </div>
+
+            <h2 class="section-title">Sobre a loja</h2>
+            <div class="about">
+              <p>A Golden's Hamburgueria é a hamburgueria de Anápolis – GO pra quem gosta de lanche de verdade: hambúrguer artesanal montado na hora, com carne suculenta, queijo derretendo e aquele molho especial que faz a diferença. Tem também o clássico com bacon e cheddar, batata frita crocante pra acompanhar e a opção de montar o lanche do seu jeito.</p>
+              <p>Pra pedir é simples: toque em qualquer botão verde desta página e fale direto com a loja no WhatsApp, com o pedido já escrito na mensagem. Sem aplicativo complicado e sem cadastro — escolheu o lanche, chamou no WhatsApp, pediu.</p>
+            </div>
+          </div>
+
+          <aside class="side">
+            <div class="side-box">
+              <h2>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="#5b1a86" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5h-2v6l5.2 3.1 1-1.7-4.2-2.5z"/></svg>
+                Horários
+              </h2>
+              <table class="hours">
+                <tr data-days="1,2,3,4,5,6"><td>Segunda a sábado</td><td>18h00 – 23h30</td></tr>
+                <tr data-days="0"><td>Domingo</td><td>18h00 – 23h00</td></tr>
+              </table>
+              <p class="hours-note">Horários ilustrativos desta amostra.</p>
+            </div>
+
+            <div class="side-box">
+              <h2>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="#5b1a86" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                Endereço
+              </h2>
+              <p class="addr">Anápolis/GO (endereço a confirmar)</p>
+              <a class="btn btn-route" href="https://www.google.com/maps/search/?api=1&amp;query=Golden%27s%20Hamburgueria%20An%C3%A1polis%20GO" target="_blank" rel="noopener">Abrir no mapa</a>
+            </div>
+          </aside>
+        </div>
+      </article>
+
+      <!-- (3) O que a loja recebe -->
+      <section class="offer">
+        <h2>O que a Golden's Hamburgueria recebe por R$ 297/mês</h2>
+        <div class="offer-grid">
+          <ul class="benefits">
+            <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>Página do negócio com o nome da loja e da cidade aparecendo no Google</li>
+            <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>WhatsApp da loja em todos os botões — o cliente chama com o pedido já escrito</li>
+            <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>Tráfego local incluso de R$ 5/dia pra trazer gente da cidade até a página</li>
+            <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>Cardápio, horários e endereço completos e sempre atualizados</li>
+            <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span>Feita pra qualquer idade usar: letra e botões grandes, no máximo 2 toques até falar com a loja</li>
+          </ul>
+
+          <div class="price-card">
+            <p class="plan-label">Aluguel da página</p>
+            <p class="price">R$ 297<small>/mês</small></p>
+            <p>Preço de lançamento, válido pra todas as cidades. Página + WhatsApp da loja + tráfego local de R$ 5/dia inclusos.</p>
+            <a class="btn btn-whats" href="https://wa.me/5562991000853?text=Vi%20a%20amostra%20da%20p%C3%A1gina%20da%20Golden%27s%20Hamburgueria%20na%20Vitrine%20City%20e%20quero%20uma%20p%C3%A1gina%20assim%20pro%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.22-.08-.38-.12-.54.13-.16.24-.62.8-.76.97-.14.16-.28.18-.53.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.28.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.54-1.32-.8-1.9-.21-.5-.42-.43-.58-.44h-.5c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.12s.9 2.5 1.02 2.67c.13.17 1.76 2.68 4.26 3.76.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.8-1.19.32-.59.32-1.09.22-1.19-.1-.1-.22-.16-.47-.28"/></svg>
+              Quero uma página assim
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- (4) Rodapé -->
+      <footer>
+        <p>Página de demonstração da Vitrine City montada com os dados públicos da Golden's Hamburgueria: nome e telefone são os que aparecem no Google. Os horários, o cardápio e as fotos são ilustrativos — na ativação, entram os horários, o cardápio e as fotos oficiais da loja.</p>
+      </footer>
+    </div>
+
+    <!-- (5) Barra fixa inferior -->
+    <div class="bottom-bar">
+      <div class="inner">
+        <div class="who">
+          <div class="name">Golden's Hamburgueria</div>
+          <div class="status" id="barStatus"><span class="status-dot"></span><span id="barStatusText">Conferindo o horário…</span></div>
+        </div>
+        <a class="btn btn-whats" href="https://wa.me/5562994522291?text=Ol%C3%A1%2C%20Golden%27s%20Hamburgueria!%20Vim%20pela%20Vitrine%20City%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Falar com a loja</a>
+      </div>
+    </div>
+
+    <script>
+      // Horários da loja (fuso America/Sao_Paulo):
+      // Segunda a sábado 18h00–23h30 · Domingo 18h00–23h00
+      (function () {
+        var OPEN_MIN = 18 * 60; // 18h00 todos os dias
+        function closeMin(day) { return day === 0 ? 23 * 60 : 23 * 60 + 30; } // dom 23h00, demais 23h30
+        function fmt(min) {
+          var h = Math.floor(min / 60), m = min % 60;
+          return h + "h" + (m < 10 ? "0" + m : m);
+        }
+        function update() {
+          var now = new Date();
+          var parts = new Intl.DateTimeFormat("en-US", {
+            timeZone: "America/Sao_Paulo",
+            weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false
+          }).formatToParts(now);
+          var map = {};
+          parts.forEach(function (p) { map[p.type] = p.value; });
+          var dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+          var day = dayMap[map.weekday];
+          var mins = parseInt(map.hour, 10) * 60 + parseInt(map.minute, 10);
+          var close = closeMin(day);
+          var open = mins >= OPEN_MIN && mins < close;
+
+          var badge = document.getElementById("coverBadge");
+          var coverStatus = document.getElementById("coverStatus");
+          var coverUntil = document.getElementById("coverUntil");
+          var barStatus = document.getElementById("barStatus");
+          var barText = document.getElementById("barStatusText");
+
+          if (open) {
+            badge.classList.remove("closed");
+            barStatus.classList.remove("closed");
+            coverStatus.textContent = "Aberto agora";
+            coverUntil.textContent = "· fecha às " + fmt(close);
+            barText.textContent = "Aberto agora · Anápolis – GO";
+          } else {
+            badge.classList.add("closed");
+            barStatus.classList.add("closed");
+            coverStatus.textContent = "Fechado agora";
+            coverUntil.textContent = mins < OPEN_MIN ? "· abre hoje às " + fmt(OPEN_MIN) : "· abre às " + fmt(OPEN_MIN);
+            barText.textContent = "Fechado agora · Anápolis – GO";
+          }
+
+          // Destaca a linha do dia atual na tabela de horários
+          document.querySelectorAll(".hours tr").forEach(function (tr) {
+            var days = (tr.getAttribute("data-days") || "").split(",").map(Number);
+            if (days.indexOf(day) !== -1) tr.classList.add("today");
+          });
+        }
+        update();
+        setInterval(update, 60000);
+      })();
+    </script>
+  </body>
+</html>

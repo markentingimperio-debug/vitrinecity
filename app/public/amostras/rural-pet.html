@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>Amostra Vitrine City — Rural Pet (Silvânia/GO)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --roxo: #5b1a86;
+        --roxo-escuro: #2a0a45;
+        --roxo-medio: #3d1160;
+        --verde: #1da851;
+        --verde-escuro: #14803e;
+        --fundo: #f2edf6;
+        --amarelo: #ffd21f;
+        --texto: #241533;
+        --texto-suave: #5c4a6e;
+        --borda: #ddd2ea;
+        --bottom-padding: 0px;
+      }
+      * { box-sizing: border-box; }
+      html { font-size: 19px; }
+      body {
+        margin: 0;
+        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--fundo);
+        color: var(--texto);
+        line-height: 1.5;
+        padding-bottom: calc(96px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      a { -webkit-tap-highlight-color: transparent; }
+
+      /* ---------- Faixa superior ---------- */
+      .faixa {
+        background: linear-gradient(135deg, var(--roxo-escuro), var(--roxo-medio));
+        color: #fff;
+        padding: 20px 16px 22px;
+      }
+      .faixa-interna { max-width: 1080px; margin: 0 auto; }
+      .selo {
+        display: inline-block;
+        background: var(--amarelo);
+        color: #2a0a45;
+        font-weight: 800;
+        font-size: 0.78rem;
+        letter-spacing: 0.12em;
+        padding: 5px 12px;
+        border-radius: 6px;
+        margin-bottom: 12px;
+      }
+      .faixa p.modelo {
+        margin: 0 0 8px;
+        font-size: 1.12rem;
+        font-weight: 600;
+        line-height: 1.45;
+        max-width: 46em;
+      }
+      .faixa p.preco-faixa {
+        margin: 0;
+        font-size: 1rem;
+        font-weight: 700;
+        color: #ffd21f;
+      }
+
+      /* ---------- Cartão principal ---------- */
+      .envoltorio { max-width: 1080px; margin: 0 auto; padding: 20px 14px 8px; }
+      .cartao {
+        background: #fff;
+        border-radius: 18px;
+        box-shadow: 0 10px 34px rgba(42, 10, 69, 0.13);
+        overflow: hidden;
+      }
+      .miolo { padding: 22px 22px 30px; }
+      .breadcrumb {
+        font-size: 0.92rem;
+        color: var(--texto-suave);
+        margin: 0 0 16px;
+        font-weight: 500;
+      }
+      .breadcrumb strong { color: var(--roxo); font-weight: 700; }
+
+      .capa { position: relative; }
+      .capa img {
+        display: block;
+        width: 100%;
+        height: 340px;
+        object-fit: cover;
+      }
+      .selo-status {
+        position: absolute;
+        top: 16px;
+        left: 16px;
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        background: rgba(255, 255, 255, 0.96);
+        color: var(--texto);
+        font-weight: 700;
+        font-size: 0.95rem;
+        padding: 9px 16px;
+        border-radius: 999px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+      }
+      .selo-status .ponto {
+        width: 13px; height: 13px; border-radius: 50%;
+        background: var(--verde);
+        flex: none;
+      }
+      .selo-status.fechado .ponto { background: #c0392b; }
+
+      h1 {
+        font-size: 2.35rem;
+        line-height: 1.12;
+        margin: 4px 0 6px;
+        font-weight: 800;
+        letter-spacing: -0.01em;
+      }
+      .categoria {
+        margin: 0 0 22px;
+        font-size: 1.08rem;
+        color: var(--texto-suave);
+        font-weight: 500;
+      }
+
+      /* ---------- Botões grandes ---------- */
+      .acoes { display: grid; gap: 12px; margin-bottom: 34px; }
+      @media (min-width: 720px) {
+        .acoes { grid-template-columns: repeat(3, 1fr); }
+      }
+      .botao {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 64px;
+        padding: 14px 18px;
+        border-radius: 14px;
+        font-size: 1.08rem;
+        font-weight: 700;
+        text-decoration: none;
+        text-align: center;
+        border: 2px solid transparent;
+        transition: transform 0.08s ease, background 0.15s ease;
+      }
+      .botao:active { transform: scale(0.985); }
+      .botao svg { flex: none; }
+      .botao-whats { background: var(--verde); color: #fff; }
+      .botao-whats:hover { background: var(--verde-escuro); }
+      .botao-ligar { background: var(--roxo); color: #fff; }
+      .botao-ligar:hover { background: var(--roxo-medio); }
+      .botao-mapa { background: #fff; color: var(--roxo); border-color: var(--roxo); }
+      .botao-mapa:hover { background: #f4eef9; }
+
+      /* ---------- Layout interno ---------- */
+      .grade { display: grid; gap: 34px; }
+      @media (min-width: 860px) {
+        .grade { grid-template-columns: 1fr 320px; gap: 40px; }
+      }
+      h2 {
+        font-size: 1.45rem;
+        font-weight: 800;
+        margin: 0 0 16px;
+        color: var(--roxo-escuro);
+      }
+      .secao { margin-bottom: 36px; }
+      .secao:last-child { margin-bottom: 0; }
+
+      .produtos { display: grid; gap: 14px; }
+      @media (min-width: 620px) {
+        .produtos { grid-template-columns: 1fr 1fr; }
+      }
+      .produto {
+        border: 1.5px solid var(--borda);
+        border-radius: 14px;
+        padding: 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      .produto h3 {
+        margin: 0;
+        font-size: 1.12rem;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .produto h3 .icone {
+        width: 42px; height: 42px; flex: none;
+        border-radius: 11px;
+        background: #f0e8f8;
+        color: var(--roxo);
+        display: inline-flex; align-items: center; justify-content: center;
+      }
+      .produto p { margin: 0 0 10px; color: var(--texto-suave); font-size: 0.98rem; flex: 1; }
+      .produto .botao { min-height: 58px; font-size: 1rem; padding: 10px 14px; }
+
+      .sobre p { margin: 0 0 14px; font-size: 1.02rem; }
+      .sobre p:last-child { margin-bottom: 0; }
+
+      /* ---------- Coluna lateral ---------- */
+      .lateral .bloco {
+        background: #faf7fd;
+        border: 1.5px solid var(--borda);
+        border-radius: 14px;
+        padding: 18px;
+        margin-bottom: 16px;
+      }
+      .lateral h2 { font-size: 1.2rem; margin-bottom: 12px; }
+      table.horarios { width: 100%; border-collapse: collapse; font-size: 0.98rem; }
+      table.horarios td { padding: 7px 0; vertical-align: top; }
+      table.horarios td:last-child { text-align: right; font-weight: 600; white-space: nowrap; }
+      table.horarios tr + tr td { border-top: 1px solid var(--borda); }
+      table.horarios tr.hoje td { color: var(--roxo); font-weight: 700; }
+      .endereco-txt { margin: 0 0 14px; font-size: 1rem; }
+      .lateral .botao { width: 100%; min-height: 58px; font-size: 1rem; }
+
+      /* ---------- Benefícios / preço ---------- */
+      .beneficios { padding: 38px 4px 6px; }
+      .beneficios h2 { font-size: 1.6rem; text-align: left; }
+      .lista-beneficios { list-style: none; margin: 0 0 26px; padding: 0; display: grid; gap: 12px; }
+      @media (min-width: 720px) {
+        .lista-beneficios { grid-template-columns: 1fr 1fr; }
+      }
+      .lista-beneficios li {
+        background: #fff;
+        border-radius: 14px;
+        padding: 16px 18px;
+        display: flex;
+        gap: 13px;
+        align-items: flex-start;
+        font-size: 1.02rem;
+        font-weight: 500;
+        box-shadow: 0 3px 12px rgba(42, 10, 69, 0.07);
+      }
+      .lista-beneficios .check {
+        flex: none;
+        width: 30px; height: 30px;
+        border-radius: 50%;
+        background: var(--verde);
+        color: #fff;
+        display: inline-flex; align-items: center; justify-content: center;
+        margin-top: 1px;
+      }
+      .cartao-preco {
+        background: linear-gradient(135deg, var(--roxo-escuro), var(--roxo));
+        color: #fff;
+        border-radius: 18px;
+        padding: 28px 24px;
+        text-align: center;
+      }
+      .cartao-preco .rotulo {
+        font-size: 0.85rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        color: #e3c8ff;
+        margin: 0 0 6px;
+      }
+      .cartao-preco .valor {
+        font-size: 2.6rem;
+        font-weight: 800;
+        line-height: 1.05;
+        margin: 0 0 12px;
+      }
+      .cartao-preco .valor small { font-size: 1.15rem; font-weight: 600; }
+      .cartao-preco p.detalhe {
+        margin: 0 auto 22px;
+        max-width: 34em;
+        font-size: 1.02rem;
+        color: #efe6fa;
+      }
+      .cartao-preco .botao { max-width: 460px; margin: 0 auto; min-height: 66px; font-size: 1.15rem; }
+
+      /* ---------- Rodapé ---------- */
+      footer {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 30px 18px 10px;
+        color: var(--texto-suave);
+        font-size: 0.92rem;
+        line-height: 1.55;
+      }
+
+      /* ---------- Barra fixa inferior ---------- */
+      .barra-fixa {
+        position: fixed;
+        left: 0; right: 0; bottom: 0;
+        background: #fff;
+        border-top: 1.5px solid var(--borda);
+        box-shadow: 0 -4px 18px rgba(42, 10, 69, 0.10);
+        padding: 10px 14px calc(10px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        z-index: 50;
+      }
+      .barra-interna {
+        max-width: 1080px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .barra-info { flex: 1; min-width: 0; }
+      .barra-info .nome { font-weight: 800; font-size: 1.05rem; line-height: 1.2; }
+      .barra-info .status { font-size: 0.9rem; color: var(--texto-suave); display: flex; align-items: center; gap: 7px; white-space: nowrap; overflow: hidden; }
+      .barra-info .status span:last-child { overflow: hidden; text-overflow: ellipsis; }
+      .barra-info .status .ponto { width: 10px; height: 10px; border-radius: 50%; background: var(--verde); flex: none; }
+      .barra-info .status.fechado .ponto { background: #c0392b; }
+      .barra-fixa .botao { min-height: 56px; padding: 10px 20px; font-size: 1.02rem; flex: none; }
+      @media (max-width: 480px) {
+        .barra-info .status .cidade { display: none; }
+      }
+      @media (max-width: 420px) {
+        .barra-fixa .botao { padding: 10px 14px; font-size: 0.98rem; }
+        .capa img { height: 250px; }
+        h1 { font-size: 2rem; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- (1) Faixa superior -->
+    <div class="faixa">
+      <div class="faixa-interna">
+        <span class="selo">AMOSTRA</span>
+        <p class="modelo">Modelo de página de aluguel da Vitrine City — é assim que a página da Rural Pet aparece pra quem busca pet shop em Silvânia no Google.</p>
+        <p class="preco-faixa">R$ 297 por mês · todas as cidades</p>
+      </div>
+    </div>
+
+    <div class="envoltorio">
+      <!-- (2) Cartão da loja -->
+      <article class="cartao">
+        <div class="capa">
+          <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1200&q=80" alt="Interior de um pet shop com prateleiras de rações, coleiras e acessórios, e um cachorro dourado no corredor" />
+          <span class="selo-status" id="seloStatus"><span class="ponto"></span><span id="seloStatusTexto">Verificando horário…</span></span>
+        </div>
+        <div class="miolo">
+          <p class="breadcrumb"><strong>Vitrine City</strong> › Silvânia – GO › Pet shops</p>
+          <h1>Rural Pet</h1>
+          <p class="categoria">Pet shop · Silvânia – GO</p>
+
+          <div class="acoes">
+            <a class="botao botao-whats" href="https://wa.me/5562993389080?text=Ol%C3%A1%2C%20Rural%20Pet%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20saber%20de%20um%20produto." target="_blank" rel="noopener">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2m0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.78-.78.94-.14.16-.29.18-.54.06-.25-.12-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.81-1.6"/></svg>
+              Pedir no WhatsApp
+            </a>
+            <a class="botao botao-ligar" href="tel:+5562993389080">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
+              Ligar agora
+            </a>
+            <a class="botao botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Rural%20Pet%20Silv%C3%A2nia%20GO" target="_blank" rel="noopener">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              Como chegar
+            </a>
+          </div>
+
+          <div class="grade">
+            <div class="principal">
+              <section class="secao">
+                <h2>Produtos e serviços</h2>
+                <div class="produtos">
+                  <div class="produto">
+                    <h3><span class="icone"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.75c-2.6-1.1-5.5.35-6.35 3.05-.72 2.3.5 4.2 2.5 4.2 1.05 0 1.85-.55 3.85-.55s2.8.55 3.85.55c2 0 3.22-1.9 2.5-4.2-.85-2.7-3.75-4.15-6.35-3.05zM6.2 8.1c-1.05-.25-2.2.85-2.55 2.45-.35 1.6.2 3.05 1.25 3.3 1.05.25 2.2-.85 2.55-2.45.35-1.6-.2-3.05-1.25-3.3zm11.6 0c-1.05.25-1.6 1.7-1.25 3.3.35 1.6 1.5 2.7 2.55 2.45 1.05-.25 1.6-1.7 1.25-3.3-.35-1.6-1.5-2.7-2.55-2.45zM9.4 3.6c-1.15.15-1.85 1.75-1.55 3.55.3 1.8 1.45 3.15 2.6 3 1.15-.15 1.85-1.75 1.55-3.55-.3-1.8-1.45-3.15-2.6-3zm5.2 0c-1.15-.15-2.3 1.2-2.6 3-.3 1.8.4 3.4 1.55 3.55 1.15.15 2.3-1.2 2.6-3 .3-1.8-.4-3.4-1.55-3.55z"/></svg></span>Rações e petiscos</h3>
+                    <p>Rações e petiscos pras principais marcas e tamanhos — pergunte a ideal pro seu pet.</p>
+                    <a class="botao botao-whats" href="https://wa.me/5562993389080?text=Ol%C3%A1%2C%20Rural%20Pet%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20saber%20de%20ra%C3%A7%C3%B5es%20e%20petiscos." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                  </div>
+                  <div class="produto">
+                    <h3><span class="icone"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 7a3 3 0 0 1 3-3h1a1 1 0 0 1 0 2h-1a1 1 0 0 0-1 1v.18C10.6 7.6 12 9.3 12 11.5c0 .28-.22.5-.5.5h-5A2.5 2.5 0 0 1 4 9.5V8a1 1 0 0 1 2 0v1.5c0 .28.22.5.5.5H10c-.35-1.65-1.5-2.9-3-3.18V7zm-2.6 8h15.2l-1.36 2.72A3 3 0 0 1 15.56 19.4H8.44a3 3 0 0 1-2.68-1.68L4.4 15zM7 20.5h1v1H7a.5.5 0 0 1-.5-.5v-.5H7v.5zm10-.5v1a.5.5 0 0 1-.5.5h-1V20h1.5zM19.5 3a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5zM16 2.25A2.25 2.25 0 1 1 13.75 4.5 2.25 2.25 0 0 1 16 2.25z"/></svg></span>Banho e tosa</h3>
+                    <p>Banho e tosa com carinho — agende o horário do seu pet.</p>
+                    <a class="botao botao-whats" href="https://wa.me/5562993389080?text=Ol%C3%A1%2C%20Rural%20Pet%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20agendar%20um%20hor%C3%A1rio%20de%20banho%20e%20tosa%20pro%20meu%20pet." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                  </div>
+                  <div class="produto">
+                    <h3><span class="icone"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a5 5 0 0 1 5 5c0 1.93-1.1 3.6-2.7 4.44L13.5 21h-3l-.8-9.56A5 5 0 0 1 7 7a5 5 0 0 1 5-5zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></span>Acessórios</h3>
+                    <p>Coleiras, brinquedos, caminhas e muito mais pro dia a dia do seu pet.</p>
+                    <a class="botao botao-whats" href="https://wa.me/5562993389080?text=Ol%C3%A1%2C%20Rural%20Pet%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20saber%20de%20acess%C3%B3rios%3A%20coleiras%2C%20brinquedos%20e%20caminhas." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                  </div>
+                  <div class="produto">
+                    <h3><span class="icone"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10.5 3A2.5 2.5 0 0 0 8 5.5v1.09C5.8 7.55 4 10.02 4 13a8 8 0 0 0 16 0c0-2.98-1.8-5.45-4-6.41V5.5A2.5 2.5 0 0 0 13.5 3h-3zM11 9h2v3h3v2h-3v3h-2v-3H8v-2h3V9z"/></svg></span>Medicamentos e cuidados</h3>
+                    <p>Vermífugos, antipulgas e itens de cuidado diário pra manter seu pet saudável.</p>
+                    <a class="botao botao-whats" href="https://wa.me/5562993389080?text=Ol%C3%A1%2C%20Rural%20Pet%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20saber%20de%20medicamentos%20e%20cuidados%3A%20verm%C3%ADfugos%20e%20antipulgas." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                  </div>
+                </div>
+              </section>
+
+              <section class="secao sobre">
+                <h2>Sobre a loja</h2>
+                <p>A Rural Pet é o pet shop de Silvânia – GO, feito pra cuidar bem dos animais de estimação da cidade. Aqui você encontra rações, petiscos, acessórios, medicamentos e o serviço de banho e tosa — tudo num só lugar, com atendimento de quem entende de pet.</p>
+                <p>Pra facilitar a sua vida, o atendimento também é pelo WhatsApp: é só chamar, perguntar o que você procura e combinar tudo sem sair de casa. Toque em qualquer botão verde desta página e fale direto com a loja.</p>
+              </section>
+            </div>
+
+            <aside class="lateral">
+              <div class="bloco">
+                <h2>Horários</h2>
+                <table class="horarios" id="tabelaHorarios">
+                  <tr data-dia="1"><td>Segunda-feira</td><td>08h00 – 18h00</td></tr>
+                  <tr data-dia="2"><td>Terça-feira</td><td>08h00 – 18h00</td></tr>
+                  <tr data-dia="3"><td>Quarta-feira</td><td>08h00 – 18h00</td></tr>
+                  <tr data-dia="4"><td>Quinta-feira</td><td>08h00 – 18h00</td></tr>
+                  <tr data-dia="5"><td>Sexta-feira</td><td>08h00 – 18h00</td></tr>
+                  <tr data-dia="6"><td>Sábado</td><td>08h00 – 18h00</td></tr>
+                  <tr data-dia="0"><td>Domingo</td><td>Fechado</td></tr>
+                </table>
+              </div>
+              <div class="bloco">
+                <h2>Endereço</h2>
+                <p class="endereco-txt">Silvânia/GO (endereço a confirmar)</p>
+                <a class="botao botao-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Rural%20Pet%20Silv%C3%A2nia%20GO" target="_blank" rel="noopener">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                  Abrir no mapa
+                </a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </article>
+
+      <!-- (3) Benefícios + preço -->
+      <section class="beneficios">
+        <h2>O que a Rural Pet recebe por R$ 297/mês</h2>
+        <ul class="lista-beneficios">
+          <li><span class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>Página do negócio + cidade no Google, pra ser encontrada por quem procura pet shop em Silvânia.</li>
+          <li><span class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>WhatsApp da loja em todos os botões — o cliente chama direto, sem intermediário.</li>
+          <li><span class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>Tráfego local incluso de R$ 5/dia, pra trazer gente da cidade pra página.</li>
+          <li><span class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>Produtos, serviços, horários e endereço completos e sempre atualizados.</li>
+          <li><span class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>Feita pra qualquer idade usar: letra e botões grandes, no máximo 2 toques até falar com a loja.</li>
+        </ul>
+
+        <div class="cartao-preco">
+          <p class="rotulo">ALUGUEL DA PÁGINA</p>
+          <p class="valor">R$ 297<small>/mês</small></p>
+          <p class="detalhe">Preço de lançamento, válido pra todas as cidades. Página + WhatsApp da loja + tráfego local de R$ 5/dia inclusos.</p>
+          <a class="botao botao-whats" href="https://wa.me/5562991000853?text=Vi%20a%20amostra%20da%20p%C3%A1gina%20da%20Rural%20Pet%20na%20Vitrine%20City%20e%20quero%20uma%20p%C3%A1gina%20assim%20pro%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Quero uma página assim</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- (4) Rodapé -->
+    <footer>
+      <p>Página de demonstração da Vitrine City montada com os dados públicos da Rural Pet: nome e telefone são os que aparecem no Google. Os horários, os produtos e serviços e as fotos são ilustrativos — na ativação, entram os dados oficiais da loja.</p>
+    </footer>
+
+    <!-- (5) Barra fixa inferior -->
+    <div class="barra-fixa">
+      <div class="barra-interna">
+        <div class="barra-info">
+          <div class="nome">Rural Pet</div>
+          <div class="status" id="barraStatus"><span class="ponto"></span><span><span id="barraStatusTexto">Verificando horário…</span><span class="cidade"> · Silvânia – GO</span></span></div>
+        </div>
+        <a class="botao botao-whats" href="https://wa.me/5562993389080?text=Ol%C3%A1%2C%20Rural%20Pet%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20saber%20de%20um%20produto." target="_blank" rel="noopener">Falar com a loja</a>
+      </div>
+    </div>
+
+    <script>
+      // Horários da loja (fuso America/Sao_Paulo): seg–sáb 08h00–18h00, domingo fechado.
+      (function () {
+        var ABRE = 8;   // 08h00
+        var FECHA = 18; // 18h00
+
+        function agoraEmSaoPaulo() {
+          var partes = new Intl.DateTimeFormat("en-US", {
+            timeZone: "America/Sao_Paulo",
+            weekday: "short",
+            hour: "2-digit",
+            minute: "2-digit",
+            hour12: false
+          }).formatToParts(new Date());
+          var mapa = {};
+          partes.forEach(function (p) { mapa[p.type] = p.value; });
+          var dias = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+          var hora = parseInt(mapa.hour, 10) % 24;
+          var minuto = parseInt(mapa.minute, 10);
+          return { dia: dias[mapa.weekday], minutos: hora * 60 + minuto };
+        }
+
+        function atualizar() {
+          var agora = agoraEmSaoPaulo();
+          var aberto = agora.dia !== 0 && agora.minutos >= ABRE * 60 && agora.minutos < FECHA * 60;
+
+          var selo = document.getElementById("seloStatus");
+          var seloTexto = document.getElementById("seloStatusTexto");
+          seloTexto.textContent = aberto ? "Aberto agora · fecha às 18h00" : "Fechado no momento";
+          selo.classList.toggle("fechado", !aberto);
+
+          var barra = document.getElementById("barraStatus");
+          var barraTexto = document.getElementById("barraStatusTexto");
+          barraTexto.textContent = aberto ? "Aberto agora" : "Fechado agora";
+          barra.classList.toggle("fechado", !aberto);
+
+          var linhas = document.querySelectorAll("#tabelaHorarios tr");
+          linhas.forEach(function (tr) {
+            tr.classList.toggle("hoje", parseInt(tr.getAttribute("data-dia"), 10) === agora.dia);
+          });
+        }
+
+        atualizar();
+        setInterval(atualizar, 60000);
+      })();
+    </script>
+  </body>
+</html>

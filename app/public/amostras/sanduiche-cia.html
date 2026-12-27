@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>Amostra Vitrine City — Sanduíche &amp; Cia (Anápolis/GO)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --roxo: #5b1a86;
+        --roxo-escuro: #2a0a45;
+        --roxo-medio: #3d1160;
+        --fundo: #f2edf6;
+        --verde: #1da851;
+        --verde-escuro: #147a3b;
+        --amarelo: #ffd21f;
+        --texto: #241433;
+        --texto-suave: #5c4a6e;
+        --borda: #ddd2ea;
+        --branco: #ffffff;
+      }
+      * { box-sizing: border-box; }
+      html { font-size: 19px; }
+      body {
+        margin: 0;
+        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--fundo);
+        color: var(--texto);
+        line-height: 1.5;
+        padding-bottom: calc(96px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      img { max-width: 100%; display: block; }
+      a { color: var(--roxo); }
+
+      /* ---------- Faixa superior ---------- */
+      .faixa {
+        background: linear-gradient(135deg, var(--roxo-escuro), var(--roxo-medio));
+        color: #fff;
+        padding: 20px 16px 22px;
+      }
+      .faixa-inner {
+        max-width: 1060px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px 20px;
+      }
+      .selo-amostra {
+        background: var(--amarelo);
+        color: #2a0a45;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        font-size: 0.82rem;
+        padding: 8px 14px;
+        border-radius: 8px;
+        text-transform: uppercase;
+        white-space: nowrap;
+      }
+      .faixa p {
+        margin: 0;
+        flex: 1 1 320px;
+        font-size: 1rem;
+        line-height: 1.45;
+      }
+      .faixa .preco-faixa {
+        font-weight: 800;
+        font-size: 1.05rem;
+        white-space: nowrap;
+        background: rgba(255, 255, 255, 0.14);
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        padding: 10px 16px;
+        border-radius: 10px;
+      }
+
+      /* ---------- Layout ---------- */
+      .wrap {
+        max-width: 1060px;
+        margin: 0 auto;
+        padding: 20px 16px 8px;
+      }
+
+      /* ---------- Cartão da loja ---------- */
+      .cartao {
+        background: var(--branco);
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(42, 10, 69, 0.12);
+      }
+      .breadcrumb {
+        padding: 16px 24px 4px;
+        font-size: 0.92rem;
+        color: var(--texto-suave);
+        font-weight: 600;
+      }
+      .breadcrumb strong { color: var(--roxo); }
+      .capa {
+        position: relative;
+        margin: 12px 24px 0;
+        border-radius: 14px;
+        overflow: hidden;
+      }
+      .capa img {
+        width: 100%;
+        height: 340px;
+        object-fit: cover;
+      }
+      .selo-status {
+        position: absolute;
+        top: 14px;
+        left: 14px;
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        font-weight: 800;
+        font-size: 0.95rem;
+        padding: 10px 16px;
+        border-radius: 999px;
+        color: #fff;
+        background: var(--verde);
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+      }
+      .selo-status.fechado { background: #b3261e; }
+      .selo-status .ponto {
+        width: 11px;
+        height: 11px;
+        border-radius: 50%;
+        background: #fff;
+        flex: none;
+      }
+      .cartao-corpo { padding: 22px 24px 28px; }
+      h1 {
+        margin: 0 0 4px;
+        font-size: 2.1rem;
+        line-height: 1.15;
+        font-weight: 800;
+        color: var(--roxo-escuro);
+      }
+      .categoria {
+        margin: 0 0 20px;
+        font-size: 1.05rem;
+        color: var(--texto-suave);
+        font-weight: 600;
+      }
+
+      .grade {
+        display: grid;
+        grid-template-columns: 1fr 340px;
+        gap: 32px;
+        align-items: start;
+      }
+
+      /* ---------- Botões grandes ---------- */
+      .acoes {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 12px;
+        margin-bottom: 30px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 60px;
+        padding: 14px 18px;
+        border-radius: 14px;
+        font-family: inherit;
+        font-size: 1.02rem;
+        font-weight: 800;
+        text-decoration: none;
+        text-align: center;
+        border: 2px solid transparent;
+        cursor: pointer;
+        line-height: 1.25;
+      }
+      .btn svg { flex: none; }
+      .btn-whats { background: var(--verde); color: #fff; }
+      .btn-whats:hover { background: var(--verde-escuro); }
+      .btn-ligar { background: var(--roxo); color: #fff; }
+      .btn-ligar:hover { background: var(--roxo-medio); }
+      .btn-mapa { background: #fff; color: var(--roxo); border-color: var(--roxo); }
+      .btn-mapa:hover { background: var(--fundo); }
+
+      /* ---------- Seções ---------- */
+      h2 {
+        font-size: 1.45rem;
+        font-weight: 800;
+        color: var(--roxo-escuro);
+        margin: 0 0 16px;
+      }
+      section.bloco { margin-bottom: 32px; }
+      section.bloco:last-child { margin-bottom: 0; }
+      .bloco p { margin: 0 0 14px; }
+      .bloco p:last-child { margin-bottom: 0; }
+
+      .cardapio-lista {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      .item-cardapio {
+        border: 1.5px solid var(--borda);
+        border-radius: 14px;
+        padding: 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .item-cardapio h3 {
+        margin: 0;
+        font-size: 1.12rem;
+        font-weight: 800;
+        color: var(--roxo-escuro);
+      }
+      .item-cardapio p {
+        margin: 0;
+        color: var(--texto-suave);
+        font-size: 0.98rem;
+        flex: 1;
+      }
+      .item-cardapio .btn {
+        min-height: 56px;
+        font-size: 0.98rem;
+        margin-top: 6px;
+      }
+
+      /* ---------- Coluna lateral ---------- */
+      .lateral {
+        background: var(--fundo);
+        border-radius: 16px;
+        padding: 20px;
+      }
+      .lateral h2 { font-size: 1.2rem; margin-bottom: 12px; }
+      .lateral .sub { font-size: 0.88rem; color: var(--texto-suave); margin: -6px 0 12px; }
+      table.horarios {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.98rem;
+        margin-bottom: 24px;
+      }
+      table.horarios td {
+        padding: 9px 4px;
+        border-bottom: 1px solid var(--borda);
+      }
+      table.horarios tr:last-child td { border-bottom: none; }
+      table.horarios td.hora { text-align: right; font-weight: 700; white-space: nowrap; }
+      table.horarios tr.hoje td {
+        color: var(--roxo);
+        font-weight: 800;
+      }
+      table.horarios tr.hoje td.dia::after {
+        content: " · hoje";
+        color: var(--verde-escuro);
+      }
+      .endereco-texto { margin: 0 0 14px; font-weight: 600; }
+      .lateral .btn { width: 100%; }
+
+      /* ---------- Benefícios / preço ---------- */
+      .beneficios { padding: 36px 4px 8px; }
+      .beneficios h2 { font-size: 1.6rem; text-align: center; margin-bottom: 22px; }
+      .beneficios-grid {
+        display: grid;
+        grid-template-columns: 1.25fr 1fr;
+        gap: 20px;
+        align-items: stretch;
+      }
+      .beneficios-lista {
+        background: var(--branco);
+        border-radius: 18px;
+        padding: 24px 26px;
+        box-shadow: 0 8px 24px rgba(42, 10, 69, 0.08);
+      }
+      .beneficios-lista ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      .beneficios-lista li {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+        font-size: 1.02rem;
+        font-weight: 600;
+      }
+      .beneficios-lista .check {
+        flex: none;
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        background: var(--verde);
+        color: #fff;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 1px;
+      }
+      .cartao-preco {
+        background: linear-gradient(150deg, var(--roxo-medio), var(--roxo-escuro));
+        color: #fff;
+        border-radius: 18px;
+        padding: 26px;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 8px 24px rgba(42, 10, 69, 0.25);
+      }
+      .cartao-preco .rotulo {
+        font-size: 0.85rem;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        opacity: 0.85;
+        margin: 0 0 6px;
+      }
+      .cartao-preco .valor {
+        font-size: 2.3rem;
+        font-weight: 800;
+        line-height: 1.1;
+        margin: 0 0 12px;
+      }
+      .cartao-preco .valor small { font-size: 1.1rem; font-weight: 700; }
+      .cartao-preco p { margin: 0 0 20px; font-size: 1rem; line-height: 1.5; }
+      .cartao-preco .btn { margin-top: auto; width: 100%; }
+
+      /* ---------- Rodapé ---------- */
+      footer {
+        max-width: 1060px;
+        margin: 0 auto;
+        padding: 26px 20px 10px;
+        font-size: 0.9rem;
+        color: var(--texto-suave);
+        text-align: center;
+      }
+
+      /* ---------- Barra fixa inferior ---------- */
+      .barra-fixa {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: #fff;
+        border-top: 1.5px solid var(--borda);
+        box-shadow: 0 -6px 20px rgba(42, 10, 69, 0.1);
+        padding: 10px 16px calc(10px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        z-index: 50;
+      }
+      .barra-fixa-inner {
+        max-width: 1060px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .barra-info { flex: 1; min-width: 0; }
+      .barra-info .nome {
+        font-weight: 800;
+        font-size: 1.05rem;
+        color: var(--roxo-escuro);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .barra-info .status {
+        font-size: 0.9rem;
+        font-weight: 700;
+        color: var(--verde-escuro);
+        display: flex;
+        align-items: flex-start;
+        gap: 7px;
+      }
+      .barra-info .status .ponto { margin-top: 6px; }
+      .barra-info .status .ponto {
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: var(--verde);
+        flex: none;
+      }
+      .barra-info .status.fechado { color: #b3261e; }
+      .barra-info .status.fechado .ponto { background: #b3261e; }
+      .barra-fixa .btn { min-height: 56px; white-space: nowrap; }
+
+      /* ---------- Responsivo ---------- */
+      @media (max-width: 860px) {
+        .grade { grid-template-columns: 1fr; }
+        .beneficios-grid { grid-template-columns: 1fr; }
+        .capa img { height: 230px; }
+        h1 { font-size: 1.8rem; }
+      }
+      @media (max-width: 620px) {
+        .acoes { grid-template-columns: 1fr; }
+        .cardapio-lista { grid-template-columns: 1fr; }
+        .faixa { padding: 14px 14px 16px; }
+        .faixa-inner { gap: 10px 14px; }
+        .wrap { padding-top: 14px; }
+        .capa img { height: 170px; }
+        .cartao-corpo { padding: 16px 16px 24px; }
+        .categoria { margin-bottom: 14px; }
+        .breadcrumb { padding: 12px 16px 2px; }
+        .capa { margin: 8px 16px 0; }
+        .barra-info .nome { font-size: 0.98rem; }
+        .barra-fixa .btn { padding: 12px 14px; font-size: 0.95rem; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- (1) Faixa superior -->
+    <div class="faixa">
+      <div class="faixa-inner">
+        <span class="selo-amostra">Amostra</span>
+        <p>Modelo de página de aluguel da Vitrine City — é assim que a página da Sanduíche &amp; Cia aparece pra quem busca lanchonete em Anápolis no Google.</p>
+        <span class="preco-faixa">R$ 297 por mês · todas as cidades</span>
+      </div>
+    </div>
+
+    <div class="wrap">
+
+      <!-- (2) Cartão da loja -->
+      <article class="cartao">
+        <nav class="breadcrumb" aria-label="Você está aqui">
+          <strong>Vitrine City</strong> › Anápolis – GO › Lanchonetes
+        </nav>
+
+        <div class="capa">
+          <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1200&q=80" alt="Balcão de lanchonete com vitrine de sanduíches e salgados" />
+          <span class="selo-status" id="seloStatus"><span class="ponto"></span><span id="seloStatusTexto">Conferindo horário…</span></span>
+        </div>
+
+        <div class="cartao-corpo">
+          <h1>Sanduíche &amp; Cia</h1>
+          <p class="categoria">Lanchonete · Anápolis – GO</p>
+
+          <div class="grade">
+            <div class="principal">
+              <div class="acoes">
+                <a class="btn btn-whats" href="https://wa.me/556233154893?text=Ol%C3%A1%2C%20Sandu%C3%ADche%20%26%20Cia%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.22-.08-.38-.12-.54.13-.16.24-.62.8-.76.97-.14.16-.28.18-.53.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.54-1.31-.76-1.8-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.81-1.19.34-.59.34-1.1.25-1.2-.09-.11-.23-.17-.48-.29"/></svg>
+                  Pedir no WhatsApp
+                </a>
+                <a class="btn btn-ligar" href="tel:+556233154893">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
+                  Ligar agora
+                </a>
+                <a class="btn btn-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Sandu%C3%ADche%20e%20Cia%20Presidente%20Kennedy%20An%C3%A1polis%20GO" target="_blank" rel="noopener">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                  Como chegar
+                </a>
+              </div>
+
+              <section class="bloco" aria-labelledby="titulo-cardapio">
+                <h2 id="titulo-cardapio">Cardápio</h2>
+                <div class="cardapio-lista">
+                  <div class="item-cardapio">
+                    <h3>Sanduíche da casa</h3>
+                    <p>Pão fresquinho, recheio caprichado e molho especial.</p>
+                    <a class="btn btn-whats" href="https://wa.me/556233154893?text=Ol%C3%A1%2C%20Sandu%C3%ADche%20%26%20Cia%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20pedir%20um%20Sandu%C3%ADche%20da%20casa." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                  </div>
+                  <div class="item-cardapio">
+                    <h3>Sanduíches naturais</h3>
+                    <p>Leves e fresquinhos, montados na hora.</p>
+                    <a class="btn btn-whats" href="https://wa.me/556233154893?text=Ol%C3%A1%2C%20Sandu%C3%ADche%20%26%20Cia%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20pedir%20um%20Sandu%C3%ADche%20natural." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                  </div>
+                  <div class="item-cardapio">
+                    <h3>Salgados assados e fritos</h3>
+                    <p>Coxinha, pastel, empada e mais, saindo toda hora.</p>
+                    <a class="btn btn-whats" href="https://wa.me/556233154893?text=Ol%C3%A1%2C%20Sandu%C3%ADche%20%26%20Cia%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20pedir%20Salgados%20assados%20e%20fritos." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                  </div>
+                  <div class="item-cardapio">
+                    <h3>Suco natural</h3>
+                    <p>Feito na hora, sabores do dia.</p>
+                    <a class="btn btn-whats" href="https://wa.me/556233154893?text=Ol%C3%A1%2C%20Sandu%C3%ADche%20%26%20Cia%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20pedir%20um%20Suco%20natural." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+                  </div>
+                </div>
+              </section>
+
+              <section class="bloco" aria-labelledby="titulo-sobre">
+                <h2 id="titulo-sobre">Sobre a loja</h2>
+                <p>A Sanduíche &amp; Cia é a lanchonete do bairro Presidente Kennedy, em Anápolis. É o ponto de lanche de quem mora na região: sanduíches caprichados, salgados saindo toda hora e suco natural feito na hora, do café da manhã ao lanche da noite.</p>
+                <p>Pra pedir, é só chamar no WhatsApp: você faz o pedido pelo celular, sem sair de casa, e combina a retirada ou a entrega direto com a loja. Simples assim, sem aplicativo e sem cadastro.</p>
+              </section>
+            </div>
+
+            <aside class="lateral">
+              <h2>Horários</h2>
+              <p class="sub">Horários ilustrativos desta amostra.</p>
+              <table class="horarios" id="tabelaHorarios">
+                <tr data-dia="1"><td class="dia">Segunda-feira</td><td class="hora">07h00 – 22h00</td></tr>
+                <tr data-dia="2"><td class="dia">Terça-feira</td><td class="hora">07h00 – 22h00</td></tr>
+                <tr data-dia="3"><td class="dia">Quarta-feira</td><td class="hora">07h00 – 22h00</td></tr>
+                <tr data-dia="4"><td class="dia">Quinta-feira</td><td class="hora">07h00 – 22h00</td></tr>
+                <tr data-dia="5"><td class="dia">Sexta-feira</td><td class="hora">07h00 – 22h00</td></tr>
+                <tr data-dia="6"><td class="dia">Sábado</td><td class="hora">07h00 – 22h00</td></tr>
+                <tr data-dia="0"><td class="dia">Domingo</td><td class="hora">14h00 – 22h00</td></tr>
+              </table>
+
+              <h2>Endereço</h2>
+              <p class="endereco-texto">Presidente Kennedy — Anápolis/GO (endereço completo a confirmar)</p>
+              <a class="btn btn-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Sandu%C3%ADche%20e%20Cia%20Presidente%20Kennedy%20An%C3%A1polis%20GO" target="_blank" rel="noopener">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                Abrir no mapa
+              </a>
+            </aside>
+          </div>
+        </div>
+      </article>
+
+      <!-- (3) Benefícios e preço -->
+      <section class="beneficios" aria-labelledby="titulo-beneficios">
+        <h2 id="titulo-beneficios">O que a Sanduíche &amp; Cia recebe por R$ 297/mês</h2>
+        <div class="beneficios-grid">
+          <div class="beneficios-lista">
+            <ul>
+              <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Página do negócio + cidade aparecendo nas buscas do Google</li>
+              <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>WhatsApp da loja em todos os botões — o cliente chama direto, sem intermediário</li>
+              <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Tráfego local incluso de R$ 5/dia pra gente da região encontrar a loja</li>
+              <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Cardápio, horários e endereço completos e sempre atualizados</li>
+              <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Feita pra qualquer idade usar: letra e botões grandes, no máximo 2 toques até falar com a loja</li>
+            </ul>
+          </div>
+          <div class="cartao-preco">
+            <p class="rotulo">Aluguel da página</p>
+            <p class="valor">R$ 297<small>/mês</small></p>
+            <p>Preço de lançamento, válido pra todas as cidades. Página + WhatsApp da loja + tráfego local de R$ 5/dia inclusos.</p>
+            <a class="btn btn-whats" href="https://wa.me/5562991000853?text=Vi%20a%20amostra%20da%20p%C3%A1gina%20da%20Sandu%C3%ADche%20%26%20Cia%20na%20Vitrine%20City%20e%20quero%20uma%20p%C3%A1gina%20assim%20pro%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Quero uma página assim</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- (4) Rodapé -->
+    <footer>
+      <p>Página de demonstração da Vitrine City montada com os dados públicos da Sanduíche &amp; Cia: nome, bairro e telefone são os que aparecem no Google. Os horários, o cardápio e as fotos são ilustrativos — na ativação, entram os horários, o cardápio e as fotos oficiais da loja.</p>
+    </footer>
+
+    <!-- (5) Barra fixa inferior -->
+    <div class="barra-fixa">
+      <div class="barra-fixa-inner">
+        <div class="barra-info">
+          <div class="nome">Sanduíche &amp; Cia</div>
+          <div class="status" id="barraStatus"><span class="ponto"></span><span id="barraStatusTexto">Conferindo horário…</span></div>
+        </div>
+        <a class="btn btn-whats" href="https://wa.me/556233154893?text=Ol%C3%A1%2C%20Sandu%C3%ADche%20%26%20Cia%21%20Vim%20pela%20Vitrine%20City%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Falar com a loja</a>
+      </div>
+    </div>
+
+    <script>
+      // Horários da loja (fuso America/Sao_Paulo):
+      // Segunda a sábado 07h00–22h00 · Domingo 14h00–22h00
+      (function () {
+        var HORARIOS = {
+          0: [14 * 60, 22 * 60], // domingo
+          1: [7 * 60, 22 * 60],
+          2: [7 * 60, 22 * 60],
+          3: [7 * 60, 22 * 60],
+          4: [7 * 60, 22 * 60],
+          5: [7 * 60, 22 * 60],
+          6: [7 * 60, 22 * 60]
+        };
+
+        function agoraSaoPaulo() {
+          var partes = new Intl.DateTimeFormat("en-US", {
+            timeZone: "America/Sao_Paulo",
+            weekday: "short",
+            hour: "2-digit",
+            minute: "2-digit",
+            hour12: false
+          }).formatToParts(new Date());
+          var mapaDia = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+          var dia = 0, hora = 0, minuto = 0;
+          for (var i = 0; i < partes.length; i++) {
+            if (partes[i].type === "weekday") dia = mapaDia[partes[i].value];
+            if (partes[i].type === "hour") hora = parseInt(partes[i].value, 10) % 24;
+            if (partes[i].type === "minute") minuto = parseInt(partes[i].value, 10);
+          }
+          return { dia: dia, minutos: hora * 60 + minuto };
+        }
+
+        function atualizar() {
+          var agora = agoraSaoPaulo();
+          var faixa = HORARIOS[agora.dia];
+          var aberto = agora.minutos >= faixa[0] && agora.minutos < faixa[1];
+
+          var selo = document.getElementById("seloStatus");
+          var seloTexto = document.getElementById("seloStatusTexto");
+          seloTexto.textContent = aberto ? "Aberto agora" : "Fechado no momento";
+          selo.classList.toggle("fechado", !aberto);
+
+          var barra = document.getElementById("barraStatus");
+          var barraTexto = document.getElementById("barraStatusTexto");
+          barraTexto.textContent = (aberto ? "Aberto agora" : "Fechado agora") + " · Anápolis – GO";
+          barra.classList.toggle("fechado", !aberto);
+
+          var linhas = document.querySelectorAll("#tabelaHorarios tr");
+          for (var i = 0; i < linhas.length; i++) {
+            linhas[i].classList.toggle("hoje", parseInt(linhas[i].getAttribute("data-dia"), 10) === agora.dia);
+          }
+        }
+
+        atualizar();
+        setInterval(atualizar, 60000);
+      })();
+    </script>
+  </body>
+</html>

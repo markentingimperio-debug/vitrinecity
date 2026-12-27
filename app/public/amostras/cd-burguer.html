@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>Amostra Vitrine City — CD Burguer (Silvânia/GO)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --roxo: #5b1a86;
+        --roxo-escuro: #2a0a45;
+        --roxo-medio: #3d1160;
+        --verde: #1da851;
+        --verde-escuro: #147a3b;
+        --fundo: #f2edf6;
+        --amarelo: #ffc61a;
+        --texto: #241433;
+        --texto-suave: #5c4a70;
+        --borda: #ddd2ea;
+        --branco: #ffffff;
+      }
+      * { box-sizing: border-box; }
+      html { font-size: 19px; }
+      body {
+        margin: 0;
+        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--fundo);
+        color: var(--texto);
+        line-height: 1.5;
+        padding-bottom: calc(96px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      a { color: var(--roxo); }
+
+      /* ---------- Faixa superior ---------- */
+      .faixa {
+        background: linear-gradient(135deg, var(--roxo-escuro), var(--roxo-medio));
+        color: #fff;
+        padding: 22px 20px 26px;
+      }
+      .faixa-inner { max-width: 1080px; margin: 0 auto; }
+      .selo-amostra {
+        display: inline-block;
+        background: var(--amarelo);
+        color: #2a0a45;
+        font-weight: 900;
+        font-size: 0.82rem;
+        letter-spacing: 0.14em;
+        padding: 7px 16px;
+        border-radius: 999px;
+        margin-bottom: 14px;
+      }
+      .faixa p.modelo {
+        margin: 0 0 10px;
+        font-size: 1.12rem;
+        font-weight: 600;
+        line-height: 1.45;
+        max-width: 46em;
+      }
+      .faixa p.preco-faixa {
+        margin: 0;
+        font-size: 1rem;
+        font-weight: 700;
+        color: #ffd94d;
+      }
+
+      /* ---------- Cartão principal ---------- */
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 22px 16px 8px; }
+      .cartao {
+        background: var(--branco);
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 10px 34px rgba(42, 10, 69, 0.14);
+      }
+      .breadcrumb {
+        padding: 16px 24px;
+        font-size: 0.92rem;
+        font-weight: 600;
+        color: var(--texto-suave);
+        border-bottom: 1px solid var(--borda);
+      }
+      .breadcrumb strong { color: var(--roxo); font-weight: 700; }
+      .capa { position: relative; }
+      .capa img {
+        display: block;
+        width: 100%;
+        height: 380px;
+        object-fit: cover;
+      }
+      .selo-status {
+        position: absolute;
+        top: 16px;
+        left: 16px;
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        background: rgba(255, 255, 255, 0.97);
+        border-radius: 999px;
+        padding: 10px 18px;
+        font-weight: 800;
+        font-size: 0.95rem;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+      }
+      .selo-status .ponto {
+        width: 13px; height: 13px; border-radius: 50%;
+        background: var(--verde);
+        flex: none;
+      }
+      .selo-status.fechado .ponto { background: #d43a2f; }
+      .selo-status .detalhe { font-weight: 600; color: var(--texto-suave); font-size: 0.88rem; }
+
+      .conteudo { padding: 26px 24px 30px; }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 2rem;
+        font-weight: 900;
+        line-height: 1.15;
+        color: var(--roxo-escuro);
+      }
+      .linha-tipo {
+        margin: 0 0 22px;
+        font-size: 1.05rem;
+        font-weight: 600;
+        color: var(--texto-suave);
+      }
+      .acoes {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 8px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 60px;
+        padding: 14px 26px;
+        border-radius: 14px;
+        font-size: 1.05rem;
+        font-weight: 800;
+        text-decoration: none;
+        border: 2px solid transparent;
+        cursor: pointer;
+        text-align: center;
+      }
+      .btn svg { flex: none; }
+      .btn-verde { background: var(--verde); color: #fff; }
+      .btn-verde:hover { background: var(--verde-escuro); }
+      .btn-branco {
+        background: #fff;
+        color: var(--roxo);
+        border-color: var(--roxo);
+      }
+      .btn-branco:hover { background: #f4eefb; }
+
+      .grade {
+        display: grid;
+        grid-template-columns: 1fr 340px;
+        gap: 34px;
+        margin-top: 26px;
+      }
+      h2 {
+        font-size: 1.35rem;
+        font-weight: 900;
+        color: var(--roxo-escuro);
+        margin: 0 0 16px;
+      }
+      .secao { margin-bottom: 34px; }
+      .secao:last-child { margin-bottom: 0; }
+
+      /* Cardápio */
+      .item-cardapio {
+        display: flex;
+        gap: 16px;
+        padding: 16px 0;
+        border-bottom: 1px solid var(--borda);
+        align-items: flex-start;
+      }
+      .item-cardapio:first-of-type { padding-top: 2px; }
+      .item-cardapio:last-of-type { border-bottom: none; }
+      .item-cardapio img {
+        width: 108px; height: 108px;
+        border-radius: 14px;
+        object-fit: cover;
+        flex: none;
+      }
+      .item-info { flex: 1; min-width: 0; }
+      .item-info h3 {
+        margin: 2px 0 5px;
+        font-size: 1.08rem;
+        font-weight: 800;
+        color: var(--texto);
+      }
+      .item-info p {
+        margin: 0 0 12px;
+        font-size: 0.95rem;
+        color: var(--texto-suave);
+      }
+      .btn-pedir {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 52px;
+        padding: 10px 20px;
+        border-radius: 12px;
+        background: var(--verde);
+        color: #fff;
+        font-weight: 800;
+        font-size: 0.98rem;
+        text-decoration: none;
+      }
+      .btn-pedir:hover { background: var(--verde-escuro); }
+
+      .sobre p { margin: 0 0 14px; font-size: 1rem; }
+      .sobre p:last-child { margin-bottom: 0; }
+
+      /* Coluna lateral */
+      .lateral .bloco {
+        background: #faf7fd;
+        border: 1px solid var(--borda);
+        border-radius: 16px;
+        padding: 20px;
+        margin-bottom: 20px;
+      }
+      .lateral h2 { font-size: 1.15rem; margin-bottom: 12px; }
+      table.horarios { width: 100%; border-collapse: collapse; font-size: 0.98rem; }
+      table.horarios td { padding: 7px 0; vertical-align: top; }
+      table.horarios td.hora { text-align: right; font-weight: 700; white-space: nowrap; padding-left: 10px; }
+      table.horarios tr.hoje td { color: var(--roxo); font-weight: 800; }
+      .lateral .endereco { margin: 0 0 16px; font-size: 1rem; }
+      .btn-mapa {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        width: 100%;
+        min-height: 56px;
+        padding: 12px 18px;
+        border-radius: 12px;
+        background: #fff;
+        color: var(--roxo);
+        border: 2px solid var(--roxo);
+        font-weight: 800;
+        font-size: 1rem;
+        text-decoration: none;
+      }
+      .btn-mapa:hover { background: #f4eefb; }
+
+      /* ---------- Benefícios + preço ---------- */
+      .recebe { max-width: 1080px; margin: 0 auto; padding: 34px 16px 10px; }
+      .recebe h2 { font-size: 1.5rem; margin-bottom: 20px; }
+      .recebe-grade {
+        display: grid;
+        grid-template-columns: 1fr 360px;
+        gap: 24px;
+        align-items: start;
+      }
+      ul.beneficios { list-style: none; margin: 0; padding: 0; }
+      ul.beneficios li {
+        display: flex;
+        gap: 14px;
+        align-items: flex-start;
+        background: #fff;
+        border-radius: 14px;
+        padding: 18px 20px;
+        margin-bottom: 12px;
+        font-size: 1.02rem;
+        font-weight: 600;
+        box-shadow: 0 3px 12px rgba(42, 10, 69, 0.07);
+      }
+      ul.beneficios .check {
+        flex: none;
+        width: 30px; height: 30px;
+        border-radius: 50%;
+        background: var(--verde);
+        color: #fff;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 1px;
+      }
+      .cartao-preco {
+        background: linear-gradient(150deg, var(--roxo-medio), var(--roxo-escuro));
+        color: #fff;
+        border-radius: 20px;
+        padding: 28px 26px;
+        box-shadow: 0 12px 30px rgba(42, 10, 69, 0.3);
+      }
+      .cartao-preco .rotulo {
+        font-size: 0.85rem;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+        color: #ffd94d;
+        margin: 0 0 8px;
+      }
+      .cartao-preco .valor {
+        font-size: 2.3rem;
+        font-weight: 900;
+        line-height: 1.05;
+        margin: 0 0 14px;
+      }
+      .cartao-preco .valor small { font-size: 1.1rem; font-weight: 700; }
+      .cartao-preco p.desc { margin: 0 0 22px; font-size: 1rem; line-height: 1.5; }
+      .cartao-preco .btn { width: 100%; }
+
+      /* ---------- Rodapé ---------- */
+      footer {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 26px 20px 10px;
+      }
+      footer p {
+        margin: 0;
+        font-size: 0.9rem;
+        color: var(--texto-suave);
+        line-height: 1.55;
+      }
+
+      /* ---------- Barra fixa inferior ---------- */
+      .barra-fixa {
+        position: fixed;
+        left: 0; right: 0; bottom: 0;
+        background: #fff;
+        border-top: 1px solid var(--borda);
+        box-shadow: 0 -6px 22px rgba(42, 10, 69, 0.13);
+        padding: 12px 16px calc(12px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        z-index: 50;
+      }
+      .barra-inner {
+        max-width: 1080px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      .barra-info { flex: 1; min-width: 0; }
+      .barra-info .nome {
+        display: block;
+        font-weight: 900;
+        font-size: 1.02rem;
+        color: var(--roxo-escuro);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .barra-info .status {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        font-size: 0.88rem;
+        font-weight: 700;
+        color: var(--texto-suave);
+      }
+      .barra-info .status .ponto { width: 10px; height: 10px; border-radius: 50%; background: var(--verde); flex: none; }
+      .barra-info .status.fechado .ponto { background: #d43a2f; }
+      .barra-fixa .btn { min-height: 60px; flex: none; }
+
+      @media (max-width: 820px) {
+        .grade { grid-template-columns: 1fr; gap: 8px; }
+        .recebe-grade { grid-template-columns: 1fr; }
+        .capa img { height: 250px; }
+        h1 { font-size: 1.65rem; }
+        .conteudo { padding: 22px 18px 26px; }
+        .breadcrumb { padding: 14px 18px; }
+        .acoes .btn { flex: 1 1 100%; }
+        .item-cardapio img { width: 92px; height: 92px; }
+        .barra-info .nome { font-size: 0.88rem; white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.2; }
+        .barra-info .status { font-size: 0.8rem; white-space: nowrap; }
+        .barra-fixa .btn { padding: 12px 14px; font-size: 0.92rem; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Faixa superior -->
+    <div class="faixa">
+      <div class="faixa-inner">
+        <span class="selo-amostra">AMOSTRA</span>
+        <p class="modelo">Modelo de página de aluguel da Vitrine City — é assim que a página da CD Burguer Hamburgueria aparece pra quem busca hamburgueria em Silvânia no Google.</p>
+        <p class="preco-faixa">R$ 297 por mês · todas as cidades</p>
+      </div>
+    </div>
+
+    <!-- Cartão da loja -->
+    <div class="wrap">
+      <article class="cartao">
+        <nav class="breadcrumb" aria-label="Você está aqui">
+          <strong>Vitrine City</strong> &nbsp;›&nbsp; Silvânia – GO &nbsp;›&nbsp; Hamburguerias
+        </nav>
+
+        <div class="capa">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80" alt="Hambúrguer artesanal com queijo derretido, alface e tomate sobre tábua de madeira" />
+          <span class="selo-status" id="seloStatus">
+            <span class="ponto"></span>
+            <span id="seloTexto">Verificando horário…</span>
+          </span>
+        </div>
+
+        <div class="conteudo">
+          <h1>CD Burguer Hamburgueria</h1>
+          <p class="linha-tipo">Hamburgueria · Silvânia – GO</p>
+
+          <div class="acoes">
+            <a class="btn btn-verde" href="https://instagram.com/c.d.hamburgueria" target="_blank" rel="noopener">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.15" fill="currentColor" stroke="none"/></svg>
+              Pedir pelo Instagram
+            </a>
+            <a class="btn btn-branco" href="https://www.google.com/maps/search/?api=1&amp;query=CD+Burguer+Hamburgueria+Silv%C3%A2nia+GO" target="_blank" rel="noopener">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10.5" r="2.6"/></svg>
+              Como chegar
+            </a>
+          </div>
+
+          <div class="grade">
+            <div class="principal">
+              <section class="secao">
+                <h2>Cardápio</h2>
+
+                <div class="item-cardapio">
+                  <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80" alt="Hambúrguer artesanal da casa com queijo, alface e tomate" />
+                  <div class="item-info">
+                    <h3>Hambúrguer artesanal da casa</h3>
+                    <p>Carne suculenta, queijo, alface, tomate e molho especial.</p>
+                    <a class="btn-pedir" href="https://instagram.com/c.d.hamburgueria" target="_blank" rel="noopener">Pedir pelo Instagram</a>
+                  </div>
+                </div>
+
+                <div class="item-cardapio">
+                  <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=800&q=80" alt="Hambúrguer com tiras de bacon crocante e cheddar derretido" />
+                  <div class="item-info">
+                    <h3>Hambúrguer com bacon e cheddar</h3>
+                    <p>Carne suculenta com bacon crocante e cheddar bem derretido.</p>
+                    <a class="btn-pedir" href="https://instagram.com/c.d.hamburgueria" target="_blank" rel="noopener">Pedir pelo Instagram</a>
+                  </div>
+                </div>
+
+                <div class="item-cardapio">
+                  <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=800&q=80" alt="Porção de batata frita dourada e crocante" />
+                  <div class="item-info">
+                    <h3>Batata frita crocante</h3>
+                    <p>Porção pra acompanhar o lanche, dourada e crocante.</p>
+                    <a class="btn-pedir" href="https://instagram.com/c.d.hamburgueria" target="_blank" rel="noopener">Pedir pelo Instagram</a>
+                  </div>
+                </div>
+
+                <div class="item-cardapio">
+                  <img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=800&q=80" alt="Hambúrguer montado com os ingredientes escolhidos pelo cliente" />
+                  <div class="item-info">
+                    <h3>Monte do seu jeito</h3>
+                    <p>Escolha pão, carne, queijos e adicionais e monte o seu lanche.</p>
+                    <a class="btn-pedir" href="https://instagram.com/c.d.hamburgueria" target="_blank" rel="noopener">Pedir pelo Instagram</a>
+                  </div>
+                </div>
+              </section>
+
+              <section class="secao sobre">
+                <h2>Sobre a loja</h2>
+                <p>A CD Burguer Hamburgueria fica no Residencial Anhanguera, em Silvânia – GO, e é o ponto certo pra quem procura um lanche caprichado na cidade. Os hambúrgueres são montados na hora, com carne suculenta e ingredientes fresquinhos, do clássico da casa ao bacon com cheddar.</p>
+                <p>Pra pedir, é só chamar a loja pelo Instagram: você escolhe o lanche, combina tudo por lá e recebe seu pedido do seu jeito — inclusive montando o hambúrguer com os ingredientes que você mais gosta.</p>
+              </section>
+            </div>
+
+            <aside class="lateral">
+              <div class="bloco">
+                <h2>Horários</h2>
+                <table class="horarios">
+                  <tr data-dia="1"><td>Segunda-feira</td><td class="hora">18h00 – 23h30</td></tr>
+                  <tr data-dia="2"><td>Terça-feira</td><td class="hora">18h00 – 23h30</td></tr>
+                  <tr data-dia="3"><td>Quarta-feira</td><td class="hora">18h00 – 23h30</td></tr>
+                  <tr data-dia="4"><td>Quinta-feira</td><td class="hora">18h00 – 23h30</td></tr>
+                  <tr data-dia="5"><td>Sexta-feira</td><td class="hora">18h00 – 23h30</td></tr>
+                  <tr data-dia="6"><td>Sábado</td><td class="hora">18h00 – 23h30</td></tr>
+                  <tr data-dia="0"><td>Domingo</td><td class="hora">18h00 – 23h00</td></tr>
+                </table>
+              </div>
+
+              <div class="bloco">
+                <h2>Endereço</h2>
+                <p class="endereco">Res. Anhanguera — Silvânia/GO<br />(endereço completo a confirmar)</p>
+                <a class="btn-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=CD+Burguer+Hamburgueria+Silv%C3%A2nia+GO" target="_blank" rel="noopener">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10.5" r="2.6"/></svg>
+                  Abrir no mapa
+                </a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- O que a loja recebe -->
+    <section class="recebe">
+      <h2>O que a CD Burguer Hamburgueria recebe por R$ 297/mês</h2>
+      <div class="recebe-grade">
+        <ul class="beneficios">
+          <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5.2 5.2L20 6.5"/></svg></span>Uma página do seu negócio + sua cidade aparecendo no Google</li>
+          <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5.2 5.2L20 6.5"/></svg></span>O contato da sua loja em todos os botões da página</li>
+          <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5.2 5.2L20 6.5"/></svg></span>Tráfego local incluso de R$ 5 por dia pra trazer cliente da região</li>
+          <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5.2 5.2L20 6.5"/></svg></span>Cardápio, horários e endereço completos e sempre à vista</li>
+          <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5.2 5.2L20 6.5"/></svg></span>Feita pra qualquer idade usar: letra e botões grandes, no máximo 2 toques até falar com a loja</li>
+        </ul>
+
+        <div class="cartao-preco">
+          <p class="rotulo">ALUGUEL DA PÁGINA</p>
+          <p class="valor">R$ 297<small>/mês</small></p>
+          <p class="desc">Preço de lançamento, válido pra todas as cidades. Página + contato da loja + tráfego local de R$ 5/dia inclusos.</p>
+          <a class="btn btn-verde" href="https://wa.me/5562991000853?text=Vi%20a%20amostra%20da%20p%C3%A1gina%20da%20CD%20Burguer%20Hamburgueria%20na%20Vitrine%20City%20e%20quero%20uma%20p%C3%A1gina%20assim%20pro%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.25-8.25 8.25zm4.52-6.16c-.25-.13-1.45-.72-1.6-.8-.15-.09-.26-.13-.37.12-.11.25-.43.8-.52.96-.1.17-.19.19-.37.06-.18-.12-.77-.28-1.46-.9-.54-.48-.9-1.07-1.01-1.25-.1-.18-.01-.28.08-.37.08-.08.18-.21.27-.31.09-.11.12-.18.18-.3.06-.13.03-.24-.02-.37-.05-.12-.37-.89-.51-1.21-.13-.3-.27-.26-.37-.27h-.31c-.11 0-.28.04-.43.2-.15.16-.57.56-.57 1.36s.59 1.58.67 1.69c.08.11 1.16 1.77 2.81 2.48.39.17.7.27.94.35.39.12.75.11 1.03.07.32-.05.97-.4 1.19-.94.22-.54.22-1 .15-1.1-.07-.09-.24-.15-.49-.28z"/></svg>
+            Quero uma página assim
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+      <p>Página de demonstração da Vitrine City montada com os dados públicos da CD Burguer Hamburgueria: nome e bairro são os que aparecem no Google. Os horários, o cardápio e as fotos são ilustrativos e o WhatsApp da loja entra na ativação — na ativação, entram os dados oficiais da loja.</p>
+    </footer>
+
+    <!-- Barra fixa inferior -->
+    <div class="barra-fixa">
+      <div class="barra-inner">
+        <div class="barra-info">
+          <span class="nome">CD Burguer Hamburgueria</span>
+          <span class="status" id="barraStatus">
+            <span class="ponto"></span>
+            <span id="barraTexto">Verificando horário…</span>
+          </span>
+        </div>
+        <a class="btn btn-verde" href="https://instagram.com/c.d.hamburgueria" target="_blank" rel="noopener">Falar com a loja</a>
+      </div>
+    </div>
+
+    <script>
+      // Horários da loja (fuso America/Sao_Paulo): seg–sáb 18h00–23h30, dom 18h00–23h00
+      var HORARIOS = {
+        0: { abre: 18 * 60, fecha: 23 * 60 },       // domingo
+        1: { abre: 18 * 60, fecha: 23 * 60 + 30 },  // segunda
+        2: { abre: 18 * 60, fecha: 23 * 60 + 30 },  // terça
+        3: { abre: 18 * 60, fecha: 23 * 60 + 30 },  // quarta
+        4: { abre: 18 * 60, fecha: 23 * 60 + 30 },  // quinta
+        5: { abre: 18 * 60, fecha: 23 * 60 + 30 },  // sexta
+        6: { abre: 18 * 60, fecha: 23 * 60 + 30 }   // sábado
+      };
+
+      function fmtHora(min) {
+        var h = Math.floor(min / 60), m = min % 60;
+        return h + "h" + (m < 10 ? "0" + m : m);
+      }
+
+      function agoraSP() {
+        var partes = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Sao_Paulo",
+          weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false
+        }).formatToParts(new Date());
+        var mapa = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+        var dia = 0, hora = 0, min = 0;
+        for (var i = 0; i < partes.length; i++) {
+          if (partes[i].type === "weekday") dia = mapa[partes[i].value];
+          if (partes[i].type === "hour") hora = parseInt(partes[i].value, 10) % 24;
+          if (partes[i].type === "minute") min = parseInt(partes[i].value, 10);
+        }
+        return { dia: dia, minutos: hora * 60 + min };
+      }
+
+      function atualizarStatus() {
+        var agora = agoraSP();
+        var hoje = HORARIOS[agora.dia];
+        var aberto = agora.minutos >= hoje.abre && agora.minutos < hoje.fecha;
+
+        var selo = document.getElementById("seloStatus");
+        var seloTexto = document.getElementById("seloTexto");
+        var barraStatus = document.getElementById("barraStatus");
+        var barraTexto = document.getElementById("barraTexto");
+
+        if (aberto) {
+          selo.classList.remove("fechado");
+          barraStatus.classList.remove("fechado");
+          seloTexto.textContent = "Aberto agora · fecha às " + fmtHora(hoje.fecha);
+          barraTexto.textContent = "Aberto agora · fecha às " + fmtHora(hoje.fecha);
+        } else {
+          selo.classList.add("fechado");
+          barraStatus.classList.add("fechado");
+          if (agora.minutos < hoje.abre) {
+            seloTexto.textContent = "Fechado · abre hoje às " + fmtHora(hoje.abre);
+            barraTexto.textContent = "Fechado · abre hoje às " + fmtHora(hoje.abre);
+          } else {
+            var amanha = HORARIOS[(agora.dia + 1) % 7];
+            seloTexto.textContent = "Fechado · abre amanhã às " + fmtHora(amanha.abre);
+            barraTexto.textContent = "Fechado · abre amanhã às " + fmtHora(amanha.abre);
+          }
+        }
+
+        // Destaca o dia de hoje na tabela de horários
+        var linhas = document.querySelectorAll("table.horarios tr");
+        for (var i = 0; i < linhas.length; i++) {
+          if (parseInt(linhas[i].getAttribute("data-dia"), 10) === agora.dia) {
+            linhas[i].classList.add("hoje");
+          } else {
+            linhas[i].classList.remove("hoje");
+          }
+        }
+      }
+
+      atualizarStatus();
+      setInterval(atualizarStatus, 60000);
+    </script>
+  </body>
+</html>
