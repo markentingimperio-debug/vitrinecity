@@ -3,6 +3,8 @@
 Propriedade verificada: **Vitrine City**, `551657228`; fluxo web `15500793460`;
 ID público de medição `G-0V9KJQMH0V`. Não é uma chave secreta e não exige alteração do `.env`.
 
+O carregador também envia visualizações de página autorizadas para `G-371KXJCRWH` (propriedade VitrineCity |prime turbo). Os recibos de conversão continuam direcionados à propriedade anterior. As duas tags seguem as mesmas escolhas de consentimento nas páginas cobertas pelo carregador.
+
 ## Coleta e privacidade
 
 - Google carrega somente em `vitrinecity.com`/`www.vitrinecity.com`, nas rotas públicas explicitamente permitidas em `app/public/measurement-policy.js`.

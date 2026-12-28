@@ -57,7 +57,8 @@ test('one sanitized page view targets the verified stream, advertising features 
   assert.equal(config[2].send_page_view, false); assert.equal(config[2].allow_google_signals, false);
   assert.equal(config[2].allow_ad_personalization_signals, false);
   assert.equal(entries.find(e => e[0] === 'consent' && e[1] === 'default')[2].ad_storage, 'denied');
-  const events = entries.filter(e => e[0] === 'event'); assert.equal(events.length, 1); assert.equal(events[0][1], 'page_view');
+  const events = entries.filter(e => e[0] === 'event'); assert.equal(events.length, 2); assert.equal(events[0][1], 'page_view');
+  assert.equal(events[1][2].send_to, 'G-371KXJCRWH');
   assert.equal(events[0][2].page_location, 'https://vitrinecity.com/?utm_source=meta');
   assert.equal(events[0][2].page_referrer, 'https://ref.example');
   assert.doesNotMatch(JSON.stringify(entries), /secret|private|email/);
@@ -65,4 +66,5 @@ test('one sanitized page view targets the verified stream, advertising features 
   assert.equal(p.scripts.length, 1);
   p.values.set('vc_google_analytics_consent_v1', 'essential'); p.listeners['vc:measurement-consent']();
   assert.equal(p.sandbox['ga-disable-G-0V9KJQMH0V'], true);
+  assert.equal(p.sandbox['ga-disable-G-371KXJCRWH'], true);
 });
