@@ -43,6 +43,21 @@
   .player.yt { max-width: 640px; }
   .player.yt iframe { aspect-ratio: 16/9; height: auto; }
   .player.vert iframe { aspect-ratio: 9/16; height: auto; }
+  .thumb-video { display: block; position: relative; max-width: 640px; margin: 0 auto 18px; text-decoration: none; }
+  .thumb-video img { width: 100%; border-radius: 12px; display: block; }
+  .thumb-botao { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); background: #c4302b; color: #fff; font-size: 20px; font-weight: bold; padding: 13px 24px; border-radius: 999px; box-shadow: 0 2px 10px rgba(0,0,0,.4); white-space: nowrap; }
+  .a-seguir { text-align: center; font-size: 17px; color: #444; margin: -4px 0 16px; }
+  .vc-barra { position: fixed; left: 50%; transform: translate(-50%, 140%); bottom: 14px; width: min(680px, calc(100% - 20px)); background: #fff; border: 2px solid #1e6b34; border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,.28); z-index: 60; transition: transform .45s ease; padding: 10px 42px 10px 12px; }
+  .vc-barra.visivel { transform: translate(-50%, 0); }
+  .vc-barra .vc-x { position: absolute; top: 4px; right: 6px; background: none; border: 0; font-size: 17px; line-height: 1; color: #666; cursor: pointer; padding: 6px; }
+  .vc-item { display: none; align-items: center; gap: 12px; text-decoration: none; color: #1c2a1a; }
+  .vc-item.ativo { display: flex; }
+  .vc-item img { width: 88px; height: 54px; object-fit: cover; border-radius: 8px; flex: none; background: #ddd; }
+  .vc-txt { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+  .vc-txt small { font-size: 12px; color: #1e6b34; font-weight: bold; text-transform: uppercase; letter-spacing: .3px; }
+  .vc-txt strong { font-size: 16px; line-height: 1.25; }
+  .vc-benef { font-size: 14px; color: #555; }
+  .vc-btn { flex: none; background: #1e6b34; color: #fff; font-weight: bold; padding: 9px 14px; border-radius: 9px; font-size: 15px; }
   .cta { background: #eaf3e6; border: 2px solid #1e6b34; border-radius: 14px; padding: 20px 16px; margin-top: 30px; text-align: center; }
   .cta.azul { background: #e8eef5; border-color: #173a5e; }
   .cta h2 { font-size: 23px; margin-bottom: 10px; }
@@ -62,6 +77,7 @@
     <a class="botao botao-claro-azul" href="https://www.instagram.com/deiveleonardo" target="_blank" rel="noopener">📷 Instagram oficial</a>
     <h2 class="titulo-secao">Posts mais recentes</h2>
     <div class="grade">
+      <a class="cartao azul" href="https://vitrinecity.com/perfis/deive-leonardo/youtube-eu-nao-sei-por-onde-recomecar-deive-leonardo.html"><img src="https://i.ytimg.com/vi/X8r6832EjQU/hqdefault.jpg" alt="Eu não sei por onde recomeçar | Deive Leonardo" loading="lazy"><span class="rede">YouTube</span><div class="tit">Eu não sei por onde recomeçar | Deive Leonardo</div><div class="meta">2026-12-28</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/deive-leonardo/youtube-o-choro-tem-fim-deive-leonardo-shorts.html"><img src="https://i.ytimg.com/vi/V60-IeINJDU/hqdefault.jpg" alt="O choro tem fim! | Deive Leonardo #shorts" loading="lazy"><span class="rede">YouTube</span><div class="tit">O choro tem fim! | Deive Leonardo #shorts</div><div class="meta">2026-12-26</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/deive-leonardo/youtube-escolha-o-que-realmente-importa-deive-leonardo.html"><img src="https://i.ytimg.com/vi/T8G_hdMM_II/hqdefault.jpg" alt="Escolha o que realmente importa | Deive Leonardo" loading="lazy"><span class="rede">YouTube</span><div class="tit">Escolha o que realmente importa | Deive Leonardo</div><div class="meta">2026-12-24</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/deive-leonardo/youtube-o-maior-presente-de-natal-e-jesus-deive-leonardo-shorts.html"><img src="https://i.ytimg.com/vi/suWk2EqN2WY/hqdefault.jpg" alt="O MAIOR PRESENTE DE NATAL É JESUS! | Deive Leonardo #shorts" loading="lazy"><span class="rede">YouTube</span><div class="tit">O MAIOR PRESENTE DE NATAL É JESUS! | Deive Leonardo #shorts</div><div class="meta">2026-12-22</div></a>
@@ -76,7 +92,6 @@
       <a class="cartao azul" href="https://vitrinecity.com/perfis/deive-leonardo/youtube-voce-tambem-precisa-de-cuidado-deive-leonardo.html"><img src="https://i.ytimg.com/vi/sxBzjwVYmsc/hqdefault.jpg" alt="Você também precisa de cuidado | Deive Leonardo" loading="lazy"><span class="rede">YouTube</span><div class="tit">Você também precisa de cuidado | Deive Leonardo</div><div class="meta">2026-12-07</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/deive-leonardo/youtube-o-livramento-por-tras-da-porta-fechada-deive-leonardo-shorts.html"><img src="https://i.ytimg.com/vi/rCnBAu-kpG8/hqdefault.jpg" alt="O Livramento Por Trás da Porta Fechada | Deive Leonardo #shorts" loading="lazy"><span class="rede">YouTube</span><div class="tit">O Livramento Por Trás da Porta Fechada | Deive Leonardo #shorts</div><div class="meta">2026-12-05</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/deive-leonardo/youtube-nao-normalize-o-esgotamento-deive-leonardo.html"><img src="https://i.ytimg.com/vi/zqCcVAaJnug/hqdefault.jpg" alt="Não normalize o esgotamento | Deive Leonardo" loading="lazy"><span class="rede">YouTube</span><div class="tit">Não normalize o esgotamento | Deive Leonardo</div><div class="meta">2026-12-03</div></a>
-      <a class="cartao azul" href="https://vitrinecity.com/perfis/deive-leonardo/youtube-pare-de-reclamar-e-veja-o-que-acontece-deive-leonardo-shorts.html"><img src="https://i.ytimg.com/vi/H_ptMbF43no/hqdefault.jpg" alt="Pare de reclamar e veja o que acontece | Deive Leonardo #shorts" loading="lazy"><span class="rede">YouTube</span><div class="tit">Pare de reclamar e veja o que acontece | Deive Leonardo #shorts</div><div class="meta">2026-12-01</div></a>
     </div>
     <div class="cta azul"><h2>Você também pode ter uma página assim</h2><p>Lojas, prestadores e criadores ganham uma página completa na Vitrine City, a cidade digital das lojas.</p><a class="botao botao-azul" href="https://vitrinecity.com">🏙️ Conhecer a Vitrine City</a></div>
   </main>
