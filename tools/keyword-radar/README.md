@@ -8,14 +8,14 @@ Projeto independente do site em produção. Abra index.html localmente para usar
 cd tools/keyword-radar
 python3 -m unittest -v
 node test_frontend.cjs
-python3 collector.py --source gsc --source ads --source youtube --term "terra adubada" --output /tmp/radar-dry-run.json
+python3 collector.py --source gsc --source ads --source youtube --term "terra adubada"
 ```
 
-O dry-run não chama APIs e produz zero observações. Os testes usam respostas sintéticas, não resultados de mercado.
+O dry-run não chama APIs e produz zero observações em `~/.keyword-radar/radar-dry-run.json`. Os testes usam respostas sintéticas, não resultados de mercado.
 
 ## Coleta real, somente após validar acesso e quota com o responsável
 
-Configure credenciais **fora do repositório**, no ambiente de execução privado. Não grave respostas reais no GitHub público. Os arquivos gerados pelo coletor têm permissão 0600 em sistema Unix. A coleta depende de permissões, quotas e disponibilidade dos provedores.
+Configure credenciais **fora do repositório**, no ambiente de execução privado. Não grave respostas reais no GitHub público. O coletor grava exclusivamente em `~/.keyword-radar/radar-live.json` (coleta real) ou `~/.keyword-radar/radar-dry-run.json` (dry-run). Em Unix o diretório deve pertencer ao usuário e ter permissão 0700; o arquivo recebe 0600. Caminhos arbitrários e diretórios simbólicos não são aceitos. Cada execução substitui somente o arquivo correspondente ao seu modo. A coleta depende de permissões, quotas e disponibilidade dos provedores.
 
 | Fonte | Variáveis de ambiente | Métrica |
 |---|---|---|
@@ -28,7 +28,7 @@ Para GSC ou Ads, o trio OAuth respectivo é prefixo RADAR_GSC ou RADAR_ADS segui
 Ative explicitamente RADAR_ALLOW_LIVE=YES e forneça --live. Exemplo, **não executar sem validação da autorização, quota e política de dados**:
 
 ```sh
-RADAR_ALLOW_LIVE=YES python3 collector.py --live --source gsc --source ads --source youtube --term "terra adubada" --market BR --language pt --output /caminho/privado/radar.json
+RADAR_ALLOW_LIVE=YES python3 collector.py --live --source gsc --source ads --source youtube --term "terra adubada" --market BR --language pt
 ```
 
 Não há operações de mutation/campanha; até 20 termos por execução, sem retry automático e com timeout. Importe o JSON pelo painel. Ele não autentica arquivos externos e não deve ser usado para dados não confiáveis. A opção GLOBAL deixa o país em aberto. YouTube relembra idioma/região como preferências de busca e não mede audiência regional. Uma execução parcial retorna status por fonte; ausência de métrica nunca vira zero. Agendamento fica para aprovação futura, em executor privado, com lock, quota e retenção.

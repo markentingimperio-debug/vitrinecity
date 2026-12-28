@@ -4,6 +4,7 @@ import datetime as dt
 import json
 import os
 import re
+import stat
 import tempfile
 import urllib.error
 import urllib.parse
@@ -192,10 +193,17 @@ def collect(sources, terms, market="BR", language="pt", live=False, env=None, re
             "mode": "live" if live else "dry_run", "sources": status, "observations": rows}
 
 
-def write_private(path, data):
-    path = Path(path)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    fd, temp = tempfile.mkstemp(dir=path.parent, prefix=".radar-")
+def write_private(data):
+    # Fixed, private output directory. No CLI-supplied paths or filenames.
+    directory = Path.home() / ".keyword-radar"
+    directory.mkdir(mode=0o700, exist_ok=True)
+    info = directory.lstat()
+    if not stat.S_ISDIR(info.st_mode):
+        raise ValueError("private Radar directory must not be a symlink")
+    if os.name == "posix" and (info.st_uid != os.getuid() or info.st_mode & 0o077):
+        raise ValueError("private Radar directory must be owned by you and mode 0700")
+    path = directory / ("radar-live.json" if data.get("mode") == "live" else "radar-dry-run.json")
+    fd, temp = tempfile.mkstemp(dir=directory, prefix=".radar-")
     try:
         with os.fdopen(fd, "w", encoding="utf-8") as out:
             json.dump(data, out, ensure_ascii=False, indent=2)
@@ -203,6 +211,7 @@ def write_private(path, data):
     finally:
         if os.path.exists(temp):
             os.unlink(temp)
+    return path
 
 
 def main():
@@ -212,10 +221,12 @@ def main():
     p.add_argument("--market", choices=["BR", "PT", "US", "GLOBAL"], default="BR")
     p.add_argument("--language", choices=["pt", "en", "es"], default="pt")
     p.add_argument("--live", action="store_true")
-    p.add_argument("--output", required=True, help="Private local path; never commit live results")
     args = p.parse_args()
     result = collect(args.source, args.term, args.market, args.language, args.live)
-    write_private(args.output, result)
+    try:
+        write_private(result)
+    except (OSError, ValueError):
+        p.exit(1, "Cannot write to the fixed private Radar directory.\n")
     print(json.dumps({"mode": result["mode"], "sources": result["sources"]}, ensure_ascii=False))
     return 1 if args.live and any(s["status"] != "ok" for s in result["sources"]) else 0
 

@@ -1,8 +1,10 @@
 import unittest
-from collector import collect, number, write_private
+from collector import collect, number, write_private, main
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import json
+import os
+from unittest.mock import patch
 
 
 class CollectorTests(unittest.TestCase):
@@ -80,11 +82,46 @@ class CollectorTests(unittest.TestCase):
         self.assertIsNone(number(float("nan")))
 
     def test_private_output(self):
-        with TemporaryDirectory() as d:
-            path=Path(d)/"data.json"
-            write_private(path,{"ok":True})
-            self.assertEqual(json.loads(path.read_text()),{"ok":True})
-            self.assertEqual(path.stat().st_mode & 0o777,0o600)
+        with TemporaryDirectory() as d, patch("collector.Path.home", return_value=Path(d)):
+            live = {"mode": "live", "observations": []}
+            path = write_private(live)
+            self.assertEqual(path, Path(d)/".keyword-radar"/"radar-live.json")
+            self.assertEqual(json.loads(path.read_text()), live)
+            dry = write_private({"mode": "dry_run"})
+            self.assertEqual(dry.name, "radar-dry-run.json")
+            self.assertEqual(json.loads(path.read_text()), live)
+            if os.name == "posix":
+                self.assertEqual(path.stat().st_mode & 0o777, 0o600)
+                self.assertEqual(path.parent.stat().st_mode & 0o777, 0o700)
+
+    def test_cli_rejects_arbitrary_output_path(self):
+        with TemporaryDirectory() as d, patch("collector.Path.home", return_value=Path(d)):
+            outside = Path(d)/"outside.json"
+            with patch("sys.argv", ["collector", "--source", "gsc", "--output", str(outside)]):
+                with self.assertRaises(SystemExit) as error:
+                    main()
+            self.assertEqual(error.exception.code, 2)
+            self.assertFalse(outside.exists())
+
+    @unittest.skipUnless(os.name == "posix", "POSIX permissions and symlinks")
+    def test_rejects_symlink_directory(self):
+        with TemporaryDirectory() as d, patch("collector.Path.home", return_value=Path(d)):
+            target = Path(d)/"outside"
+            target.mkdir(mode=0o700)
+            (Path(d)/".keyword-radar").symlink_to(target, target_is_directory=True)
+            with self.assertRaises(ValueError):
+                write_private({"mode": "live"})
+            self.assertEqual(list(target.iterdir()), [])
+
+    @unittest.skipUnless(os.name == "posix", "POSIX permissions")
+    def test_rejects_public_directory(self):
+        with TemporaryDirectory() as d, patch("collector.Path.home", return_value=Path(d)):
+            directory = Path(d)/".keyword-radar"
+            directory.mkdir(mode=0o755)
+            directory.chmod(0o755)
+            with self.assertRaises(ValueError):
+                write_private({"mode": "live"})
+            self.assertEqual(list(directory.iterdir()), [])
 
 
 if __name__ == "__main__":

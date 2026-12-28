@@ -1,15 +1,15 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
-const vm = require('node:vm');
+const initRadar = require('./radar.js');
 const h = fs.readFileSync(__dirname+'/index.html','utf8');
-const script = h.split('<script>')[1].split('</script>')[0];
+assert.ok(h.includes('<script src="radar.js"></script>'));
 const elements = new Map();
 const document = {getElementById(id){if(!elements.has(id))elements.set(id,{value:'',files:[],addEventListener(){},innerHTML:'',textContent:''});return elements.get(id)}};
 const el=id=>document.getElementById(id);
 Object.assign(el('market'),{value:'BR'}); el('language').value='pt';el('goal').value='mixed';el('kind').value='all';el('order').value='score';el('minimum').value='2';
 let saved='{}';
 const ctx = {document,localStorage:{getItem:()=>saved,setItem:(k,v)=>{saved=v}},confirm:()=>true,Blob,URL,setTimeout};
-vm.runInNewContext(script,ctx);
+initRadar(ctx);
 async function test(){
  el('seeds').value='adubo\n__proto__';el('expand').onclick();
  assert.ok(Object.hasOwn(JSON.parse(saved),'__proto__'));
