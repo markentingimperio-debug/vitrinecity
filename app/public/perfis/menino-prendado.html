@@ -12,6 +12,14 @@
 <meta property="og:description" content="Menino Prendado: perfil nas redes sociais, vídeos e publicações recentes reunidos na Vitrine City, com links para as redes oficiais.">
 <meta property="og:url" content="https://vitrinecity.com/perfis/menino-prendado.html">
 <meta property="og:locale" content="pt_BR">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-371KXJCRWH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-371KXJCRWH');
+</script>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: Arial, Helvetica, sans-serif; background: #f4f7f2; color: #1c2a1a; line-height: 1.5; }
@@ -43,6 +51,21 @@
   .player.yt { max-width: 640px; }
   .player.yt iframe { aspect-ratio: 16/9; height: auto; }
   .player.vert iframe { aspect-ratio: 9/16; height: auto; }
+  .thumb-video { display: block; position: relative; max-width: 640px; margin: 0 auto 18px; text-decoration: none; }
+  .thumb-video img { width: 100%; border-radius: 12px; display: block; }
+  .thumb-botao { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); background: #c4302b; color: #fff; font-size: 20px; font-weight: bold; padding: 13px 24px; border-radius: 999px; box-shadow: 0 2px 10px rgba(0,0,0,.4); white-space: nowrap; }
+  .a-seguir { text-align: center; font-size: 17px; color: #444; margin: -4px 0 16px; }
+  .vc-barra { position: fixed; left: 50%; transform: translate(-50%, 140%); bottom: 14px; width: min(680px, calc(100% - 20px)); background: #fff; border: 2px solid #1e6b34; border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,.28); z-index: 60; transition: transform .45s ease; padding: 10px 42px 10px 12px; }
+  .vc-barra.visivel { transform: translate(-50%, 0); }
+  .vc-barra .vc-x { position: absolute; top: 4px; right: 6px; background: none; border: 0; font-size: 17px; line-height: 1; color: #666; cursor: pointer; padding: 6px; }
+  .vc-item { display: none; align-items: center; gap: 12px; text-decoration: none; color: #1c2a1a; }
+  .vc-item.ativo { display: flex; }
+  .vc-item img { width: 88px; height: 54px; object-fit: cover; border-radius: 8px; flex: none; background: #ddd; }
+  .vc-txt { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+  .vc-txt small { font-size: 12px; color: #1e6b34; font-weight: bold; text-transform: uppercase; letter-spacing: .3px; }
+  .vc-txt strong { font-size: 16px; line-height: 1.25; }
+  .vc-benef { font-size: 14px; color: #555; }
+  .vc-btn { flex: none; background: #1e6b34; color: #fff; font-weight: bold; padding: 9px 14px; border-radius: 9px; font-size: 15px; }
   .cta { background: #eaf3e6; border: 2px solid #1e6b34; border-radius: 14px; padding: 20px 16px; margin-top: 30px; text-align: center; }
   .cta.azul { background: #e8eef5; border-color: #173a5e; }
   .cta h2 { font-size: 23px; margin-bottom: 10px; }
@@ -62,6 +85,7 @@
     <a class="botao botao-claro-azul" href="https://www.instagram.com/meninoprendado" target="_blank" rel="noopener">📷 Instagram oficial</a>
     <h2 class="titulo-secao">Posts mais recentes</h2>
     <div class="grade">
+      <a class="cartao azul" href="https://vitrinecity.com/perfis/menino-prendado/youtube-sorvetao-cremoso-super-facil-de-fazer-shorts.html"><img src="https://i.ytimg.com/vi/0SR6K9jHywg/hqdefault.jpg" alt="SORVETÃO CREMOSO SUPER FÁCIL DE FAZER #shorts" loading="lazy"><span class="rede">YouTube</span><div class="tit">SORVETÃO CREMOSO SUPER FÁCIL DE FAZER #shorts</div><div class="meta">2026-12-28</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/menino-prendado/youtube-a-melhor-receita-de-cheesecake-que-voce-vai-ver-facil-e-deli.html"><img src="https://i.ytimg.com/vi/Z0qcMG5uc08/hqdefault.jpg" alt="A MELHOR RECEITA DE CHEESECAKE QUE VOCÊ VAI VER | FÁCIL E DELICIOSA" loading="lazy"><span class="rede">YouTube</span><div class="tit">A MELHOR RECEITA DE CHEESECAKE QUE VOCÊ VAI VER | FÁCIL E DELICIOSA</div><div class="meta">2026-12-22</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/menino-prendado/youtube-merengue-de-morango-na-travessa-sobremesa-facil-e-deliciosa.html"><img src="https://i.ytimg.com/vi/syHNWtFkBo0/hqdefault.jpg" alt="MERENGUE DE MORANGO NA TRAVESSA, SOBREMESA FÁCIL E DELICIOSA | Ceia de Natal EP5." loading="lazy"><span class="rede">YouTube</span><div class="tit">MERENGUE DE MORANGO NA TRAVESSA, SOBREMESA FÁCIL E DELICIOSA | Ceia de Natal EP5.</div><div class="meta">2026-12-18</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/menino-prendado/youtube-frango-assado-suculento-por-dentro-e-sequinho-por-fora-ceia.html"><img src="https://i.ytimg.com/vi/I312O0vWXv8/hqdefault.jpg" alt="FRANGO ASSADO SUCULENTO POR DENTRO E SEQUINHO POR FORA | Ceia de Natal EP4." loading="lazy"><span class="rede">YouTube</span><div class="tit">FRANGO ASSADO SUCULENTO POR DENTRO E SEQUINHO POR FORA | Ceia de Natal EP4.</div><div class="meta">2026-12-17</div></a>
@@ -76,7 +100,6 @@
       <a class="cartao azul" href="https://vitrinecity.com/perfis/menino-prendado/youtube-tour-pela-loja-de-natal-mais-linda-que-ja-vi-produtos-e-prec.html"><img src="https://i.ytimg.com/vi/GTbV6acxw3w/hqdefault.jpg" alt="TOUR PELA LOJA DE NATAL MAIS LINDA QUE JÁ VI | PRODUTOS E PREÇOS" loading="lazy"><span class="rede">YouTube</span><div class="tit">TOUR PELA LOJA DE NATAL MAIS LINDA QUE JÁ VI | PRODUTOS E PREÇOS</div><div class="meta">2026-12-04</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/menino-prendado/youtube-brownie-de-chocolate-natalino-faca-e-venda-muito-nesse-natal.html"><img src="https://i.ytimg.com/vi/VYkOyKWl7jM/hqdefault.jpg" alt="BROWNIE DE CHOCOLATE NATALINO | FAÇA E VENDA MUITO NESSE NATAL" loading="lazy"><span class="rede">YouTube</span><div class="tit">BROWNIE DE CHOCOLATE NATALINO | FAÇA E VENDA MUITO NESSE NATAL</div><div class="meta">2026-12-02</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/menino-prendado/youtube-compras-do-mes-completa-no-atacadista-compras-de-natal.html"><img src="https://i.ytimg.com/vi/UsZCSKlAkzk/hqdefault.jpg" alt="COMPRAS DO MÊS COMPLETA NO ATACADISTA | COMPRAS DE NATAL" loading="lazy"><span class="rede">YouTube</span><div class="tit">COMPRAS DO MÊS COMPLETA NO ATACADISTA | COMPRAS DE NATAL</div><div class="meta">2026-11-30</div></a>
-      <a class="cartao azul" href="https://vitrinecity.com/perfis/menino-prendado/youtube-como-fazer-biscoito-gingerbread-shorts.html"><img src="https://i.ytimg.com/vi/I8o5y8DV4Rk/hqdefault.jpg" alt="COMO FAZER BISCOITO GINGERBREAD #shorts" loading="lazy"><span class="rede">YouTube</span><div class="tit">COMO FAZER BISCOITO GINGERBREAD #shorts</div><div class="meta">2026-11-29</div></a>
     </div>
     <div class="cta azul"><h2>Você também pode ter uma página assim</h2><p>Lojas, prestadores e criadores ganham uma página completa na Vitrine City, a cidade digital das lojas.</p><a class="botao botao-azul" href="https://vitrinecity.com">🏙️ Conhecer a Vitrine City</a></div>
   </main>
