@@ -55,14 +55,28 @@ function run({ consent = 'accepted', googleConsent = 'accepted', href = 'https:/
   sandbox.window = sandbox; vm.createContext(sandbox); vm.runInContext('(() => {' + source + '})()', sandbox);
   return { sandbox, values, listeners, scripts };
 }
-test('basic consent mode makes no Google request without both permissions or outside public production pages', () => {
-  for (const options of [{ consent: null }, { consent: 'essential' }, { googleConsent: null }, { googleConsent: 'essential' }, { blocked: true }, { href: 'https://vitrinecity.com/entrar.html' }, { href: 'https://vitrinecity.com/admin.html' }, { href: 'http://localhost:3000/' }]) {
+test('Google stays off after explicit opt-out, when storage is blocked, and outside eligible production pages', () => {
+  for (const options of [{ consent: 'essential' }, { googleConsent: 'essential' }, { blocked: true }, { href: 'https://vitrinecity.com/entrar.html' }, { href: 'https://vitrinecity.com/admin.html' }, { href: 'http://localhost:3000/' }]) {
     const p = run(options); assert.equal(p.scripts.length, 0); assert.equal(p.sandbox.dataLayer, undefined);
   }
 });
+test('an unselected visitor sends only one limited view with storage denied', () => {
+  const p = run({ consent: null, googleConsent: null });
+  assert.equal(p.scripts.length, 1);
+  const entries = () => Array.from(p.sandbox.dataLayer, args => Array.from(args));
+  const views = () => entries().filter(entry => entry[0] === 'event');
+  assert.deepEqual(views().map(entry => entry[2].send_to), ['G-371KXJCRWH']);
+  assert.equal(views()[0][2].page_location, 'https://vitrinecity.com/');
+  assert.equal(views()[0][2].page_referrer, '');
+  assert.ok(entries().filter(entry => entry[0] === 'consent').every(entry => entry[2].analytics_storage === 'denied'));
+  p.values.set('vc_analytics_consent', 'accepted');
+  p.values.set('vc_google_analytics_consent_v1', 'accepted');
+  p.listeners['vc:measurement-consent']();
+  assert.deepEqual(views().map(entry => entry[2].send_to), ['G-371KXJCRWH', 'G-0V9KJQMH0V']);
+});
 test('one sanitized page view targets the verified stream, advertising features stay denied, revocation stops collection', () => {
   const p = run(); assert.equal(p.scripts.length, 1);
-  assert.equal(p.scripts[0].src, 'https://www.googletagmanager.com/gtag/js?id=G-0V9KJQMH0V');
+  assert.equal(p.scripts[0].src, 'https://www.googletagmanager.com/gtag/js?id=G-371KXJCRWH');
   assert.equal(p.scripts[0].referrerPolicy, 'strict-origin');
   const entries = p.sandbox.dataLayer.map(args => Array.from(args));
   const config = entries.find(e => e[0] === 'config'); assert.equal(config[1], 'G-0V9KJQMH0V');
