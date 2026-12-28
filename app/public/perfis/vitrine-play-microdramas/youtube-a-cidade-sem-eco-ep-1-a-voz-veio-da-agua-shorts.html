@@ -84,6 +84,14 @@
 .vc-benef { font-size: 14px; color: #555; }
 .vc-btn { flex: none; background: #1e6b34; color: #fff; font-weight: bold; padding: 9px 14px; border-radius: 9px; font-size: 15px; }
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-371KXJCRWH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-371KXJCRWH');
+</script>
 </head>
 <body>
   <div class="faixa azul"><h1>🎬 A Cidade Sem Eco | Ep. 1 — A voz veio da água #Shorts</h1><p>Vitrine Play Microdramas no YouTube</p></div>
@@ -94,21 +102,68 @@
     (function(){
       var fila = [["ztxZFA3oC-0", "Plantão das 3h — Parte 5: Minha mão, a chave #Shorts"], ["T0bWZPgD1kI", "Live 24 horas flores &amp; Música Relaxante #live #musica #"], ["P2UcRRZPfuo", "A cabine dois voltou ao ar | Fora do Ar #Shorts"], ["eGcXph3hb0w", "Fora do Ar | Episódio 2 — A voz emprestada"], ["aRpdil6RL5s", "A fita avisou: três batidas às 23h17 | Fora do Ar #Shorts"]];
       var i = 0;
+      var pendente = -1;
+      var player = null;
+      var cartao = null;
       var aviso = document.getElementById("vc-next");
+      function limpa(t){ return t.replace(/</g, "&lt;"); }
+      function atualizaAviso(){
+        if (!aviso) { return; }
+        if (i < fila.length) { aviso.innerHTML = "A seguir: <strong>" + limpa(fila[i][1]) + "</strong>"; }
+        else { aviso.textContent = ""; }
+      }
+      function escondeCartao(){ if (cartao) { cartao.style.display = "none"; } }
+      function mostraCartao(){
+        if (pendente < 0 || pendente >= fila.length) { return; }
+        if (!cartao) {
+          cartao = document.createElement("button");
+          cartao.id = "vc-next-btn";
+          cartao.type = "button";
+          cartao.style.cssText = "display:block;width:100%;margin:12px 0;padding:18px 14px;font-size:19px;font-weight:700;line-height:1.35;border:0;border-radius:12px;background:#d32f2f;color:#fff;cursor:pointer;";
+          cartao.addEventListener("click", function(){
+            escondeCartao();
+            if (player && pendente >= 0) {
+              try {
+                var vd = player.getVideoData ? player.getVideoData() : null;
+                if (!vd || vd.video_id !== fila[pendente][0]) { player.loadVideoById(fila[pendente][0]); }
+                player.playVideo();
+              } catch (e) {}
+            }
+          });
+          var ancora = aviso || document.querySelector(".player");
+          if (ancora && ancora.parentNode) { ancora.parentNode.insertBefore(cartao, ancora.nextSibling); }
+          else { document.body.appendChild(cartao); }
+        }
+        cartao.textContent = "▶ A seguir: " + fila[pendente][1] + " — toque para assistir";
+        cartao.style.display = "block";
+      }
+      function vigia(){
+        if (!player || pendente < 0) { return; }
+        var tocando = false;
+        try {
+          var st = player.getPlayerState();
+          tocando = (st === YT.PlayerState.PLAYING || st === YT.PlayerState.BUFFERING);
+        } catch (e) {}
+        if (tocando) { pendente = -1; escondeCartao(); }
+        else { mostraCartao(); }
+      }
+      function carregaProximo(){
+        if (!player || i >= fila.length) { return; }
+        pendente = i; i++;
+        try { player.loadVideoById(fila[pendente][0]); player.playVideo(); } catch (e) {}
+        atualizaAviso();
+        setTimeout(vigia, 3500);
+      }
       var tag = document.createElement("script");
       tag.src = "https://www.youtube.com/iframe_api";
       document.getElementsByTagName("head")[0].appendChild(tag);
       window.onYouTubeIframeAPIReady = function(){
-        new YT.Player("vc-player", {events:{onStateChange: function(e){
-          if (e.data === YT.PlayerState.ENDED) {
-            if (window.vcBarra) { window.vcBarra(); }
-            if (i < fila.length) {
-              var prox = fila[i]; i++;
-              e.target.loadVideoById(prox[0]);
-              if (aviso) {
-                if (i < fila.length) { aviso.innerHTML = "A seguir: <strong>" + fila[i][1].replace(/</g, "&lt;") + "</strong>"; }
-                else { aviso.textContent = ""; }
-              }
+        player = new YT.Player("vc-player", {events: {
+          onStateChange: function(e){
+            if (e.data === YT.PlayerState.PLAYING) { pendente = -1; escondeCartao(); }
+            if (e.data === YT.PlayerState.ENDED) {
+              if (window.vcBarra) { window.vcBarra(); }
+              carregaProximo();
             }
           }
         }});
