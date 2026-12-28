@@ -1,17 +1,17 @@
 # Google Analytics da VitrineCity
 
 Propriedade verificada: **Vitrine City**, `551657228`; fluxo web `15500793460`;
-ID público de medição `G-0V9KJQMH0V`. Não é uma chave secreta e não exige alteração do `.env`.
+ID público de medição `G-371KXJCRWH`. Não é uma chave secreta e não exige alteração do `.env`.
 
-O carregador também envia visualizações de página autorizadas para `G-371KXJCRWH` (propriedade VitrineCity |prime turbo). Os recibos de conversão continuam direcionados à propriedade anterior. As duas tags seguem as mesmas escolhas de consentimento nas páginas cobertas pelo carregador.
+O carregador envia visualizações de página e recibos de conversão autorizados somente para `G-371KXJCRWH` (propriedade VitrineCity |prime turbo). A tag segue as escolhas de consentimento nas páginas cobertas pelo carregador.
 
 O GitHub Pages prepara o carregador nas páginas públicas aprovadas antes da publicação. Artigos e perfis são agrupados por seção nos relatórios, e a preparação substitui a antiga tag direta dos vídeos de perfis pelo carregador com consentimento. Os Web Stories em AMP seguem fora dessa integração.
 
 ## Coleta e privacidade
 
 - Google carrega somente em `vitrinecity.com`/`www.vitrinecity.com`, nas rotas públicas explicitamente permitidas em `app/public/measurement-policy.js`.
-- A propriedade nova recebe uma visualização limitada sem cookies quando ainda não há escolha. O sinal da página usa a URL sem parâmetros de consulta e omite o referenciador informado pelo site. Publicidade, personalização e Google Signals ficam desativados na tag.
-- Cookies do Google e coleta na propriedade anterior exigem `vc_analytics_consent=accepted` e `vc_google_analytics_consent_v1=accepted`. Os critérios adicionais das conversões seguem abaixo.
+- A propriedade recebe uma visualização limitada sem cookies quando ainda não há escolha. O sinal da página usa a URL sem parâmetros de consulta e omite o referenciador informado pelo site. Publicidade, personalização e Google Signals ficam desativados na tag.
+- Cookies do Google e coleta na propriedade exigem `vc_analytics_consent=accepted` e `vc_google_analytics_consent_v1=accepted`. Os critérios adicionais das conversões seguem abaixo.
 - Cada carregamento autorizado envia um `page_view` manual. Títulos são genéricos, detalhes públicos são agrupados; consultas livres, fragmentos, campos de formulário, caminhos privados do referenciador e páginas de conta/administração não são enviados.
 - Somente identificadores UTM e `gclid` restritos a letras/números/hífen/underscore e 160 caracteres podem compor a URL medida. Não coloque dados pessoais em parâmetros de campanha.
 - **Métrica otimizada foi desativada no fluxo web em 05/09/2026**, para impedir captura automática de formulários, pesquisas, links e mudanças de histórico e evitar duplicação de visualizações. Não reativar sem nova revisão.

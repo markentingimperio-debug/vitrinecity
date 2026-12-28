@@ -1,7 +1,7 @@
 import { measurementContext } from './measurement-policy.js?v=20261228';
 import { flushReceipts, clearPendingReceipts } from './measurement-receipts.js';
 
-const existingStream = 'G-0V9KJQMH0V';
+
 const siteStream = 'G-371KXJCRWH';
 const context = measurementContext(location, document.referrer);
 
@@ -23,7 +23,7 @@ if (context && ['vitrinecity.com', 'www.vitrinecity.com'].includes(location.host
   window.gtag = function () { window.dataLayer.push(arguments); };
   const gtag = window.gtag;
   let choice = initialChoice;
-  let existingStreamStarted = false;
+  let acceptedStreamStarted = initialChoice === 'accepted';
   const page = choice === 'accepted' ? context : {
     page_location: context.page_location.split('?')[0],
     page_referrer: '',
@@ -31,7 +31,7 @@ if (context && ['vitrinecity.com', 'www.vitrinecity.com'].includes(location.host
   };
 
   // Start with analytics and advertising storage denied. The new stream receives
-  // a limited signal before a choice; explicit opt-out stops both streams.
+  // a limited signal before a choice; explicit opt-out stops the stream.
   gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
   gtag('set', 'ads_data_redaction', true);
   gtag('set', 'url_passthrough', false);
@@ -44,21 +44,21 @@ if (context && ['vitrinecity.com', 'www.vitrinecity.com'].includes(location.host
   }
 
   function flush() {
-    if (choice === 'accepted') void flushReceipts(gtag, context, existingStream);
+    if (choice === 'accepted') void flushReceipts(gtag, context, siteStream);
   }
 
   function syncConsent() {
     choice = measurementChoice();
     window[`ga-disable-${siteStream}`] = choice === 'essential';
-    window[`ga-disable-${existingStream}`] = choice !== 'accepted';
+    
     gtag('consent', 'update', { analytics_storage: choice === 'accepted' ? 'granted' : 'denied' });
     if (choice !== 'accepted') {
       clearPendingReceipts();
       return;
     }
-    if (!existingStreamStarted) {
-      existingStreamStarted = true;
-      pageView(existingStream, context);
+    if (!acceptedStreamStarted) {
+      acceptedStreamStarted = true;
+      pageView(siteStream, context);
     }
     flush();
   }
