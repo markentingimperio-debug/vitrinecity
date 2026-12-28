@@ -67,15 +67,90 @@
   .rodape { text-align: center; font-size: 15px; color: #555; padding: 0 16px 30px; }
   .rodape a { color: #1e6b34; }
 </style>
+<style>
+.thumb-video { display: block; position: relative; max-width: 640px; margin: 0 auto 18px; text-decoration: none; }
+.thumb-video img { width: 100%; border-radius: 12px; display: block; }
+.thumb-botao { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); background: #c4302b; color: #fff; font-size: 20px; font-weight: bold; padding: 13px 24px; border-radius: 999px; box-shadow: 0 2px 10px rgba(0,0,0,.4); white-space: nowrap; }
+.a-seguir { text-align: center; font-size: 17px; color: #444; margin: -4px 0 16px; }
+.vc-barra { position: fixed; left: 50%; transform: translate(-50%, 140%); bottom: 14px; width: min(680px, calc(100% - 20px)); background: #fff; border: 2px solid #1e6b34; border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,.28); z-index: 60; transition: transform .45s ease; padding: 10px 42px 10px 12px; }
+.vc-barra.visivel { transform: translate(-50%, 0); }
+.vc-barra .vc-x { position: absolute; top: 4px; right: 6px; background: none; border: 0; font-size: 17px; line-height: 1; color: #666; cursor: pointer; padding: 6px; }
+.vc-item { display: none; align-items: center; gap: 12px; text-decoration: none; color: #1c2a1a; }
+.vc-item.ativo { display: flex; }
+.vc-item img { width: 88px; height: 54px; object-fit: cover; border-radius: 8px; flex: none; background: #ddd; }
+.vc-txt { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.vc-txt small { font-size: 12px; color: #1e6b34; font-weight: bold; text-transform: uppercase; letter-spacing: .3px; }
+.vc-txt strong { font-size: 16px; line-height: 1.25; }
+.vc-benef { font-size: 14px; color: #555; }
+.vc-btn { flex: none; background: #1e6b34; color: #fff; font-weight: bold; padding: 9px 14px; border-radius: 9px; font-size: 15px; }
+</style>
 </head>
 <body>
   <div class="faixa azul"><h1>🎬 MADE IN COTIA - EP.41 - O TRABALHO DO SUPERVISOR, SUB-10 NO MORUMBIS E CUIDADO COM A SAÚDE</h1><p>São Paulo FC no YouTube</p></div>
   <main class="conteudo">
-    <div class="player yt"><iframe src="https://www.youtube-nocookie.com/embed/Xd_j0AnCYUM" title="MADE IN COTIA - EP.41 - O TRABALHO DO SUPERVISOR, SUB-10 NO MORUMBIS E CUIDADO COM A SAÚDE" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <div class="player yt"><iframe id="vc-player" src="https://www.youtube-nocookie.com/embed/Xd_j0AnCYUM?enablejsapi=1&rel=0" title="MADE IN COTIA - EP.41 - O TRABALHO DO SUPERVISOR, SUB-10 NO MORUMBIS E CUIDADO COM A SAÚDE" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <p class="a-seguir" id="vc-next">A seguir: <strong>ELEIÇÕES 2026 | SÃO PAULO FC</strong></p>
+    <script>
+    (function(){
+      var fila = [["1bba5dhxFpc", "ELEIÇÕES 2026 | SÃO PAULO FC"], ["ksWBWzNDw2g", "BOLETIM DO FEMININO: 04/12/2026 | SPFC PLAY"], ["fgRKLjhcgiQ", "O Palhinha do São Paulo ❤️🤍🖤"], ["gICtfa8Lv38", "OBRIGADO, PALHINHA!"], ["fi39teTKhQ8", "COLETIVA PÓS-JOGO: ATHLETICO-PR X SÃO PAULO | BRASILEIRÃO 2026"], ["gisexmYmh9A", "Memórias de um bicampeão mundial. 🤍"]];
+      var i = 0;
+      var aviso = document.getElementById("vc-next");
+      var tag = document.createElement("script");
+      tag.src = "https://www.youtube.com/iframe_api";
+      document.getElementsByTagName("head")[0].appendChild(tag);
+      window.onYouTubeIframeAPIReady = function(){
+        new YT.Player("vc-player", {events:{onStateChange: function(e){
+          if (e.data === YT.PlayerState.ENDED) {
+            if (window.vcBarra) { window.vcBarra(); }
+            if (i < fila.length) {
+              var prox = fila[i]; i++;
+              e.target.loadVideoById(prox[0]);
+              if (aviso) {
+                if (i < fila.length) { aviso.innerHTML = "A seguir: <strong>" + fila[i][1].replace(/</g, "&lt;") + "</strong>"; }
+                else { aviso.textContent = ""; }
+              }
+            }
+          }
+        }});
+      };
+    })();
+    </script>
     <p>Vídeo do canal MADE IN COTIA - EP.41 - O TRABALHO DO SUPERVISOR, SUB-10 NO MORUMBIS E CUIDADO COM A SAÚDE. Assista aqui mesmo, na Vitrine City, ou direto no YouTube.</p>
     <a class="botao botao-claro-azul" href="https://www.youtube.com/watch?v=Xd_j0AnCYUM" target="_blank" rel="noopener">▶️ Ver no YouTube</a>
     <a class="voltar" href="https://vitrinecity.com/perfis/sao-paulo-fc.html">← Voltar ao perfil</a>
   </main>
   <p class="rodape"><a href="https://vitrinecity.com">Vitrine City</a> · <a href="https://vitrinecity.com/perfis.html">Perfis Sociais</a></p>
+
+  <div class="vc-barra" id="vc-barra" aria-hidden="true"><button class="vc-x" id="vc-barra-x" type="button" aria-label="Fechar sugestões">✕</button><a class="vc-item ativo" href="https://vitrinecity.com/perfis/sao-paulo-fc/youtube-eleicoes-2026-sao-paulo-fc.html?origem=barra-sugestoes&amp;tipo=video&amp;destino=youtube-eleicoes-2026-sao-paulo-fc"><img src="https://i.ytimg.com/vi/1bba5dhxFpc/hqdefault.jpg" alt="" loading="lazy"><span class="vc-txt"><small>Você pode gostar deste vídeo</small><strong>ELEIÇÕES 2026 | SÃO PAULO FC</strong></span></a><a class="vc-item" href="https://vitrinecity.com/perfis/sao-paulo-fc/youtube-boletim-do-feminino-04-12-2026-spfc-play.html?origem=barra-sugestoes&amp;tipo=video&amp;destino=youtube-boletim-do-feminino-04-12-2026-spfc-play"><img src="https://i.ytimg.com/vi/ksWBWzNDw2g/hqdefault.jpg" alt="" loading="lazy"><span class="vc-txt"><small>Você pode gostar deste vídeo</small><strong>BOLETIM DO FEMININO: 04/12/2026 | SPFC PLAY</strong></span></a>
+  </div>
+  <script>
+  (function(){
+    var barra = document.getElementById("vc-barra");
+    if (!barra) return;
+    var fechada = false, mostrada = false, idx = 0;
+    var itens = barra.querySelectorAll(".vc-item");
+    function mostrar(){
+      if (fechada || mostrada) return;
+      mostrada = true;
+      barra.classList.add("visivel");
+      barra.setAttribute("aria-hidden", "false");
+      if (itens.length > 1) {
+        setInterval(function(){
+          if (fechada) return;
+          itens[idx].classList.remove("ativo");
+          idx = (idx + 1) % itens.length;
+          itens[idx].classList.add("ativo");
+        }, 12000);
+      }
+    }
+    window.vcBarra = mostrar;
+    setTimeout(mostrar, 30000);
+    document.getElementById("vc-barra-x").addEventListener("click", function(){
+      fechada = true;
+      barra.classList.remove("visivel");
+      barra.setAttribute("aria-hidden", "true");
+    });
+  })();
+  </script>
 </body>
 </html>
