@@ -122,11 +122,11 @@
       }
       if (choice === 'essential') { try { localStorage.removeItem('vc_measurement_pending_v1'); } catch {} }
       banner.remove(); style.remove(); activeBanner = null;
-      if (choice === 'accepted') { loadExperiment(); loadGoogle(); }
+      if (choice === 'accepted') { void loadExperiment(); loadGoogle(); }
     });
   };
   const consent = read('localStorage', CONSENT_KEY);
-  if (consent === 'accepted') loadExperiment();
+  if (consent === 'accepted') void loadExperiment();
   loadGoogle();
   const preferences = document.createElement('button');
   preferences.type = 'button'; preferences.textContent = 'Preferências de privacidade';

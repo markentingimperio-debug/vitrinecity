@@ -44,7 +44,7 @@ if (context && ['vitrinecity.com', 'www.vitrinecity.com'].includes(location.host
   }
 
   function flush() {
-    if (choice === 'accepted') flushReceipts(gtag, context, existingStream);
+    if (choice === 'accepted') void flushReceipts(gtag, context, existingStream);
   }
 
   function syncConsent() {
