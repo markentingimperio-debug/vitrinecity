@@ -1,0 +1,91 @@
+import unittest
+from collector import collect, number, write_private
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import json
+
+
+class CollectorTests(unittest.TestCase):
+    def test_dry_run_has_no_network(self):
+        def fail(*args):
+            self.fail("network called")
+        self.assertEqual(collect(["gsc", "ads", "youtube"], ["adubo"], request=fail)["observations"], [])
+
+    def test_live_requires_explicit_guard(self):
+        self.assertEqual(collect(["gsc"], [], live=True, env={})["sources"][0]["status"], "disabled")
+
+    def test_missing_credentials(self):
+        self.assertEqual(collect(["gsc"], [], live=True, env={"RADAR_ALLOW_LIVE":"YES"})["sources"][0]["status"], "blocked")
+
+    def test_gsc_market_period(self):
+        def mock(url, body, headers):
+            self.assertIn("searchAnalytics/query", url)
+            self.assertEqual(body["dimensionFilterGroups"][0]["filters"][0]["expression"], "bra")
+            self.assertEqual(body["startDate"], "2026-11-28")
+            self.assertEqual(body["endDate"], "2026-12-25")
+            return {"rows":[{"keys":["adubo"], "impressions":100,"clicks":5,"position":8}]}
+        r = collect(["gsc"], [], live=True, env={"RADAR_ALLOW_LIVE":"YES","RADAR_GSC_SITE":"sc-domain:example.org","RADAR_GSC_ACCESS_TOKEN":"test"}, today="2026-12-28", request=mock)
+        self.assertEqual(len(r["observations"]),2)
+        self.assertEqual(r["observations"][0]["language"],"und")
+        self.assertEqual(r["observations"][0]["metric_type"],"impressions")
+
+    def test_ads_estimate_and_no_mutation(self):
+        def mock(url, body, headers):
+            self.assertTrue(url.endswith(":generateKeywordHistoricalMetrics"))
+            self.assertEqual(body["geoTargetConstants"],["geoTargetConstants/2076"])
+            return {"results":[{"text":"adubo","keywordMetrics":{"avgMonthlySearches":"120","competitionIndex":60}},{"text":"missing","keywordMetrics":{}}]}
+        env={"RADAR_ALLOW_LIVE":"YES","RADAR_ADS_CUSTOMER_ID":"1234567890","RADAR_ADS_ACCESS_TOKEN":"test","RADAR_ADS_API_VERSION":"v26"}
+        rows=collect(["ads"],["adubo"],live=True,env=env,request=mock)["observations"]
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]["evidence_kind"],"provider_estimate")
+        self.assertEqual(rows[0]["metric"],120)
+        self.assertNotIn("competition",rows[0])
+
+    def test_oauth_refresh(self):
+        calls=[]
+        def mock(url, body=None, headers=None, form=False):
+            calls.append(url)
+            if form:
+                self.assertEqual(url,"https://oauth2.googleapis.com/token")
+                self.assertEqual(body["grant_type"],"refresh_token")
+                return {"access_token":"temporary"}
+            self.assertEqual(headers["Authorization"],"Bearer temporary")
+            return {"rows":[]}
+        env={"RADAR_ALLOW_LIVE":"YES","RADAR_GSC_SITE":"sc-domain:example.org",
+             "RADAR_GSC_OAUTH_CLIENT_ID":"id","RADAR_GSC_OAUTH_CLIENT_SECRET":"test",
+             "RADAR_GSC_REFRESH_TOKEN":"test"}
+        r=collect(["gsc"],[],live=True,env=env,request=mock)
+        self.assertEqual(r["sources"][0]["status"],"ok")
+        self.assertEqual(len(calls),2)
+
+    def test_youtube_never_volume(self):
+        r=collect(["youtube"],["adubo"],live=True,env={"RADAR_ALLOW_LIVE":"YES","RADAR_YOUTUBE_API_KEY":"test"},request=lambda url:{"pageInfo":{"totalResults":42}})
+        self.assertEqual(r["observations"][0]["evidence_kind"],"supply_proxy")
+        self.assertEqual(r["observations"][0]["metric_type"],"matching_video_results_estimate")
+
+    def test_failure_does_not_leak_secret(self):
+        def mock(*args):
+            raise RuntimeError("secret-token")
+        r=collect(["youtube"],["adubo"],live=True,env={"RADAR_ALLOW_LIVE":"YES","RADAR_YOUTUBE_API_KEY":"test"},request=mock)
+        self.assertNotIn("secret-token",json.dumps(r))
+        self.assertEqual(r["sources"][0]["status"],"failed")
+
+    def test_term_limit(self):
+        with self.assertRaises(ValueError):
+            collect(["youtube"],list(map(str,range(21))))
+
+    def test_zero_is_valid_missing_is_not(self):
+        self.assertEqual(number(0),0)
+        self.assertIsNone(number(None))
+        self.assertIsNone(number(float("nan")))
+
+    def test_private_output(self):
+        with TemporaryDirectory() as d:
+            path=Path(d)/"data.json"
+            write_private(path,{"ok":True})
+            self.assertEqual(json.loads(path.read_text()),{"ok":True})
+            self.assertEqual(path.stat().st_mode & 0o777,0o600)
+
+
+if __name__ == "__main__":
+    unittest.main()
