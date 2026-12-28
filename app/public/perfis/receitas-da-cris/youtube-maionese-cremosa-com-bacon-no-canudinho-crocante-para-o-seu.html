@@ -84,6 +84,14 @@
 .vc-benef { font-size: 14px; color: #555; }
 .vc-btn { flex: none; background: #1e6b34; color: #fff; font-weight: bold; padding: 9px 14px; border-radius: 9px; font-size: 15px; }
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-371KXJCRWH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-371KXJCRWH');
+</script>
 </head>
 <body>
   <div class="faixa azul"><h1>🎬 MAIONESE CREMOSA COM BACON NO CANUDINHO CROCANTE PARA O SEU NATAL!</h1><p>Receitas da Cris no YouTube</p></div>
@@ -94,21 +102,68 @@
     (function(){
       var fila = [["kLyxfjSK9kc", "TORTA GELADA DE MARACUJÁ COM CHOCOLATE - SOBREMESA CREMOSA E DELICIOSA! FÁCIL DE FAZER"], ["YyNjItNjFHc", "COM ESSE MANJAR DE COCO COM AMEIXAS NA TAÇA SEU NATAL VAI SER UM SUCESSO!"], ["VAEq9abKZt0", "TODO MUNDO VAI PEDIR ESSA RECEITA PARA O NATAL! SALADA DE MACARRÃO COM CALABRESA!"], ["-SPfopgtQCc", "ESSA MERENGADA DE MORANGO É DE COMER REZANDO! CREMOSA, GELADINHA E IRRESISTÍVEL! ESPECIAL DE NATAL"], ["BZkr1rLgPCE", "A SOBREMESA MAIS BARATA QUE EXISTE! ESPUMONE DAS ANTIGAS - CREMOSO E SUPER FÁCIL"], ["eevHtClnmjE", "TORTA SALGADA CATA-TUDO! MISTUROU, COLOCOU NA FORMA E LEVOU PRA ASSAR!"], ["zj9JYaU_CGM", "SOBREMESA NAPOLITANA NA TAÇA - 3 CAMADAS DE PURA CREMOSIDADE SUPER FÁCIL DE FAZER ESPECIAL DE NATAL"], ["Zlw6JfqOORg", "EMPADÃO DE FRANGO TAMANHO FAMÍLIA - MASSA PODRE QUE DERRETE NA BOCA - TAMPA MUITO FÁCIL DE FAZER"], ["ujz3WjvEmcQ", "BOLO NUVEM - A ESTRELA DO MOMENTO! RECHEADO COM BRIGADEIRO E COM NUVEM DE LEITE NINHO!"], ["EyF-vQMDxjM", "BOLO DE PRESTÍGIO MUITO RECHEADO! COM COCADA CREMOSA E CALDINHA DE CHOCOLATE"], ["vBHcWFn50zk", "CROQUETE DE FRANGO RECHEADO COM QUEIJO! FÁCIL, RÁPIDO E PRONTO EM 15 MINUTOS!"], ["yjyGSMdTUVY", "BOLO DE COCO TOALHA FELPUDA GELADO MOLHADINHO FACIL E RÁPIDO"], ["7yitq88yPK4", "A PIZZA DE FRIGIDEIRA MAIS GOSTOSA QUE VOCÊ VAI FAZER!"]];
       var i = 0;
+      var pendente = -1;
+      var player = null;
+      var cartao = null;
       var aviso = document.getElementById("vc-next");
+      function limpa(t){ return t.replace(/</g, "&lt;"); }
+      function atualizaAviso(){
+        if (!aviso) { return; }
+        if (i < fila.length) { aviso.innerHTML = "A seguir: <strong>" + limpa(fila[i][1]) + "</strong>"; }
+        else { aviso.textContent = ""; }
+      }
+      function escondeCartao(){ if (cartao) { cartao.style.display = "none"; } }
+      function mostraCartao(){
+        if (pendente < 0 || pendente >= fila.length) { return; }
+        if (!cartao) {
+          cartao = document.createElement("button");
+          cartao.id = "vc-next-btn";
+          cartao.type = "button";
+          cartao.style.cssText = "display:block;width:100%;margin:12px 0;padding:18px 14px;font-size:19px;font-weight:700;line-height:1.35;border:0;border-radius:12px;background:#d32f2f;color:#fff;cursor:pointer;";
+          cartao.addEventListener("click", function(){
+            escondeCartao();
+            if (player && pendente >= 0) {
+              try {
+                var vd = player.getVideoData ? player.getVideoData() : null;
+                if (!vd || vd.video_id !== fila[pendente][0]) { player.loadVideoById(fila[pendente][0]); }
+                player.playVideo();
+              } catch (e) {}
+            }
+          });
+          var ancora = aviso || document.querySelector(".player");
+          if (ancora && ancora.parentNode) { ancora.parentNode.insertBefore(cartao, ancora.nextSibling); }
+          else { document.body.appendChild(cartao); }
+        }
+        cartao.textContent = "▶ A seguir: " + fila[pendente][1] + " — toque para assistir";
+        cartao.style.display = "block";
+      }
+      function vigia(){
+        if (!player || pendente < 0) { return; }
+        var tocando = false;
+        try {
+          var st = player.getPlayerState();
+          tocando = (st === YT.PlayerState.PLAYING || st === YT.PlayerState.BUFFERING);
+        } catch (e) {}
+        if (tocando) { pendente = -1; escondeCartao(); }
+        else { mostraCartao(); }
+      }
+      function carregaProximo(){
+        if (!player || i >= fila.length) { return; }
+        pendente = i; i++;
+        try { player.loadVideoById(fila[pendente][0]); player.playVideo(); } catch (e) {}
+        atualizaAviso();
+        setTimeout(vigia, 3500);
+      }
       var tag = document.createElement("script");
       tag.src = "https://www.youtube.com/iframe_api";
       document.getElementsByTagName("head")[0].appendChild(tag);
       window.onYouTubeIframeAPIReady = function(){
-        new YT.Player("vc-player", {events:{onStateChange: function(e){
-          if (e.data === YT.PlayerState.ENDED) {
-            if (window.vcBarra) { window.vcBarra(); }
-            if (i < fila.length) {
-              var prox = fila[i]; i++;
-              e.target.loadVideoById(prox[0]);
-              if (aviso) {
-                if (i < fila.length) { aviso.innerHTML = "A seguir: <strong>" + fila[i][1].replace(/</g, "&lt;") + "</strong>"; }
-                else { aviso.textContent = ""; }
-              }
+        player = new YT.Player("vc-player", {events: {
+          onStateChange: function(e){
+            if (e.data === YT.PlayerState.PLAYING) { pendente = -1; escondeCartao(); }
+            if (e.data === YT.PlayerState.ENDED) {
+              if (window.vcBarra) { window.vcBarra(); }
+              carregaProximo();
             }
           }
         }});
