@@ -100,7 +100,7 @@ export function createWebStorySources({db,services=()=>[],courses=()=>[],publicD
     const head=html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1]||'';
     const title=htmlText(head.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1]);
     const summary=[...head.matchAll(/<meta\b[^>]*>/gi)].map(match=>htmlAttributes(match[0])).find(attrs=>attrs.name==='description')?.content||'';
-    const hero=html.match(/<section\b[^>]*class=["'][^"']*\bhome-hero\b[^"']*["'][^>]*>([\s\S]*?)<\/section>/i)?.[1]||'';
+    const hero=html.match(/<section\b[^>]*class=["'][^"']*\b(?:home-hero|hero)\b[^"']*["'][^>]*>([\s\S]*?)<\/section>/i)?.[1]||'';
     const accessNote=htmlText(hero.match(/<p\b[^>]*class=["'][^"']*\bhero-note\b[^"']*["'][^>]*>([\s\S]*?)<\/p>/i)?.[1]);
     const image=[...hero.matchAll(/<img\b[^>]*>/gi)].map(match=>htmlAttributes(match[0])).find(attrs=>attrs.class?.split(/\s+/).includes('hero-panorama'));
     if(!title||!summary||!hero)return [];

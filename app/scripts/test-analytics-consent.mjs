@@ -21,7 +21,11 @@ function page({ consent, googleConsent, conversionConsent, googleEnabled = false
     loadMeasurementModule: async () => ({ enqueueReceipts: values => receipts.push(...values) }),
     fetch: async (input, init) => { calls.push({ input, init }); return responseFactory?.(input) || { json: async () => ({ experiment: null }) }; } };
   sandbox.window = sandbox; vm.createContext(sandbox); vm.runInContext(source, sandbox);
-  return { sandbox, calls, elements, scripts, listeners, local, session, receipts };
+  function openPreferences() {
+    elements.find(e => e.textContent === 'Preferências de privacidade').click();
+    return elements.at(-1);
+  }
+  return { sandbox, calls, elements, scripts, listeners, local, session, receipts, openPreferences };
 }
 const settle = () => new Promise(resolve => setImmediate(resolve));
 test('no optional requests, tracking ID or headers before consent or for essentials', async () => {
@@ -29,7 +33,7 @@ test('no optional requests, tracking ID or headers before consent or for essenti
     const p = page({ consent }); await settle(); assert.equal(p.calls.length, 0); assert.equal(p.session.values.size, 0);
     await p.sandbox.fetch('/api/customer/register', { method: 'POST' });
     assert.equal(p.calls[0].init.headers, undefined);
-    if (!consent) { p.elements[0].click({ target: { dataset: { choice: 'essential' } } }); await settle(); assert.equal(p.calls.length, 1); }
+    if (!consent) { p.openPreferences().click({ target: { dataset: { choice: 'essential' } } }); await settle(); assert.equal(p.calls.length, 1); }
   }
 });
 test('accepted attribution survives navigation, omits referrer private path, and creates only one page view', async () => {
@@ -53,25 +57,27 @@ test('fetch instrumentation preserves Headers and Request options and never tags
 });
 test('storage failures do not break forms or bypass consent', async () => {
   const p = page({ blocked: true }); await p.sandbox.fetch('/api/customer/register', { method: 'POST' }); assert.equal(p.calls.length, 1); assert.equal(p.calls[0].init.headers, undefined);
-  p.elements[0].click({ target: { dataset: { choice: 'accepted' } } }); await settle(); assert.equal(p.calls.length, 1);
+  p.openPreferences().click({ target: { dataset: { choice: 'accepted' } } }); await settle(); assert.equal(p.calls.length, 1);
 });
 
-test('Google needs fresh named consent even when internal measurement was already accepted', async () => {
+test('the public loader starts without a prompt and preferences still control optional consent', async () => {
   const p = page({ consent: 'accepted', googleEnabled: true }); await settle();
-  assert.equal(p.scripts.length, 0); assert.match(p.elements[0].innerHTML, /Google Analytics/);
-  p.elements[0].click({ target: { dataset: { choice: 'accepted' } } }); await settle();
+  assert.equal(p.scripts.length, 1);
+  assert.equal(p.elements.some(e => e.id === 'vc-consent'), false);
+  const panel = p.openPreferences();
+  assert.match(panel.innerHTML, /Google Analytics/);
+  panel.click({ target: { dataset: { choice: 'accepted' } } }); await settle();
   assert.equal(p.local.getItem('vc_google_analytics_consent_v1'), 'accepted');
   assert.equal(p.scripts.length, 1); assert.equal(p.scripts[0].type, 'module');
   assert.match(p.scripts[0].src, /^\/google-analytics\.js\?/);
   assert.equal(p.calls.filter(c => c.input === '/api/analytics/events').length, 1);
-  p.elements.find(e => e.textContent === 'Preferências de privacidade').click();
-  p.elements.at(-1).click({ target: { dataset: { choice: 'essential' } } });
+  p.openPreferences().click({ target: { dataset: { choice: 'essential' } } });
   assert.equal(p.local.getItem('vc_google_analytics_consent_v1'), 'essential');
   assert.equal(p.local.getItem('vc_analytics_consent'), 'essential');
 });
 
-test('Google remains off for essentials, private routes and blocked storage', async () => {
-  for (const options of [{ consent: 'essential' }, { blocked: true }, { consent: 'accepted', googleConsent: 'essential' }]) {
+test('Google remains off for essentials and private routes', async () => {
+  for (const options of [{ consent: 'essential' }, { consent: 'accepted', googleConsent: 'essential' }]) {
     const p = page({ googleEnabled: true, ...options }); await settle(); assert.equal(p.scripts.length, 0);
   }
   const privatePage = page({ consent: 'accepted', googleConsent: 'accepted', href: 'https://vitrinecity.com/entrar.html' });
@@ -83,10 +89,11 @@ test('Google remains off for essentials, private routes and blocked storage', as
 
 test('conversion consent is fresh, follows same-origin APIs, and is never inferred from visit consent', async () => {
   const p = page({ consent: 'accepted', googleConsent: 'accepted', googleEnabled: true }); await settle();
-  assert.match(p.elements[0].innerHTML, /compras/);
+  const panel = p.openPreferences();
+  assert.match(panel.innerHTML, /compras/);
   await p.sandbox.fetch('/api/customer/register');
   assert.equal(p.calls.at(-1).init.headers.get('X-VC-Google-Analytics-Consent'), null);
-  p.elements[0].click({ target: { dataset: { choice: 'accepted' } } }); await settle();
+  panel.click({ target: { dataset: { choice: 'accepted' } } }); await settle();
   await p.sandbox.fetch('/api/marketplace/checkout');
   assert.equal(p.calls.at(-1).init.headers.get('X-VC-Google-Analytics-Consent'), 'accepted');
   await p.sandbox.fetch('https://third.example/api/orders');

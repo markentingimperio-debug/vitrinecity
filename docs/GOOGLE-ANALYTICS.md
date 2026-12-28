@@ -1,25 +1,29 @@
 # Google Analytics da VitrineCity
 
 Propriedade verificada: **Vitrine City**, `551657228`; fluxo web `15500793460`;
-ID público de medição `G-0V9KJQMH0V`. Não é uma chave secreta e não exige alteração do `.env`.
+ID público de medição `G-371KXJCRWH`. Não é uma chave secreta e não exige alteração do `.env`.
+
+O carregador envia visualizações de página e recibos de conversão autorizados somente para `G-371KXJCRWH` (propriedade VitrineCity |prime turbo). A tag segue as escolhas de consentimento nas páginas cobertas pelo carregador.
+
+O GitHub Pages prepara o carregador nas páginas públicas aprovadas antes da publicação. Artigos e perfis são agrupados por seção nos relatórios, e a preparação substitui a antiga tag direta dos vídeos de perfis pelo carregador com consentimento. Os Web Stories em AMP seguem fora dessa integração.
 
 ## Coleta e privacidade
 
 - Google carrega somente em `vitrinecity.com`/`www.vitrinecity.com`, nas rotas públicas explicitamente permitidas em `app/public/measurement-policy.js`.
-- Exige `vc_analytics_consent=accepted` **e** nova escolha `vc_google_analytics_consent_v1=accepted`. Uma autorização antiga da medição interna não autoriza silenciosamente o novo fornecedor.
-- Modo de consentimento básico: nenhuma requisição ao Google antes da autorização; publicidade, personalização e Google Signals desativados nesta tag.
+- A propriedade recebe uma visualização limitada sem cookies quando ainda não há escolha. O sinal da página usa a URL sem parâmetros de consulta e omite o referenciador informado pelo site. Publicidade, personalização e Google Signals ficam desativados na tag.
+- Cookies do Google e coleta na propriedade exigem `vc_analytics_consent=accepted` e `vc_google_analytics_consent_v1=accepted`. Os critérios adicionais das conversões seguem abaixo.
 - Cada carregamento autorizado envia um `page_view` manual. Títulos são genéricos, detalhes públicos são agrupados; consultas livres, fragmentos, campos de formulário, caminhos privados do referenciador e páginas de conta/administração não são enviados.
 - Somente identificadores UTM e `gclid` restritos a letras/números/hífen/underscore e 160 caracteres podem compor a URL medida. Não coloque dados pessoais em parâmetros de campanha.
 - **Métrica otimizada foi desativada no fluxo web em 05/09/2026**, para impedir captura automática de formulários, pesquisas, links e mudanças de histórico e evitar duplicação de visualizações. Não reativar sem nova revisão.
-- A opção “Preferências de privacidade”, nas páginas públicas medidas, permite escolher “Só essenciais”. O sinal documentado `ga-disable-G-0V9KJQMH0V` bloqueia a coleta posterior na página já aberta. Não apaga dados históricos do Google nem cookies já criados.
+- A opção “Preferências de privacidade” abre o controle mediante solicitação e permite escolher “Só essenciais”. Essa opção bloqueia as duas tags em novas páginas e desativa a coleta posterior do Google na página aberta. Não apaga dados históricos nem cookies já criados.
 - Os eventos internos de cadastro/CTA continuam separados. Não há importação de conversões para Google Ads, alterações de lances, públicos ou campanhas.
 
 ## Verificação e limites
 
 1. Rodar `node --test scripts/test-analytics-consent.mjs scripts/test-google-analytics.mjs` dentro de `app`; depois executar `ops/verify-release.sh` em imagem isolada.
 2. O build executa `prepare-public-highlights.js` para incluir o carregador nas páginas estáticas permitidas; o middleware cobre HTML público dinâmico. Inclusão idempotente.
-3. No navegador, confirmar ausência de `googletagmanager.com`/`google-analytics.com` antes de aceitar. Depois confirmar tag com o ID correto e `g/collect` de `page_view`, sem dados privados.
-4. Abrir o relatório **Tempo real** da propriedade `551657228`, distinguindo a visita controlada (`utm_source=codex_validation`) de tráfego comercial. Relatórios comuns podem demorar a processar.
+3. No navegador, confirmar que uma visita sem escolha envia o sinal limitado para `G-371KXJCRWH`. Confirmar que “Só essenciais” bloqueia a coleta posterior. A função de modelagem do GA4 depende do volume e da elegibilidade da propriedade.
+4. Abrir **Tempo real** na propriedade `552068667` e confirmar uma visita de teste com a medição autorizada. Os sinais sem cookies dependem da modelagem e não garantem um total no relatório Tempo real.
 
 Cliques de anúncios não equivalem a sessões medidas: recusa de cookies, bloqueadores e saída antes do carregamento reduzem a contagem. Visitas anteriores à instalação não são recuperadas retroativamente.
 

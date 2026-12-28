@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { injectPublicMeasurement } from './public-measurement.js';
 const publicRoot = fileURLToPath(new URL('./public', import.meta.url));
+const measurementOnly = process.argv.includes('--measurement-only');
 // Run during the image build so sendFile/static routes receive the same loader.
 function visit(dir) {
   for(const entry of fs.readdirSync(dir,{withFileTypes:true})) {
@@ -12,7 +13,7 @@ function visit(dir) {
     if(!entry.name.endsWith('.html'))continue;
     const original=fs.readFileSync(file,'utf8');
     let html=injectPublicMeasurement(original,'/'+path.relative(publicRoot,file).split(path.sep).join('/'));
-    if(/<\/body>/i.test(html)&&!html.includes('/global-market-banner.js'))html=html.replace(/<\/body>/i,'<script src="/global-market-banner.js?v=8" defer></script></body>');
+    if(!measurementOnly&&/<\/body>/i.test(html)&&!html.includes('/global-market-banner.js'))html=html.replace(/<\/body>/i,'<script src="/global-market-banner.js?v=8" defer></script></body>');
     if(html!==original)fs.writeFileSync(file,html);
   }
 }

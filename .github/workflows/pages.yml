@@ -19,6 +19,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Prepare analytics on public pages
+        run: node app/prepare-public-highlights.js --measurement-only
       - uses: actions/upload-pages-artifact@v3
         with:
           path: app/public

@@ -2760,7 +2760,7 @@
         }
       }
       function connectSocialLive() {
-        const stream = new EventSource('https://vitrinecity.onrender.com/api/social/live');
+        const stream = new EventSource('/api/social/live');
         stream.addEventListener('counts', (e) => {
           const count = JSON.parse(e.data).notifications || 0,
             badge = document.getElementById('notification-count');

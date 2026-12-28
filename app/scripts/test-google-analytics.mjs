@@ -31,6 +31,18 @@ test('injection covers static and dynamic HTML once and leaves private/non-HTML 
   assert.equal(injectPublicMeasurement('{"ok":true}', '/'), '{"ok":true}');
 });
 
+test('published profile videos use one consent loader and omit the legacy direct Google tag', () => {
+  const route = '/perfis/whindersson-nunes/youtube-trocar-o-presente-comedia-whinderssonnunes-standup.html';
+  const source = readFileSync(new URL('../public' + route, import.meta.url), 'utf8');
+  const page = injectPublicMeasurement(source, route);
+  assert.equal((page.match(/data-vc-google-analytics="enabled"/g) || []).length, 1);
+  assert.doesNotMatch(page, /googletagmanager\.com|gtag\('config'/);
+  assert.equal(injectPublicMeasurement(page, route), page);
+  assert.equal(measurementPage('/receitas/').path, '/receitas/');
+  assert.equal(measurementPage('/perfis/autor/video.html').path, '/perfis/detalhe');
+  assert.equal(measurementPage('/stories/video.html'), null);
+});
+
 const source = readFileSync(new URL('../public/google-analytics.js', import.meta.url), 'utf8').replace(/^import .*\r?\n/gm, '');
 function run({ consent = 'accepted', googleConsent = 'accepted', href = 'https://vitrinecity.com/?email=secret%40example.com&utm_source=meta', blocked = false } = {}) {
   const values = new Map([['vc_analytics_consent', consent], ['vc_google_analytics_consent_v1', googleConsent]]);
@@ -43,26 +55,42 @@ function run({ consent = 'accepted', googleConsent = 'accepted', href = 'https:/
   sandbox.window = sandbox; vm.createContext(sandbox); vm.runInContext('(() => {' + source + '})()', sandbox);
   return { sandbox, values, listeners, scripts };
 }
-test('basic consent mode makes no Google request without both permissions or outside public production pages', () => {
-  for (const options of [{ consent: null }, { consent: 'essential' }, { googleConsent: null }, { googleConsent: 'essential' }, { blocked: true }, { href: 'https://vitrinecity.com/entrar.html' }, { href: 'https://vitrinecity.com/admin.html' }, { href: 'http://localhost:3000/' }]) {
+test('Google stays off after explicit opt-out, when storage is blocked, and outside eligible production pages', () => {
+  for (const options of [{ consent: 'essential' }, { googleConsent: 'essential' }, { blocked: true }, { href: 'https://vitrinecity.com/entrar.html' }, { href: 'https://vitrinecity.com/admin.html' }, { href: 'http://localhost:3000/' }]) {
     const p = run(options); assert.equal(p.scripts.length, 0); assert.equal(p.sandbox.dataLayer, undefined);
   }
 });
+test('an unselected visitor sends only one limited view with storage denied', () => {
+  const p = run({ consent: null, googleConsent: null });
+  assert.equal(p.scripts.length, 1);
+  const entries = () => Array.from(p.sandbox.dataLayer, args => Array.from(args));
+  const views = () => entries().filter(entry => entry[0] === 'event');
+  assert.deepEqual(views().map(entry => entry[2].send_to), ['G-371KXJCRWH']);
+  assert.equal(views()[0][2].page_location, 'https://vitrinecity.com/');
+  assert.equal(views()[0][2].page_referrer, '');
+  assert.ok(entries().filter(entry => entry[0] === 'consent').every(entry => entry[2].analytics_storage === 'denied'));
+  p.values.set('vc_analytics_consent', 'accepted');
+  p.values.set('vc_google_analytics_consent_v1', 'accepted');
+  p.listeners['vc:measurement-consent']();
+  assert.deepEqual(views().map(entry => entry[2].send_to), ['G-371KXJCRWH', 'G-371KXJCRWH']);
+});
 test('one sanitized page view targets the verified stream, advertising features stay denied, revocation stops collection', () => {
   const p = run(); assert.equal(p.scripts.length, 1);
-  assert.equal(p.scripts[0].src, 'https://www.googletagmanager.com/gtag/js?id=G-0V9KJQMH0V');
+  assert.equal(p.scripts[0].src, 'https://www.googletagmanager.com/gtag/js?id=G-371KXJCRWH');
   assert.equal(p.scripts[0].referrerPolicy, 'strict-origin');
   const entries = p.sandbox.dataLayer.map(args => Array.from(args));
-  const config = entries.find(e => e[0] === 'config'); assert.equal(config[1], 'G-0V9KJQMH0V');
+  const config = entries.find(e => e[0] === 'config'); assert.equal(config[1], 'G-371KXJCRWH');
   assert.equal(config[2].send_page_view, false); assert.equal(config[2].allow_google_signals, false);
   assert.equal(config[2].allow_ad_personalization_signals, false);
   assert.equal(entries.find(e => e[0] === 'consent' && e[1] === 'default')[2].ad_storage, 'denied');
   const events = entries.filter(e => e[0] === 'event'); assert.equal(events.length, 1); assert.equal(events[0][1], 'page_view');
+  assert.equal(events[0][2].send_to, 'G-371KXJCRWH');
   assert.equal(events[0][2].page_location, 'https://vitrinecity.com/?utm_source=meta');
   assert.equal(events[0][2].page_referrer, 'https://ref.example');
   assert.doesNotMatch(JSON.stringify(entries), /secret|private|email/);
   vm.runInContext('(() => {' + source + '})()', p.sandbox);
   assert.equal(p.scripts.length, 1);
   p.values.set('vc_google_analytics_consent_v1', 'essential'); p.listeners['vc:measurement-consent']();
-  assert.equal(p.sandbox['ga-disable-G-0V9KJQMH0V'], true);
+  assert.equal(p.sandbox['ga-disable-G-371KXJCRWH'], true);
+  assert.equal(p.sandbox['ga-disable-G-371KXJCRWH'], true);
 });
