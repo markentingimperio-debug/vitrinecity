@@ -1,5 +1,8 @@
 import {toLegacyPublicPath} from './vitriny-public-routes.js';
 
+// Published editorial sections use a shared reporting path for their articles.
+const editorialSection = /^\/(achadinhos|artigos|beneficios|casa-e-limpeza|comparativos|culinaria|diretorio|fe|guias|guias-de-compra|jardinagem|oracoes|perfis|pesca-e-camping|plantas-de-casa|predadores|receitas|roteiros-de-plantas|sonhos)(?:\/([a-z0-9_-]+(?:\/[a-z0-9_-]+)*(?:\.html)?))?\/?$/;
+
 // Shared allowlist: unknown and private routes never load Google Analytics.
 export function measurementPage(pathname) {
   // Alias visits share their established page classification. This does not
@@ -10,8 +13,15 @@ export function measurementPage(pathname) {
     '/pesquisar.html', '/buscar.html', '/plantas-e-jardinagem', '/noticias', '/receitas', '/esportes',
     '/tecnologia', '/inteligencia-artificial', '/entretenimento', '/conteudo', '/livros',
     '/centro-educacional.html', '/para-empresas.html', '/portfolio', '/portfolio.html', '/solucoes.html', '/como-funciona.html',
-    '/sobre.html', '/contato.html', '/afiliados.html', '/porque-vitrinecity.html', '/ofertas', '/guias/plantas-em-vasos.html']);
+    '/sobre.html', '/contato.html', '/afiliados.html', '/porque-vitrinecity.html', '/ofertas', '/guias/plantas-em-vasos.html',
+    '/perfis.html', '/loja-agrotecnica.html']);
   if (fixed.has(pathname)) return { path: pathname === '/index.html' ? '/' : pathname, title: 'VitrineCity — ' + (pathname === '/' || pathname === '/index.html' ? 'Início' : pathname.replace(/^\//, '').replace(/\.html$/, '').replaceAll('-', ' ')) };
+  const editorial = pathname.match(editorialSection);
+  if (editorial) {
+    const [, section, entry] = editorial;
+    const detail = entry && entry !== 'index.html';
+    return { path: '/' + section + (detail ? '/detalhe' : '/'), title: 'VitrineCity — ' + section.replaceAll('-', ' ') };
+  }
   // Group public detail pages. Do not export user-authored slugs or store identifiers.
   for (const prefix of ['produto', 'ofertas', 'artigo', 'livro', 'loja', 'cidade']) {
     if (new RegExp(`^/${prefix}/[a-zA-Z0-9_/-]+$`).test(pathname)) return { path: `/${prefix}/detalhe`, title: `VitrineCity — ${prefix}` };

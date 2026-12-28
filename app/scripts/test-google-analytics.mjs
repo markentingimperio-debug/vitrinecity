@@ -31,6 +31,18 @@ test('injection covers static and dynamic HTML once and leaves private/non-HTML 
   assert.equal(injectPublicMeasurement('{"ok":true}', '/'), '{"ok":true}');
 });
 
+test('published profile videos use one consent loader and omit the legacy direct Google tag', () => {
+  const route = '/perfis/whindersson-nunes/youtube-trocar-o-presente-comedia-whinderssonnunes-standup.html';
+  const source = readFileSync(new URL('../public' + route, import.meta.url), 'utf8');
+  const page = injectPublicMeasurement(source, route);
+  assert.equal((page.match(/data-vc-google-analytics="enabled"/g) || []).length, 1);
+  assert.doesNotMatch(page, /googletagmanager\.com|gtag\('config'/);
+  assert.equal(injectPublicMeasurement(page, route), page);
+  assert.equal(measurementPage('/receitas/').path, '/receitas/');
+  assert.equal(measurementPage('/perfis/autor/video.html').path, '/perfis/detalhe');
+  assert.equal(measurementPage('/stories/video.html'), null);
+});
+
 const source = readFileSync(new URL('../public/google-analytics.js', import.meta.url), 'utf8').replace(/^import .*\r?\n/gm, '');
 function run({ consent = 'accepted', googleConsent = 'accepted', href = 'https://vitrinecity.com/?email=secret%40example.com&utm_source=meta', blocked = false } = {}) {
   const values = new Map([['vc_analytics_consent', consent], ['vc_google_analytics_consent_v1', googleConsent]]);

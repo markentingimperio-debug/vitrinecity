@@ -5,6 +5,8 @@ ID público de medição `G-0V9KJQMH0V`. Não é uma chave secreta e não exige 
 
 O carregador também envia visualizações de página autorizadas para `G-371KXJCRWH` (propriedade VitrineCity |prime turbo). Os recibos de conversão continuam direcionados à propriedade anterior. As duas tags seguem as mesmas escolhas de consentimento nas páginas cobertas pelo carregador.
 
+O GitHub Pages prepara o carregador nas páginas públicas aprovadas antes da publicação. Artigos e perfis são agrupados por seção nos relatórios, e a preparação substitui a antiga tag direta dos vídeos de perfis pelo carregador com consentimento. Os Web Stories em AMP seguem fora dessa integração.
+
 ## Coleta e privacidade
 
 - Google carrega somente em `vitrinecity.com`/`www.vitrinecity.com`, nas rotas públicas explicitamente permitidas em `app/public/measurement-policy.js`.
