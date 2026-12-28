@@ -11,7 +11,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-SOURCES = ("gsc", "ads", "youtube")
+SOURCES = ("gsc", "ads", "youtube", "bing")
 MAX_TERMS = 20
 MAX_RESPONSE = 8_000_000
 
@@ -157,6 +157,51 @@ def collect_youtube(env, terms, market, language, today, request):
     return [x for x in rows if x is not None]
 
 
+def collect_bing(env, today, request):
+    # Webmaster traffic is for an owned site, not search volume or a country report.
+    site = required(env, "RADAR_BING_SITE")
+    parsed = urllib.parse.urlsplit(site)
+    if (parsed.scheme != "https" or not parsed.hostname or parsed.username or
+            parsed.password or parsed.query or parsed.fragment):
+        raise ValueError("invalid Bing property URL")
+    params = {"siteUrl": site}
+    headers = {}
+    if env.get("RADAR_BING_ACCESS_TOKEN"):
+        headers["Authorization"] = "Bearer " + required(env, "RADAR_BING_ACCESS_TOKEN")
+        host = "www.bing.com"
+    else:
+        # Explicit fallback to the documented key authentication; never rotate keys.
+        params["apikey"] = required(env, "RADAR_BING_API_KEY")
+        host = "ssl.bing.com"
+    data = request("https://" + host + "/webmaster/api.svc/json/GetQueryStats?" +
+                   urllib.parse.urlencode(params), headers=headers)
+    if not isinstance(data, dict) or not isinstance(data.get("d"), list):
+        raise ValueError("unexpected Bing response")
+    rows = []
+    for item in data["d"][:2500]:
+        if not isinstance(item, dict) or not isinstance(item.get("Query"), str):
+            continue
+        # The provider exposes a date but does not document the aggregation window.
+        raw_date = item.get("Date")
+        match = re.fullmatch(r"/Date\((-?\d{1,13})([+-]\d{4})?\)/", raw_date or "") if isinstance(raw_date, str) else None
+        provider_date = None
+        if match:
+            try:
+                provider_date = dt.datetime.fromtimestamp(int(match.group(1)) / 1000, dt.timezone.utc).date().isoformat()
+            except (ValueError, OverflowError, OSError):
+                pass
+        for metric_type, field in (("impressions", "Impressions"), ("clicks", "Clicks")):
+            row = observation(item["Query"], "Bing Webmaster", metric_type,
+                              item.get(field), "GLOBAL", "und", None, None, today,
+                              evidence_kind="owned_site_metric", provider_date=provider_date,
+                              period_label="provider reporting date; aggregation window unspecified",
+                              position=number(item.get("AvgImpressionPosition")),
+                              completeness="top_rows_only")
+            if row is not None:
+                rows.append(row)
+    return rows
+
+
 def collect(sources, terms, market="BR", language="pt", live=False, env=None, request=http_json, today=None):
     env = os.environ if env is None else env
     today = today or dt.datetime.now(dt.timezone.utc).date().isoformat()
@@ -176,11 +221,15 @@ def collect(sources, terms, market="BR", language="pt", live=False, env=None, re
             status.append({"source": source, "status": "disabled"})
             continue
         try:
-            if source != "gsc" and not terms:
+            if source in ("ads", "youtube") and not terms:
                 raise ValueError("missing seed terms")
+            if source == "bing" and market != "GLOBAL":
+                status.append({"source": source, "status": "blocked", "reason": "Bing Webmaster requires GLOBAL market"})
+                continue
             found = (collect_gsc(env, market, today, request) if source == "gsc" else
                      collect_ads(env, terms, market, language, today, request) if source == "ads" else
-                     collect_youtube(env, terms, market, language, today, request))
+                     collect_youtube(env, terms, market, language, today, request) if source == "youtube" else
+                     collect_bing(env, today, request))
             rows.extend(found)
             status.append({"source": source, "status": "ok", "observations": len(found)})
         except ValueError as exc:

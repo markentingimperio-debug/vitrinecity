@@ -11,7 +11,7 @@ class CollectorTests(unittest.TestCase):
     def test_dry_run_has_no_network(self):
         def fail(*args):
             self.fail("network called")
-        self.assertEqual(collect(["gsc", "ads", "youtube"], ["adubo"], request=fail)["observations"], [])
+        self.assertEqual(collect(["gsc", "ads", "youtube", "bing"], ["adubo"], request=fail)["observations"], [])
 
     def test_live_requires_explicit_guard(self):
         self.assertEqual(collect(["gsc"], [], live=True, env={})["sources"][0]["status"], "disabled")
@@ -64,6 +64,49 @@ class CollectorTests(unittest.TestCase):
         r=collect(["youtube"],["adubo"],live=True,env={"RADAR_ALLOW_LIVE":"YES","RADAR_YOUTUBE_API_KEY":"test"},request=lambda url:{"pageInfo":{"totalResults":42}})
         self.assertEqual(r["observations"][0]["evidence_kind"],"supply_proxy")
         self.assertEqual(r["observations"][0]["metric_type"],"matching_video_results_estimate")
+
+    def test_bing_owned_site_global_and_read_only(self):
+        from urllib.parse import urlsplit, parse_qs
+        def mock(url, headers):
+            parts = urlsplit(url)
+            self.assertEqual(parts.hostname, "www.bing.com")
+            self.assertEqual(parts.path, "/webmaster/api.svc/json/GetQueryStats")
+            self.assertEqual(parse_qs(parts.query), {"siteUrl": ["https://example.org/"]})
+            self.assertEqual(headers, {"Authorization": "Bearer test"})
+            return {"d":[{"Query":"terra adubada","Date":"/Date(1316156400000-0700)/",
+                          "Clicks":0,"Impressions":100,"AvgImpressionPosition":17},
+                         {"Query":"sem dados"}]}
+        env={"RADAR_ALLOW_LIVE":"YES","RADAR_BING_SITE":"https://example.org/",
+             "RADAR_BING_ACCESS_TOKEN":"test"}
+        r=collect(["bing"],[],market="GLOBAL",live=True,env=env,request=mock)
+        self.assertEqual(r["sources"][0]["status"],"ok")
+        self.assertEqual(len(r["observations"]),2)
+        for row in r["observations"]:
+            self.assertEqual(row["source"],"Bing Webmaster")
+            self.assertEqual(row["market"],"GLOBAL")
+            self.assertEqual(row["language"],"und")
+            self.assertEqual(row["evidence_kind"],"owned_site_metric")
+            self.assertEqual(row["provider_date"],"2011-09-16")
+            self.assertIsNone(row["period_end"])
+        self.assertEqual(r["observations"][1]["metric"],0)
+
+    def test_bing_key_fallback_and_invalid_response(self):
+        def mock(url, headers):
+            self.assertIn("https://ssl.bing.com/webmaster/api.svc/json/GetQueryStats?",url)
+            self.assertIn("apikey=test-key",url)
+            self.assertEqual(headers,{})
+            return {"error":"test-key"}
+        r=collect(["bing"],[],market="GLOBAL",live=True,
+                  env={"RADAR_ALLOW_LIVE":"YES","RADAR_BING_SITE":"https://example.org/","RADAR_BING_API_KEY":"test-key"},request=mock)
+        self.assertEqual(r["sources"][0]["status"],"blocked")
+        self.assertNotIn("test-key",json.dumps(r))
+
+    def test_bing_rejects_country_filter(self):
+        def fail(*args, **kwargs):
+            self.fail("network should not be called")
+        r=collect(["bing"],[],market="BR",live=True,env={"RADAR_ALLOW_LIVE":"YES"},request=fail)
+        self.assertEqual(r["sources"][0]["status"],"blocked")
+        self.assertIn("GLOBAL",r["sources"][0]["reason"])
 
     def test_failure_does_not_leak_secret(self):
         def mock(*args):
