@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Vitrine City — as lojas da cidade num só lugar. Busque o que você procura ou toque em um assunto grande para entrar direto na loja.">
 <title>Vitrine City — Lojas da cidade</title>
+<link rel="stylesheet" href="/search-autocomplete.css">
 <link rel="canonical" href="https://vitrinecity.com/">
 <meta name="google-site-verification" content="BrOkIeJ9DIUp0NFFTsboBXGuqkp9tgLjY_75Txr8KCA">
 <meta name="p:domain_verify" content="1d393eaac78a9caf7a214fd97fdca129" />
@@ -150,6 +151,7 @@
   }
 
   .search-form{
+    position:relative;
     max-width:740px;
     margin:0 auto;
     display:flex;
@@ -444,7 +446,7 @@
     <h1 id="titulo-busca">O que você procura hoje?</h1>
     <p class="lead">Digite o que precisa abaixo ou toque em um dos assuntos grandes. Tudo simples e direto.</p>
 
-    <form class="search-form" id="busca-form" role="search" novalidate>
+    <form class="search-form" id="home-search" action="/pesquisar" role="search" novalidate>
       <label class="search-label" for="campo-busca">Buscar na Vitrine City</label>
       <input
         id="campo-busca"
@@ -458,6 +460,7 @@
         <button class="btn btn-primary" type="submit">Buscar</button>
         <button class="btn btn-clear" type="button" id="btn-limpar">Limpar</button>
       </div>
+      <ul id="home-search-suggestions" class="vc-autocomplete" hidden></ul>
     </form>
 
     <div class="quick-tips" aria-label="Sugestões rápidas de busca">
@@ -563,12 +566,14 @@
 <footer>
   <div><strong>Vitrine City</strong> · operada por Agrotécnica Consultoria e Vendas Ltda.</div>
   <div class="foot-links">
-    <a href="/loja">Catálogo de lojas</a>
+    <a href="/loja">Loja Oficial VitrineCity</a>
+    <a href="/entregas">VC Entregas</a>
     <a href="/descobrir">Descobrir</a>
     <a href="/cidade">A cidade</a>
     <a href="/multiverso?city=vitrine-city">Cidade 3D</a>
     <a href="/para-empresas.html">Para empresas</a>
     <a href="/solucoes">Serviços</a>
+    <a href="/portfolio">Portfólio</a>
     <a href="/privacy.html">Privacidade</a>
   </div>
 </footer>
@@ -601,7 +606,7 @@
     {titulo:"Colocar minha loja na Vitrine City", desc:"Informações oficiais para lojistas e empresas.", url:"/para-empresas.html", tags:"empresas lojista anunciar colocar minha loja vitrine"}
   ];
 
-  const form = document.getElementById("busca-form");
+  const form = document.getElementById("home-search");
   const input = document.getElementById("campo-busca");
   const clearBtn = document.getElementById("btn-limpar");
   const box = document.getElementById("caixa-resultados");
@@ -680,5 +685,6 @@
 })();
 </script>
 <script src="/analytics.js?v=conversions-20260905" data-vc-google-analytics="enabled" defer></script>
+<script src="/vitriny-home.js" defer></script>
 </body>
 </html>
