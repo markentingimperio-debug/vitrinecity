@@ -12,6 +12,14 @@
 <meta property="og:description" content="Henrique &amp; Juliano: perfil nas redes sociais, vídeos e publicações recentes reunidos na Vitrine City, com links para as redes oficiais.">
 <meta property="og:url" content="https://vitrinecity.com/perfis/henrique-e-juliano.html">
 <meta property="og:locale" content="pt_BR">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-371KXJCRWH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-371KXJCRWH');
+</script>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: Arial, Helvetica, sans-serif; background: #f4f7f2; color: #1c2a1a; line-height: 1.5; }
@@ -43,6 +51,21 @@
   .player.yt { max-width: 640px; }
   .player.yt iframe { aspect-ratio: 16/9; height: auto; }
   .player.vert iframe { aspect-ratio: 9/16; height: auto; }
+  .thumb-video { display: block; position: relative; max-width: 640px; margin: 0 auto 18px; text-decoration: none; }
+  .thumb-video img { width: 100%; border-radius: 12px; display: block; }
+  .thumb-botao { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); background: #c4302b; color: #fff; font-size: 20px; font-weight: bold; padding: 13px 24px; border-radius: 999px; box-shadow: 0 2px 10px rgba(0,0,0,.4); white-space: nowrap; }
+  .a-seguir { text-align: center; font-size: 17px; color: #444; margin: -4px 0 16px; }
+  .vc-barra { position: fixed; left: 50%; transform: translate(-50%, 140%); bottom: 14px; width: min(680px, calc(100% - 20px)); background: #fff; border: 2px solid #1e6b34; border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,.28); z-index: 60; transition: transform .45s ease; padding: 10px 42px 10px 12px; }
+  .vc-barra.visivel { transform: translate(-50%, 0); }
+  .vc-barra .vc-x { position: absolute; top: 4px; right: 6px; background: none; border: 0; font-size: 17px; line-height: 1; color: #666; cursor: pointer; padding: 6px; }
+  .vc-item { display: none; align-items: center; gap: 12px; text-decoration: none; color: #1c2a1a; }
+  .vc-item.ativo { display: flex; }
+  .vc-item img { width: 88px; height: 54px; object-fit: cover; border-radius: 8px; flex: none; background: #ddd; }
+  .vc-txt { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+  .vc-txt small { font-size: 12px; color: #1e6b34; font-weight: bold; text-transform: uppercase; letter-spacing: .3px; }
+  .vc-txt strong { font-size: 16px; line-height: 1.25; }
+  .vc-benef { font-size: 14px; color: #555; }
+  .vc-btn { flex: none; background: #1e6b34; color: #fff; font-weight: bold; padding: 9px 14px; border-radius: 9px; font-size: 15px; }
   .cta { background: #eaf3e6; border: 2px solid #1e6b34; border-radius: 14px; padding: 20px 16px; margin-top: 30px; text-align: center; }
   .cta.azul { background: #e8eef5; border-color: #173a5e; }
   .cta h2 { font-size: 23px; margin-bottom: 10px; }
@@ -62,6 +85,7 @@
     <a class="botao botao-claro-azul" href="https://www.instagram.com/henriqueejuliano" target="_blank" rel="noopener">📷 Instagram oficial</a>
     <h2 class="titulo-secao">Posts mais recentes</h2>
     <div class="grade">
+      <a class="cartao azul" href="https://vitrinecity.com/perfis/henrique-e-juliano/youtube-amizade-e-o-crlh.html"><img src="https://i.ytimg.com/vi/7HOoM0dx5VA/hqdefault.jpg" alt="amizade é o crlh 💔" loading="lazy"><span class="rede">YouTube</span><div class="tit">amizade é o crlh 💔</div><div class="meta">2026-12-29</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/henrique-e-juliano/youtube-henrique-juliano-mix-as-melhores-estacao-station.html"><img src="https://i.ytimg.com/vi/06G-Nvozuj4/hqdefault.jpg" alt="Henrique &amp; Juliano Mix As Melhores | Estação/Station" loading="lazy"><span class="rede">YouTube</span><div class="tit">Henrique &amp; Juliano Mix As Melhores | Estação/Station</div><div class="meta">2026-09-23</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/henrique-e-juliano/youtube-henrique-juliano-mix-24-horas.html"><img src="https://i.ytimg.com/vi/Wk7iUtq5zFA/hqdefault.jpg" alt="HENRIQUE &amp; JULIANO | MIX 24 HORAS" loading="lazy"><span class="rede">YouTube</span><div class="tit">HENRIQUE &amp; JULIANO | MIX 24 HORAS</div><div class="meta">2026-08-25</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/henrique-e-juliano/youtube-e-nada-melhor-que-aproveitar-o-fim-de-semana-ouvindo-romanti.html"><img src="https://i.ytimg.com/vi/jRfFSeNeXwY/hqdefault.jpg" alt="E nada melhor que aproveitar o fim de semana ouvindo “Romântico”. #ManifestoMusical" loading="lazy"><span class="rede">YouTube</span><div class="tit">E nada melhor que aproveitar o fim de semana ouvindo “Romântico”. #ManifestoMusical</div><div class="meta">2026-07-04</div></a>
@@ -76,7 +100,6 @@
       <a class="cartao azul" href="https://vitrinecity.com/perfis/henrique-e-juliano/youtube-tem-historia-que-precisa-acabar-pra-nao-machucar-mais-manife.html"><img src="https://i.ytimg.com/vi/_s6UAPha114/hqdefault.jpg" alt="Tem história que precisa acabar pra não machucar mais. 💔🎵 #manifestomusical #sertanejo #SejaEx" loading="lazy"><span class="rede">YouTube</span><div class="tit">Tem história que precisa acabar pra não machucar mais. 💔🎵 #manifestomusical #sertanejo #SejaEx</div><div class="meta">2026-01-12</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/henrique-e-juliano/youtube-sera-que-eu-mereco-tanto-amor-onde-eu-fui-pedra-voce-plantou.html"><img src="https://i.ytimg.com/vi/9K0YRxc8ey8/hqdefault.jpg" alt="Será que eu mereço tanto amor? Onde eu fui pedra você plantou flor... #Vida" loading="lazy"><span class="rede">YouTube</span><div class="tit">Será que eu mereço tanto amor? Onde eu fui pedra você plantou flor... #Vida</div><div class="meta">2026-01-05</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/henrique-e-juliano/youtube-turne-manifesto-musical-2026.html"><img src="https://i.ytimg.com/vi/B-Cmf90Xk2A/hqdefault.jpg" alt="TURNÊ MANIFESTO MUSICAL 2026" loading="lazy"><span class="rede">YouTube</span><div class="tit">TURNÊ MANIFESTO MUSICAL 2026</div><div class="meta">2026-01-04</div></a>
-      <a class="cartao azul" href="https://vitrinecity.com/perfis/henrique-e-juliano/youtube-que-se-eu-ligar-pra-minha-ultima-saudade-seu-telefone-nao-to.html"><img src="https://i.ytimg.com/vi/bwZHpBEkTuU/hqdefault.jpg" alt="Que se eu ligar pra minha última saudade Seu telefone não toca… #ÚltimaSaudade" loading="lazy"><span class="rede">YouTube</span><div class="tit">Que se eu ligar pra minha última saudade Seu telefone não toca… #ÚltimaSaudade</div><div class="meta">2025-08-26</div></a>
     </div>
     <div class="cta azul"><h2>Você também pode ter uma página assim</h2><p>Lojas, prestadores e criadores ganham uma página completa na Vitrine City, a cidade digital das lojas.</p><a class="botao botao-azul" href="https://vitrinecity.com">🏙️ Conhecer a Vitrine City</a></div>
   </main>
