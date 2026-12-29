@@ -12,6 +12,14 @@
 <meta property="og:description" content="Camila Barros: perfil nas redes sociais, vídeos e publicações recentes reunidos na Vitrine City, com links para as redes oficiais.">
 <meta property="og:url" content="https://vitrinecity.com/perfis/camila-barros.html">
 <meta property="og:locale" content="pt_BR">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-371KXJCRWH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-371KXJCRWH');
+</script>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: Arial, Helvetica, sans-serif; background: #f4f7f2; color: #1c2a1a; line-height: 1.5; }
@@ -43,6 +51,21 @@
   .player.yt { max-width: 640px; }
   .player.yt iframe { aspect-ratio: 16/9; height: auto; }
   .player.vert iframe { aspect-ratio: 9/16; height: auto; }
+  .thumb-video { display: block; position: relative; max-width: 640px; margin: 0 auto 18px; text-decoration: none; }
+  .thumb-video img { width: 100%; border-radius: 12px; display: block; }
+  .thumb-botao { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); background: #c4302b; color: #fff; font-size: 20px; font-weight: bold; padding: 13px 24px; border-radius: 999px; box-shadow: 0 2px 10px rgba(0,0,0,.4); white-space: nowrap; }
+  .a-seguir { text-align: center; font-size: 17px; color: #444; margin: -4px 0 16px; }
+  .vc-barra { position: fixed; left: 50%; transform: translate(-50%, 140%); bottom: 14px; width: min(680px, calc(100% - 20px)); background: #fff; border: 2px solid #1e6b34; border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,.28); z-index: 60; transition: transform .45s ease; padding: 10px 42px 10px 12px; }
+  .vc-barra.visivel { transform: translate(-50%, 0); }
+  .vc-barra .vc-x { position: absolute; top: 4px; right: 6px; background: none; border: 0; font-size: 17px; line-height: 1; color: #666; cursor: pointer; padding: 6px; }
+  .vc-item { display: none; align-items: center; gap: 12px; text-decoration: none; color: #1c2a1a; }
+  .vc-item.ativo { display: flex; }
+  .vc-item img { width: 88px; height: 54px; object-fit: cover; border-radius: 8px; flex: none; background: #ddd; }
+  .vc-txt { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+  .vc-txt small { font-size: 12px; color: #1e6b34; font-weight: bold; text-transform: uppercase; letter-spacing: .3px; }
+  .vc-txt strong { font-size: 16px; line-height: 1.25; }
+  .vc-benef { font-size: 14px; color: #555; }
+  .vc-btn { flex: none; background: #1e6b34; color: #fff; font-weight: bold; padding: 9px 14px; border-radius: 9px; font-size: 15px; }
   .cta { background: #eaf3e6; border: 2px solid #1e6b34; border-radius: 14px; padding: 20px 16px; margin-top: 30px; text-align: center; }
   .cta.azul { background: #e8eef5; border-color: #173a5e; }
   .cta h2 { font-size: 23px; margin-bottom: 10px; }
@@ -61,6 +84,7 @@
     <a class="botao botao-loja" style="background:#c4302b" href="https://www.youtube.com/@camilabarros" target="_blank" rel="noopener">▶️ YouTube oficial</a>
     <h2 class="titulo-secao">Posts mais recentes</h2>
     <div class="grade">
+      <a class="cartao azul" href="https://vitrinecity.com/perfis/camila-barros/youtube-voce-quer-atencao-ou-solucao.html"><img src="https://i.ytimg.com/vi/8HQKkOfdsOA/hqdefault.jpg" alt="Você quer atenção ou solução?" loading="lazy"><span class="rede">YouTube</span><div class="tit">Você quer atenção ou solução?</div><div class="meta">2026-12-29</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/camila-barros/youtube-nao-desista-de-orar-parte-2-camila-barros.html"><img src="https://i.ytimg.com/vi/ZWtvj7DZW3g/hqdefault.jpg" alt="NÃO DESISTA DE ORAR! - PARTE 2 | Camila Barros" loading="lazy"><span class="rede">YouTube</span><div class="tit">NÃO DESISTA DE ORAR! - PARTE 2 | Camila Barros</div><div class="meta">2026-12-25</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/camila-barros/youtube-deus-nao-te-enxerga-pelos-olhos-dos-outros.html"><img src="https://i.ytimg.com/vi/oQrFc_FyMBA/hqdefault.jpg" alt="Deus não te enxerga pelos olhos dos outros!" loading="lazy"><span class="rede">YouTube</span><div class="tit">Deus não te enxerga pelos olhos dos outros!</div><div class="meta">2026-12-24</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/camila-barros/youtube-nao-desista-de-orar-parte-1-camila-barros.html"><img src="https://i.ytimg.com/vi/_ulKhAbuDBg/hqdefault.jpg" alt="NÃO DESISTA DE ORAR! - PARTE 1 | Camila Barros" loading="lazy"><span class="rede">YouTube</span><div class="tit">NÃO DESISTA DE ORAR! - PARTE 1 | Camila Barros</div><div class="meta">2026-12-23</div></a>
@@ -75,7 +99,6 @@
       <a class="cartao azul" href="https://vitrinecity.com/perfis/camila-barros/youtube-voce-nao-esta-sozinha.html"><img src="https://i.ytimg.com/vi/Skubx5OpS8M/hqdefault.jpg" alt="Você não está sozinha!" loading="lazy"><span class="rede">YouTube</span><div class="tit">Você não está sozinha!</div><div class="meta">2026-12-08</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/camila-barros/youtube-pare-de-tentar-fazer-tudo-sozinho-camila-barros.html"><img src="https://i.ytimg.com/vi/QjC68eGU0kk/hqdefault.jpg" alt="PARE DE TENTAR FAZER TUDO SOZINHO! | Camila Barros" loading="lazy"><span class="rede">YouTube</span><div class="tit">PARE DE TENTAR FAZER TUDO SOZINHO! | Camila Barros</div><div class="meta">2026-12-04</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/camila-barros/youtube-continue-profetizando.html"><img src="https://i.ytimg.com/vi/5eJ2ArYRcw0/hqdefault.jpg" alt="Continue profetizando" loading="lazy"><span class="rede">YouTube</span><div class="tit">Continue profetizando</div><div class="meta">2026-12-03</div></a>
-      <a class="cartao azul" href="https://vitrinecity.com/perfis/camila-barros/youtube-deus-precisa-ser-sua-prioridade-camila-barros.html"><img src="https://i.ytimg.com/vi/yfLH1g5Jc2w/hqdefault.jpg" alt="DEUS PRECISA SER SUA PRIORIDADE! | Camila Barros" loading="lazy"><span class="rede">YouTube</span><div class="tit">DEUS PRECISA SER SUA PRIORIDADE! | Camila Barros</div><div class="meta">2026-12-02</div></a>
     </div>
     <div class="cta azul"><h2>Você também pode ter uma página assim</h2><p>Lojas, prestadores e criadores ganham uma página completa na Vitrine City, a cidade digital das lojas.</p><a class="botao botao-azul" href="https://vitrinecity.com">🏙️ Conhecer a Vitrine City</a></div>
   </main>
