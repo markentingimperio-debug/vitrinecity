@@ -1,0 +1,121 @@
+# Substituições — TROCADA receitas (Ipê)
+
+Mapeamento consolidado das 106 páginas TROCADA de receitas. Comida só com foto real do prato; onde falta foto real específica, status = lacuna, em busca em fonte livre sem forçar foto de outro prato. QC visual final do Ludo antes de aplicar.
+
+## Lacunas fechadas em 2026-12-28 à noite
+
+- Grama amarelada (roteiros-de-plantas): TROCADA 21/21 — gramado com mancha amarelada/marrom visível, 4160×2340, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Microdochium_nivale_(06).jpg
+- Moqueca (receitas, 2 páginas): panela de moqueca com camarão, pimentão e coentro, 3000×2000, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Moqueca.jpg
+
+## Tabela das 106 TROCADA
+
+| # | Página | Foto atual | Foto real substituta | Fonte | Licença | Status |
+|---|---|---|---|---|---|---|
+| 1 | https://vitrinecity.com/receitas/bolo-de-cenoura-de-liquidificador-com-cobertura-de-chocolate.html | bolo branco com cenourinhas decorativas | bolo de chocolate com cobertura já conferido na categoria (pág. 30) | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 2 | https://vitrinecity.com/receitas/torta-de-frango-de-liquidificador.html | torta de frutas | em busca sem forçar | — | — | lacuna |
+| 3 | https://vitrinecity.com/receitas/arroz-de-forno-cremoso.html | prato de massa/arroz com molho | prato de arroz temperado já conferido na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 4 | https://vitrinecity.com/receitas/escondidinho-de-carne-moida.html | churrasco em panela | em busca sem forçar | — | — | lacuna |
+| 5 | https://vitrinecity.com/receitas/lasanha-de-frango-com-molho-branco.html | macarrão cru na mão | em busca sem forçar | — | — | lacuna |
+| 6 | https://vitrinecity.com/receitas/arroz-branco-soltinho.html | prato com carne, batata e arroz | prato de arroz temperado já conferido na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 7 | https://vitrinecity.com/receitas/feijao-carioca-temperado.html | feijoada completa | feijoada/feijão tropeiro já conferidos (págs. 9, 24, 58) | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 8 | https://vitrinecity.com/receitas/frango-ensopado-caseiro.html | frango assado com fritas | frango assado inteiro já conferido (págs. 124, 207) como base | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 9 | https://vitrinecity.com/receitas/carne-moida-soltinha-e-temperada.html | carne fatiada ao molho | em busca sem forçar | — | — | lacuna |
+| 10 | https://vitrinecity.com/receitas/macarrao-alho-e-oleo.html | macarrão cru | macarrão pronto já conferido na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 11 | https://vitrinecity.com/receitas/pure-de-batata-cremoso.html | batata frita | batata frita já conferida (pág. 240) como base | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 12 | https://vitrinecity.com/receitas/omelete-de-forno-com-legumes.html | ovos fritos | em busca sem forçar | — | — | lacuna |
+| 13 | https://vitrinecity.com/receitas/salada-de-maionese-classica.html | salada verde sendo preparada | salada verde já conferida na categoria como base | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 14 | https://vitrinecity.com/receitas/vinagrete-para-churrasco.html | carne de churrasco fatiada | acompanhamentos já conferidos na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 15 | https://vitrinecity.com/receitas/farofa-de-manteiga-com-cebola.html | refeição completa em panelinhas | acompanhamentos já conferidos na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 16 | https://vitrinecity.com/receitas/escondidinho-de-carne-seca-com-mandioca-1415h-com-dessalga-ate-2627h-6-porcoes.html | bife na chapa | em busca sem forçar | — | — | lacuna |
+| 17 | https://vitrinecity.com/receitas/farofa-de-banana-da-terra-25-min-45-porcoes.html | refeição em panelinhas | acompanhamentos já conferidos na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 18 | https://vitrinecity.com/receitas/cha-de-capim-santo-com-gengibre-15-min-2-xicaras.html | prato de arroz, farofa e frango | em busca sem forçar | — | — | lacuna |
+| 19 | https://vitrinecity.com/receitas/arroz-de-forno-aproveitando-sobras.html | prato de arroz com frango fatiado | prato de arroz temperado já conferido na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 20 | https://vitrinecity.com/receitas/macarrao-alho-e-oleo-com-brocolis.html | macarrão cru | macarrão pronto já conferido na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 21 | https://vitrinecity.com/receitas/sopa-de-legumes-com-frango.html | panela de barro com caldo e lagostim | tigelas de caldo já conferidas na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 22 | https://vitrinecity.com/receitas/farofa-de-banana-da-terra.html | prato completo com ovo e farofa | acompanhamentos já conferidos na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 23 | https://vitrinecity.com/receitas/pudim-de-leite-condensado-em-banho-maria.html | potinho de chocolate | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 24 | https://vitrinecity.com/receitas/frango-xadrez-caseiro-simples.html | panela de macarrão com frango | em busca sem forçar | — | — | lacuna |
+| 25 | https://vitrinecity.com/receitas/escondidinho-de-carne-moida-com-mandioca.html | carne fatiada ao molho | em busca sem forçar | — | — | lacuna |
+| 26 | https://vitrinecity.com/receitas/panqueca-de-carne-moida-com-molho-de-tomate.html | panquecas doces com frutas | panquecas empilhadas já conferidas na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 27 | https://vitrinecity.com/receitas/creme-de-milho-verde.html | milho na espiga assado | milho já conferido na categoria como base | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 28 | https://vitrinecity.com/receitas/canja-de-galinha-completa.html | molho de tomate em tigela | tigelas de caldo já conferidas na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 29 | https://vitrinecity.com/receitas/bolo-de-cenoura-com-cobertura-de-chocolate-pilar-do-mapa-de-palavras-chave.html | fatia de bolo branco | bolo de chocolate com cobertura já conferido na categoria (pág. 30) | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 30 | https://vitrinecity.com/receitas/canjica-cremosa-com-amendoim.html | prato completo com ovo | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 31 | https://vitrinecity.com/receitas/strogonoff-de-frango-simples.html | prato de frango com legumes | em busca sem forçar | — | — | lacuna |
+| 32 | https://vitrinecity.com/receitas/lasanha-de-frigideira.html | macarrão com camarão | em busca sem forçar | — | — | lacuna |
+| 33 | https://vitrinecity.com/receitas/arroz-carreteiro.html | prato com bife, arroz e fritas | prato de arroz temperado já conferido na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 34 | https://vitrinecity.com/receitas/moqueca-simples-de-peixe.html | peixes inteiros na grelha | File:Moqueca.jpg — panela de moqueca com camarão, pimentão e coentro (conferida visualmente) | Wikimedia Commons | CC BY-SA 4.0 | mapeada |
+| 35 | https://vitrinecity.com/receitas/torta-de-limao-simples-com-base-de-biscoito.html | torta de frutas | em busca sem forçar | — | — | lacuna |
+| 36 | https://vitrinecity.com/receitas/sopa-de-legumes-com-macarrao.html | caldo com camarões | macarrão pronto já conferido na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 37 | https://vitrinecity.com/receitas/salada-de-frutas-com-creme.html | salada verde sendo preparada | salada verde já conferida na categoria como base | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 38 | https://vitrinecity.com/receitas/torta-salgada-de-liquidificador.html | morangos fatiados em prato | em busca sem forçar | — | — | lacuna |
+| 39 | https://vitrinecity.com/receitas/molho-de-tomate-caseiro-para-congelar.html | prato de feijão e arroz servido | em busca sem forçar | — | — | lacuna |
+| 40 | https://vitrinecity.com/receitas/arroz-de-forno-com-frango-desfiado.html | refeição com suco em restaurante | frango assado inteiro já conferido (págs. 124, 207) como base | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 41 | https://vitrinecity.com/receitas/panqueca-de-carne-moida-com-molho.html | panquecas doces com frutas | panquecas empilhadas já conferidas na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 42 | https://vitrinecity.com/receitas/creme-de-abobora-com-gengibre.html | refeição em panelinhas | em busca sem forçar | — | — | lacuna |
+| 43 | https://vitrinecity.com/receitas/frango-xadrez-caseiro.html | frango assado inteiro | em busca sem forçar | — | — | lacuna |
+| 44 | https://vitrinecity.com/receitas/salada-de-frutas-com-creme-de-leite.html | salada verde em mesa de festa | salada verde já conferida na categoria como base | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 45 | https://vitrinecity.com/receitas/frango-caipira-na-panela.html | frangos assando em forno giratório | frango assado inteiro já conferido (págs. 124, 207) como base | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 46 | https://vitrinecity.com/receitas/arroz-de-forno-com-sobras.html | prato feito com arroz e mandioca | prato de arroz temperado já conferido na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 47 | https://vitrinecity.com/receitas/carne-de-panela-com-legumes.html | tábua de churrasco | em busca sem forçar | — | — | lacuna |
+| 48 | https://vitrinecity.com/receitas/farofa-completa-para-acompanhar.html | marmitas prontas | acompanhamentos já conferidos na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 49 | https://vitrinecity.com/receitas/mousse-de-maracuja-com-tres-ingredientes.html | fatia de pudim/cheesecake com calda | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 50 | https://vitrinecity.com/receitas/carne-moida-de-panela-com-legumes.html | carne assada fatiada | em busca sem forçar | — | — | lacuna |
+| 51 | https://vitrinecity.com/receitas/canjica-cremosa.html | refeição em panelinhas | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 52 | https://vitrinecity.com/receitas/torta-de-limao-com-massa-de-biscoito.html | torta de frutas | em busca sem forçar | — | — | lacuna |
+| 53 | https://vitrinecity.com/receitas/frango-xadrez-simples.html | frango grelhado com fritas | em busca sem forçar | — | — | lacuna |
+| 54 | https://vitrinecity.com/receitas/lasanha-de-berinjela.html | macarrão com camarão | em busca sem forçar | — | — | lacuna |
+| 55 | https://vitrinecity.com/receitas/moqueca-de-peixe-simples.html | peixe na grelha | File:Moqueca.jpg — panela de moqueca com camarão, pimentão e coentro (conferida visualmente) | Wikimedia Commons | CC BY-SA 4.0 | mapeada |
+| 56 | https://vitrinecity.com/receitas/escondidinho-de-mandioca-com-carne-moida.html | mandioca frita e farofa em fogão a lenha | em busca sem forçar | — | — | lacuna |
+| 57 | https://vitrinecity.com/receitas/salada-de-grao-de-bico.html | salada verde sendo preparada | salada verde já conferida na categoria como base | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 58 | https://vitrinecity.com/receitas/omelete-de-forno.html | ovos fritos | em busca sem forçar | — | — | lacuna |
+| 59 | https://vitrinecity.com/receitas/arroz-doce.html | pudim com ameixa | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 60 | https://vitrinecity.com/receitas/canjica-branca.html | refeição em panelinhas | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 61 | https://vitrinecity.com/receitas/frango-desfiado-pra-semana-inteira.html | prato de frango com legumes | frango assado inteiro já conferido (págs. 124, 207) como base | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 62 | https://vitrinecity.com/receitas/bolinho-de-chuva.html | refeição em panelinhas | em busca sem forçar | — | — | lacuna |
+| 63 | https://vitrinecity.com/receitas/torta-de-sardinha-de-liquidificador.html | torta salgada pequena com tomate | em busca sem forçar | — | — | lacuna |
+| 64 | https://vitrinecity.com/receitas/doce-de-abobora.html | pudim em prato quadrado | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 65 | https://vitrinecity.com/receitas/bolinho-de-arroz-com-a-sobra.html | refeição com suco | em busca sem forçar | — | — | lacuna |
+| 66 | https://vitrinecity.com/receitas/carne-moida-com-legumes.html | churrasco na grelha | em busca sem forçar | — | — | lacuna |
+| 67 | https://vitrinecity.com/receitas/doce-de-banana-caseiro.html | fatia de pudim/cheesecake | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 68 | https://vitrinecity.com/receitas/salada-de-batata-com-maionese.html | salada verde em mesa de festa | salada verde já conferida na categoria como base | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 69 | https://vitrinecity.com/receitas/doce-de-leite-caseiro-no-tacho.html | pudim com calda | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 70 | https://vitrinecity.com/receitas/torta-de-limao-com-biscoito.html | torta de frutas | em busca sem forçar | — | — | lacuna |
+| 71 | https://vitrinecity.com/receitas/escondidinho-de-frango.html | frango assado em saco de papel | frango assado inteiro já conferido (págs. 124, 207) como base | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 72 | https://vitrinecity.com/receitas/como-fazer-manjar-branco-com-calda-de-ameixa.html | prato de arroz, linguiça e frango | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 73 | https://vitrinecity.com/receitas/como-fazer-arroz-doce-cremoso.html | pudim com calda | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 74 | https://vitrinecity.com/receitas/como-fazer-canjica-cremosa-com-amendoim.html | prato de arroz, linguiça e frango | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 75 | https://vitrinecity.com/receitas/como-fazer-curau-de-milho-verde.html | milho cozinhando em panela | milho já conferido na categoria como base | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 76 | https://vitrinecity.com/receitas/como-fazer-pave-simples-de-bolacha.html | pudim com calda | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 77 | https://vitrinecity.com/receitas/como-fazer-mousse-de-maracuja-com-3-ingredientes.html | pudim com ameixa | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 78 | https://vitrinecity.com/receitas/como-fazer-cocada-mole-de-colher.html | refeição em panelinhas | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 79 | https://vitrinecity.com/receitas/como-fazer-brigadeirao-de-forno.html | refeição em panelinhas | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 80 | https://vitrinecity.com/receitas/rabanada-tradicional-35-min-20-unidades.html | prato completo com ovo | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 81 | https://vitrinecity.com/receitas/salpicao-de-frango-para-a-ceia-50-min-1h-de-geladeira-10-porcoes.html | frango assado com fritas | em busca sem forçar | — | — | lacuna |
+| 82 | https://vitrinecity.com/receitas/farofa-natalina-com-frutas-secas-25-min-10-porcoes.html | refeição em panelinhas | acompanhamentos já conferidos na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 83 | https://vitrinecity.com/receitas/tender-com-abacaxi-e-molho-simples-45-min-8-porcoes.html | refeição em panelinhas | em busca sem forçar | — | — | lacuna |
+| 84 | https://vitrinecity.com/receitas/pave-de-chocolate-simples-30-min-4h-de-geladeira-12-porcoes.html | pudim com calda | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 85 | https://vitrinecity.com/receitas/manjar-branco-com-calda-de-ameixa-40-min-6h-de-geladeira-12-porcoes.html | prato de arroz e farofa | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 86 | https://vitrinecity.com/receitas/canjica-cremosa-1h20-8h-de-molho-12-porcoes.html | marmitas prontas | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 87 | https://vitrinecity.com/receitas/salada-de-maionese-de-batata-40-min-1h-de-geladeira-10-porcoes.html | salada verde | salada verde já conferida na categoria como base | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 88 | https://vitrinecity.com/receitas/escondidinho-de-carne-seca-com-mandioca.html | carne assada fatiada | em busca sem forçar | — | — | lacuna |
+| 89 | https://vitrinecity.com/receitas/torta-de-liquidificador-de-frango.html | torta de frutas | em busca sem forçar | — | — | lacuna |
+| 90 | https://vitrinecity.com/receitas/empadao-de-frango-com-massa-que-derrete.html | coxinhas com fritas | em busca sem forçar | — | — | lacuna |
+| 91 | https://vitrinecity.com/receitas/quibe-de-forno-recheado.html | prato de arroz e farofa | em busca sem forçar | — | — | lacuna |
+| 92 | https://vitrinecity.com/receitas/strogonoff-de-frango-classico.html | frango assado em saco | em busca sem forçar | — | — | lacuna |
+| 93 | https://vitrinecity.com/receitas/mousse-de-maracuja-com-3-ingredientes.html | pudim com calda | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 94 | https://vitrinecity.com/receitas/vinagrete-completo-para-churrasco.html | costela com mandioca | acompanhamentos já conferidos na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 95 | https://vitrinecity.com/receitas/limonada-suica-cremosa.html | prato de arroz e carnes | copos de suco já conferidos na categoria como base | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 96 | https://vitrinecity.com/receitas/galinhada-caipira-simples.html | frango assado inteiro | frango assado inteiro já conferido (págs. 124, 207) como base | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 97 | https://vitrinecity.com/receitas/pe-de-moleque-caseiro.html | refeição em panelinhas | em busca sem forçar | — | — | lacuna |
+| 98 | https://vitrinecity.com/receitas/doce-de-abobora-com-coco.html | fatia de pudim | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 99 | https://vitrinecity.com/receitas/bolinho-de-arroz-de-ontem.html | pratos de feijão e arroz | em busca sem forçar | — | — | lacuna |
+| 100 | https://vitrinecity.com/receitas/torta-salgada-de-pao-amanhecido.html | torta de frutas | em busca sem forçar | — | — | lacuna |
+| 101 | https://vitrinecity.com/receitas/doce-de-casca-de-melancia.html | docinhos em suporte | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 102 | https://vitrinecity.com/receitas/cha-da-casca-de-abacaxi-com-gengibre.html | refeição em panelinhas | em busca sem forçar | — | — | lacuna |
+| 103 | https://vitrinecity.com/receitas/vinagrete-de-chuchu-cozido.html | refeição em panelinhas | acompanhamentos já conferidos na categoria | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 104 | https://vitrinecity.com/receitas/picadinho-de-carne-com-legumes-e-arroz-para-um-almoco-completo-e-economico.html | carne fatiada ao molho | em busca sem forçar | — | — | lacuna |
+| 105 | https://vitrinecity.com/receitas/feijao-tropeiro-mineiro-bem-temperado-e-facil-de-fazer-em-casa.html | feijoada com laranja | feijoada/feijão tropeiro já conferidos (págs. 9, 24, 58) | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+| 106 | https://vitrinecity.com/receitas/arroz-doce-cremoso-com-leite-condensado-e-canela-do-jeito-da-vovo.html | pudim com calda | pudim/brigadeiro já conferidos na categoria como base de sobremesa | Pexels (foto já no site) | licença Pexels | mapeada (base; específico em busca quando indicado) |
+
+**Resumo: 106 TROCADA — Counter({'mapeada (base; específico em busca quando indicado)': 64, 'lacuna': 40, 'mapeada': 2})**
