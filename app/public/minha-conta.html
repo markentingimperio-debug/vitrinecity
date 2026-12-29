@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Minha conta — VitrineCity</title>
+<meta name="description" content="Seus dados serão preenchidos automaticamente no checkout. Você sempre confirmará antes de comprar.">
     <style>
       :root {
         --navy: #071f4b;
@@ -212,7 +213,7 @@
           const [storesResponse,favoritesResponse]=await Promise.all([fetch('/api/marketplace/stores'),fetch('/api/customer/favorite-stores')]),storesData=await storesResponse.json(),favoritesData=await favoritesResponse.json();
           favoriteStores=new Set(favoritesData.references||[]);
           const items=storesData.stores||[];
-          accountStores.innerHTML=items.map(store=>`<article class="store-card"><img src="${esc(store.image_url)}" alt="${esc(store.business_name)}" onerror="this.onerror=null;this.src='/assets/store-seed/utilidades.svg'"><div class="store-copy"><h3>${esc(store.business_name)}</h3><p>${esc(store.description||`${store.product_count} produtos disponíveis`)}</p><div class="store-actions"><a class="button" href="${esc(store.path)}">${store.open?'Comprar agora':'Ver loja'}</a><button class="button favorite ${favoriteStores.has(store.order_reference)?'active':''}" type="button" data-favorite="${esc(store.order_reference)}">${favoriteStores.has(store.order_reference)?'♥ Favorita':'♡ Salvar favorita'}</button></div></div></article>`).join('')||'<p>Nenhuma loja disponível agora.</p>';
+          accountStores.innerHTML=items.map(store=>`<article class="store-card"><img src="${esc(store.image_url)}" alt="${esc(store.business_name)}" onerror="this.onerror=null;this.src='/assets/store-seed/utilidades.svg'" width="400" height="260" decoding="async" loading="lazy"><div class="store-copy"><h3>${esc(store.business_name)}</h3><p>${esc(store.description||`${store.product_count} produtos disponíveis`)}</p><div class="store-actions"><a class="button" href="${esc(store.path)}">${store.open?'Comprar agora':'Ver loja'}</a><button class="button favorite ${favoriteStores.has(store.order_reference)?'active':''}" type="button" data-favorite="${esc(store.order_reference)}">${favoriteStores.has(store.order_reference)?'♥ Favorita':'♡ Salvar favorita'}</button></div></div></article>`).join('')||'<p>Nenhuma loja disponível agora.</p>';
         }catch{accountStores.innerHTML='<p>Não foi possível carregar as lojas agora.</p>';}
       }
       accountStores.onclick=async event=>{const button=event.target.closest('[data-favorite]');if(!button)return;const reference=button.dataset.favorite,isFavorite=favoriteStores.has(reference);button.disabled=true;try{await request('/api/customer/favorite-stores/'+encodeURIComponent(reference),{method:isFavorite?'DELETE':'PUT'});if(isFavorite)favoriteStores.delete(reference);else favoriteStores.add(reference);button.classList.toggle('active',!isFavorite);button.textContent=isFavorite?'♡ Salvar favorita':'♥ Favorita';}catch(error){alert(error.message)}finally{button.disabled=false}};
