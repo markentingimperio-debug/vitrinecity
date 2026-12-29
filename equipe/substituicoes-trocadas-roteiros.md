@@ -5,7 +5,7 @@ Foto real conferida visualmente contra o tema, fonte e licença. QC visual final
 | Página | Foto substituta | Licença |
 |---|---|---|
 | orquidea-por-que-a-terra-comum-pode-ser-um-problema | plantas-de-casa/orquidea-01.webp | CC BY-SA 4.0 |
-| grama-amarelada-nem-sempre-falta-adubo | EM BUSCA (candidata yellow patch reprovada: manchas pouco visíveis, número de catálogo) | — |
+| grama-amarelada-nem-sempre-falta-adubo | gramado com mancha amarelada/marrom visível — File:Microdochium nivale (06).jpg | CC BY 2.0 |
 | horta-de-temperos-na-janela-da-cozinha | salsinha em vaso (Starr-080731-9588) | CC BY 3.0 US |
 | como-separar-as-mudinhas-da-babosa | babosas jovens no solo | CC BY-SA 3.0 IT |
 | plantas-que-gostam-de-viver-no-banheiro | plantas-de-casa/samambaia-01.webp | CC BY-SA 3.0 |
@@ -26,4 +26,4 @@ Foto real conferida visualmente contra o tema, fonte e licença. QC visual final
 | como-fazer-muda-de-goiaba-por-estaquia | folhas e flor de goiabeira | CC BY-SA 4.0 |
 | como-regar-suculenta-sem-matar-a-planta | plantas-de-casa/suculentas-01.webp | CC BY-SA 4.0 |
 
-20/21 aplicadas para QC; grama amarelada em busca em paralelo.
+21/21 aplicadas para QC.
