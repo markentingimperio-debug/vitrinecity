@@ -21,6 +21,10 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Prepare analytics on public pages
         run: node app/prepare-public-highlights.js --measurement-only
+      - name: Regenerate RSS feeds and static search index
+        run: |
+          python3 scripts/generate-rss-feeds.py
+          python3 scripts/build-search-index.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: app/public

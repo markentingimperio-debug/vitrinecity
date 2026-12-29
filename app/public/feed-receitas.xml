@@ -3,9 +3,9 @@
 <channel>
 <title>Vitrine City — Receitas</title>
 <link>https://vitrinecity.com/receitas/</link>
-<description>Receitas caseiras recentes da Vitrine City.</description>
+<description>Receitas caseiras passo a passo da Vitrine City.</description>
 <language>pt-BR</language>
-<lastBuildDate>Tue, 29 Dec 2026 18:20:25 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 12:00:00 GMT</lastBuildDate>
 <atom:link href="https://vitrinecity.com/feed-receitas.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Vitamina de Frutas da Estação: Receita e Dicas Práticas</title>
@@ -13,9 +13,19 @@
 <guid isPermaLink="true">https://vitrinecity.com/receitas/vitamina-de-frutas-da-estacao.html</guid>
 <description>Aprenda a fazer uma deliciosa vitamina de frutas da estação com receitas práticas e dicas úteis para o dia a dia.</description>
 <category>receitas</category>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/31856212/pexels-photo-31856212/free-photo-of-barraca-de-sucos-de-rua-colorida-com-frutas-frescas.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/31856212/pexels-photo-31856212/free-photo-of-barraca-de-sucos-de-rua-colorida-com-frutas-frescas.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
+<pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/31856212/pexels-photo-31856212/free-photo-of-barraca-de-sucos-de-rua-colorida-com-frutas-frescas.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/31856212/pexels-photo-31856212/free-photo-of-barraca-de-sucos-de-rua-colorida-com-frutas-frescas.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Bolo de Banana com Aveia Fofinho: Receita Simples e Caseira</title>
+<link>https://vitrinecity.com/receitas/bolo-de-banana-com-aveia.html</link>
+<guid isPermaLink="true">https://vitrinecity.com/receitas/bolo-de-banana-com-aveia.html</guid>
+<description>Bolo de banana com aveia fofinho, fácil de fazer e com medidas caseiras. Passo a passo completo, dicas pra não errar e variações gostosas.</description>
+<category>receitas</category>
+<pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/18852482/pexels-photo-18852482/free-photo-of-sobremesa-doce-bala-agradavel.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/18852482/pexels-photo-18852482/free-photo-of-sobremesa-doce-bala-agradavel.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Vitamina de Banana com Aveia: Receita Simples e Deliciosa</title>
@@ -23,9 +33,19 @@
 <guid isPermaLink="true">https://vitrinecity.com/receitas/vitamina-de-banana-com-aveia.html</guid>
 <description>Aprenda a fazer uma vitamina de banana com aveia gostosa, nutritiva e fácil. Ideal para um lanche saudável no seu dia a dia!</description>
 <category>receitas</category>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/10895942/pexels-photo-10895942.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/10895942/pexels-photo-10895942.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
+<pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/10895942/pexels-photo-10895942.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/10895942/pexels-photo-10895942.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Arroz de Forno com o Que Tiver na Geladeira</title>
+<link>https://vitrinecity.com/receitas/arroz-de-forno-com-o-que-tiver-na-geladeira.html</link>
+<guid isPermaLink="true">https://vitrinecity.com/receitas/arroz-de-forno-com-o-que-tiver-na-geladeira.html</guid>
+<description>Receita simples de arroz de forno usando sobras da geladeira. Ingredientes caseiros, passo a passo, dicas e variações. Prático e econômico.</description>
+<category>receitas</category>
+<pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/28503612/pexels-photo-28503612.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/28503612/pexels-photo-28503612.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Torta salgada de liquidificador: receita simples e deliciosa</title>
@@ -33,9 +53,9 @@
 <guid isPermaLink="true">https://vitrinecity.com/receitas/torta-salgada-de-liquidificador.html</guid>
 <description>Aprenda a fazer uma deliciosa torta salgada de liquidificador com ingredientes simples e rapidez. Ideal para lanches e reuniões com amigos.</description>
 <category>receitas</category>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/32590853/pexels-photo-32590853/free-photo-of-deliciosas-tortas-de-morango-em-prato-branco.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/32590853/pexels-photo-32590853/free-photo-of-deliciosas-tortas-de-morango-em-prato-branco.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
+<pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/32590853/pexels-photo-32590853/free-photo-of-deliciosas-tortas-de-morango-em-prato-branco.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/32590853/pexels-photo-32590853/free-photo-of-deliciosas-tortas-de-morango-em-prato-branco.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Torta de limão com biscoito: uma delícia refrescante</title>
@@ -43,9 +63,9 @@
 <guid isPermaLink="true">https://vitrinecity.com/receitas/torta-de-limao-com-biscoito.html</guid>
 <description>Aprenda a preparar uma deliciosa torta de limão com biscoito, fácil e rápida. Surpreenda sua família com essa receita irresistível!</description>
 <category>receitas</category>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/31542412/pexels-photo-31542412/free-photo-of-frutas-2.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/31542412/pexels-photo-31542412/free-photo-of-frutas-2.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
+<pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/31542412/pexels-photo-31542412/free-photo-of-frutas-2.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/31542412/pexels-photo-31542412/free-photo-of-frutas-2.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Sopa de Feijão com Macarrão: Reconforto em Cada Colher</title>
@@ -53,19 +73,9 @@
 <guid isPermaLink="true">https://vitrinecity.com/receitas/sopa-de-feijao-com-macarrao.html</guid>
 <description>Aprenda a fazer uma deliciosa sopa de feijão com macarrão. Uma receita simples, nutritiva e perfeita para dias frios!</description>
 <category>receitas</category>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/4870486/pexels-photo-4870486.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/4870486/pexels-photo-4870486.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
-</item>
-<item>
-<title>Farofa de banana da terra: prática e saborosa</title>
-<link>https://vitrinecity.com/receitas/farofa-de-banana-da-terra-25-min-45-porcoes.html</link>
-<guid isPermaLink="true">https://vitrinecity.com/receitas/farofa-de-banana-da-terra-25-min-45-porcoes.html</guid>
-<description>Aprenda a fazer uma deliciosa farofa de banana da terra em 25 minutos. Ideal para acompanhar suas refeições e surpreender a família!</description>
-<category>receitas</category>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/19781602/pexels-photo-19781602/free-photo-of-mesa-delicioso-saboroso-gostoso.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/19781602/pexels-photo-19781602/free-photo-of-mesa-delicioso-saboroso-gostoso.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
+<pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/4870486/pexels-photo-4870486.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/4870486/pexels-photo-4870486.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Arroz de forno com sobras de frango saboroso e prático</title>
@@ -73,139 +83,139 @@
 <guid isPermaLink="true">https://vitrinecity.com/receitas/arroz-de-forno-com-sobras-de-frango.html</guid>
 <description>Aprenda a fazer um delicioso arroz de forno com sobras de frango. Uma receita simples, econômica e perfeita para aproveitar o que sobra em casa.</description>
 <category>receitas</category>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/5333327/pexels-photo-5333327.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/5333327/pexels-photo-5333327.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
+<pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/5333327/pexels-photo-5333327.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/5333327/pexels-photo-5333327.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
-<title>Vitamina de frutas | Vitrine City</title>
-<link>https://vitrinecity.com/receitas/vitamina-de-frutas.html</link>
-<guid isPermaLink="true">https://vitrinecity.com/receitas/vitamina-de-frutas.html</guid>
-<description>Premissa: bebida cremosa e rápida, que pode fazer parte do café da manhã ou do lanche. Ingredientes: 1 banana madura; ½ mamão papaia pequeno; 1 copo de leite…</description>
+<title>Manjar Branco com Calda de Ameixa: Receita Cremosa pra 12 Pessoas</title>
+<link>https://vitrinecity.com/receitas/manjar-branco-com-calda-de-ameixa-40-min-6h-de-geladeira-12-porcoes.html</link>
+<guid isPermaLink="true">https://vitrinecity.com/receitas/manjar-branco-com-calda-de-ameixa-40-min-6h-de-geladeira-12-porcoes.html</guid>
+<description>Manjar branco cremoso com calda de ameixa em 40 minutos de preparo e 6 horas de geladeira. Rende 12 porções. Receita simples, passo a passo.</description>
 <category>receitas</category>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/30841170/pexels-photo-30841170/free-photo-of-exposicao-de-sucos-citricos-coloridos-e-frutas-fatiadas.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/30841170/pexels-photo-30841170/free-photo-of-exposicao-de-sucos-citricos-coloridos-e-frutas-fatiadas.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
+<pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/34284708/pexels-photo-34284708/free-photo-of-comida-do-tipico-brasileiro.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/34284708/pexels-photo-34284708/free-photo-of-comida-do-tipico-brasileiro.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
-<title>Vinagrete para churrasco | Vitrine City</title>
-<link>https://vitrinecity.com/receitas/vinagrete-para-churrasco.html</link>
-<guid isPermaLink="true">https://vitrinecity.com/receitas/vinagrete-para-churrasco.html</guid>
-<description>20 min; 6 porções. Ingredientes: 3 tomates médios firmes (~360 g); 1 cebola média (~140 g); ½ pimentão verde pequeno (~60 g); 3 c. sopa (45 ml) de vinagre; 2…</description>
+<title>Escondidinho de frango cremoso: receita caseira passo a passo</title>
+<link>https://vitrinecity.com/receitas/escondidinho-de-frango.html</link>
+<guid isPermaLink="true">https://vitrinecity.com/receitas/escondidinho-de-frango.html</guid>
+<description>Receita caseira de escondidinho de frango com purê cremoso, ingredientes em medidas caseiras, modo de preparo passo a passo, dicas e variações.</description>
 <category>receitas</category>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/36829381/pexels-photo-36829381.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/36829381/pexels-photo-36829381.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
+<pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/12465180/pexels-photo-12465180.png?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/png"/>
+<enclosure url="https://images.pexels.com/photos/12465180/pexels-photo-12465180.png?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/png"/>
 </item>
 <item>
-<title>Vinagrete de chuchu cozido | Vitrine City</title>
-<link>https://vitrinecity.com/receitas/vinagrete-de-chuchu-cozido.html</link>
-<guid isPermaLink="true">https://vitrinecity.com/receitas/vinagrete-de-chuchu-cozido.html</guid>
-<description>Tempo estimado: 25 minutos, mais o tempo para esfriar · Rendimento: 4 porções Ingredientes - 2 chuchus médios - 1 tomate pequeno picado - ½ cebola pequena…</description>
-<category>receitas</category>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/19781592/pexels-photo-19781592/free-photo-of-legumes-vegetais-tomates-mesa-de-madeira.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/19781592/pexels-photo-19781592/free-photo-of-legumes-vegetais-tomates-mesa-de-madeira.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
-</item>
-<item>
-<title>Vinagrete completo para churrasco | Vitrine City</title>
-<link>https://vitrinecity.com/receitas/vinagrete-completo-para-churrasco.html</link>
-<guid isPermaLink="true">https://vitrinecity.com/receitas/vinagrete-completo-para-churrasco.html</guid>
-<description>Tempo estimado: 20 minutos | Rendimento: 6 porções Ingredientes: 3 tomates médios; 1 cebola média; ½ pimentão verde; ½ pimentão amarelo ou vermelho…</description>
-<category>receitas</category>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/29030333/pexels-photo-29030333.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/29030333/pexels-photo-29030333.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
-</item>
-<item>
-<title>Torta salgada de pão amanhecido | Vitrine City</title>
-<link>https://vitrinecity.com/receitas/torta-salgada-de-pao-amanhecido.html</link>
-<guid isPermaLink="true">https://vitrinecity.com/receitas/torta-salgada-de-pao-amanhecido.html</guid>
-<description>Tempo estimado: 40 minutos · Rendimento: 6 porções Ingredientes - 4 pães franceses amanhecidos, sem mofo - 1 xícara de leite - 2 ovos - 1 tomate picado, sem…</description>
-<category>receitas</category>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/7966511/pexels-photo-7966511.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/7966511/pexels-photo-7966511.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
-</item>
-<item>
-<title>Torta de sardinha de liquidificador | Vitrine City</title>
-<link>https://vitrinecity.com/receitas/torta-de-sardinha-de-liquidificador.html</link>
-<guid isPermaLink="true">https://vitrinecity.com/receitas/torta-de-sardinha-de-liquidificador.html</guid>
-<description>Premissa: prática e saborosa, com ingredientes simples; pode ser servida no almoço ou no lanche. Ingredientes da massa: 3 ovos; 1 xícara de leite; ½ xícara…</description>
-<category>receitas</category>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/38776592/pexels-photo-38776592/free-photo-of-torta-de-frutas-colorida-em-uma-mesa-de-cafe-de-rua.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/38776592/pexels-photo-38776592/free-photo-of-torta-de-frutas-colorida-em-uma-mesa-de-cafe-de-rua.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
-</item>
-<item>
-<title>Torta de liquidificador de frango | Vitrine City</title>
-<link>https://vitrinecity.com/receitas/torta-de-liquidificador-de-frango.html</link>
-<guid isPermaLink="true">https://vitrinecity.com/receitas/torta-de-liquidificador-de-frango.html</guid>
-<description>Tempo: cerca de 1h20, usando frango já cozido · Rendimento: 8 porções Ingredientes — recheio: 2 xícaras de frango cozido e desfiado; 1 colher de sopa de…</description>
-<category>receitas</category>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/4748363/pexels-photo-4748363.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/4748363/pexels-photo-4748363.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
-</item>
-<item>
-<title>Torta de limão simples com base de biscoito | Vitrine City</title>
-<link>https://vitrinecity.com/receitas/torta-de-limao-simples-com-base-de-biscoito.html</link>
-<guid isPermaLink="true">https://vitrinecity.com/receitas/torta-de-limao-simples-com-base-de-biscoito.html</guid>
-<description>Sobremesa gelada, cremosa e fácil de preparar. Tempo: ~35 min de preparo + tempo pra esfriar + pelo menos 3h de geladeira. Base: 200 g de biscoito maisena;…</description>
-<category>receitas</category>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/14198484/pexels-photo-14198484.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/14198484/pexels-photo-14198484.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
-</item>
-<item>
-<title>Torta de limão com massa de biscoito | Vitrine City</title>
-<link>https://vitrinecity.com/receitas/torta-de-limao-com-massa-de-biscoito.html</link>
-<guid isPermaLink="true">https://vitrinecity.com/receitas/torta-de-limao-com-massa-de-biscoito.html</guid>
-<description>Sobremesa clássica, cremosa e refrescante — massa de biscoito simples, sem abrir massa com rolo. ~30 min de preparo + 4h de refrigeração · 10 fatias. Massa:…</description>
-<category>receitas</category>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/31542412/pexels-photo-31542412/free-photo-of-frutas-2.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/31542412/pexels-photo-31542412/free-photo-of-frutas-2.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
-</item>
-<item>
-<title>Torta de frango de liquidificador | Vitrine City</title>
-<link>https://vitrinecity.com/receitas/torta-de-frango-de-liquidificador.html</link>
-<guid isPermaLink="true">https://vitrinecity.com/receitas/torta-de-frango-de-liquidificador.html</guid>
-<description>Prática pro almoço, jantar ou lanche reforçado. ~1h20, 10 pedaços, forma 20×30 cm. Recheio: 500 g de peito de frango cru sem osso, 1 colher de sopa de óleo…</description>
-<category>receitas</category>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/4748353/pexels-photo-4748353.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/4748353/pexels-photo-4748353.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
-</item>
-<item>
-<title>Tender com abacaxi e molho simples — 45 min, 8 porções | Vitrine City</title>
-<link>https://vitrinecity.com/receitas/tender-com-abacaxi-e-molho-simples-45-min-8-porcoes.html</link>
-<guid isPermaLink="true">https://vitrinecity.com/receitas/tender-com-abacaxi-e-molho-simples-45-min-8-porcoes.html</guid>
-<description>Ingredientes: 1 tender bolinha JÁ COZIDO (~1 kg); 6 rodelas de abacaxi em calda; 1 xícara da calda; ½ xícara de suco de laranja; 2 col. (sopa) de mel; 1 col.…</description>
-<category>receitas</category>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/19781600/pexels-photo-19781600/free-photo-of-legumes-vegetais-mesa-de-madeira-arroz.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/19781600/pexels-photo-19781600/free-photo-of-legumes-vegetais-mesa-de-madeira-arroz.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
-</item>
-<item>
-<title>Tapioca de queijo com presunto pronta em poucos minutos na frigideira | Vitrine City</title>
-<link>https://vitrinecity.com/receitas/tapioca-de-queijo-com-presunto-pronta-em-poucos-minutos-na-frigideira.html</link>
-<guid isPermaLink="true">https://vitrinecity.com/receitas/tapioca-de-queijo-com-presunto-pronta-em-poucos-minutos-na-frigideira.html</guid>
-<description>A tapioca de queijo com presunto é uma opção prática para o café da manhã, o lanche da tarde ou um jantar rápido. Ela exige poucos ingredientes e pode ser…</description>
-<category>receitas</category>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/5860731/pexels-photo-5860731.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/5860731/pexels-photo-5860731.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
-</item>
-<item>
-<title>Suco Verde Refrescante de Couve, Abacaxi e Hortelã em 10 Min | Vitrine City</title>
+<title>Suco Verde Refrescante de Couve, Abacaxi e Hortelã em 10 Min</title>
 <link>https://vitrinecity.com/receitas/suco-verde-refrescante-couve-abacaxi-e-hortela-10-min-2-copos-de-300-ml.html</link>
 <guid isPermaLink="true">https://vitrinecity.com/receitas/suco-verde-refrescante-couve-abacaxi-e-hortela-10-min-2-copos-de-300-ml.html</guid>
 <description>Receita simples de suco verde refrescante com couve, abacaxi e hortelã. Fica pronto em 10 minutos e rende 2 copos de 300 ml. Sem complicação.</description>
 <category>receitas</category>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<media:content url="https://images.pexels.com/photos/31823004/pexels-photo-31823004/free-photo-of-variedade-vibrante-de-sucos-de-frutas-frescas.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image"/>
-<enclosure url="https://images.pexels.com/photos/31823004/pexels-photo-31823004/free-photo-of-variedade-vibrante-de-sucos-de-frutas-frescas.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" type="image/jpeg"/>
+<pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/31823004/pexels-photo-31823004/free-photo-of-variedade-vibrante-de-sucos-de-frutas-frescas.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/31823004/pexels-photo-31823004/free-photo-of-variedade-vibrante-de-sucos-de-frutas-frescas.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Frango Caipira na Panela: Receita Caseira Fácil e Saborosa</title>
+<link>https://vitrinecity.com/receitas/frango-caipira-na-panela.html</link>
+<guid isPermaLink="true">https://vitrinecity.com/receitas/frango-caipira-na-panela.html</guid>
+<description>Aprenda a fazer frango caipira na panela com medidas caseiras, passo a passo, tempo de preparo, dicas pra não errar e variações simples.</description>
+<category>receitas</category>
+<pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/40862101/pexels-photo-40862101/free-photo-of-delicioso-frango-assado-no-forno.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/40862101/pexels-photo-40862101/free-photo-of-delicioso-frango-assado-no-forno.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Farofa de banana da terra: prática e saborosa</title>
+<link>https://vitrinecity.com/receitas/farofa-de-banana-da-terra-25-min-45-porcoes.html</link>
+<guid isPermaLink="true">https://vitrinecity.com/receitas/farofa-de-banana-da-terra-25-min-45-porcoes.html</guid>
+<description>Aprenda a fazer uma deliciosa farofa de banana da terra em 25 minutos. Ideal para acompanhar suas refeições e surpreender a família!</description>
+<category>receitas</category>
+<pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/19781602/pexels-photo-19781602/free-photo-of-mesa-delicioso-saboroso-gostoso.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/19781602/pexels-photo-19781602/free-photo-of-mesa-delicioso-saboroso-gostoso.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Moqueca de Peixe Simples: Receita Fácil e Saborosa</title>
+<link>https://vitrinecity.com/receitas/moqueca-de-peixe-simples.html</link>
+<guid isPermaLink="true">https://vitrinecity.com/receitas/moqueca-de-peixe-simples.html</guid>
+<description>Aprenda a fazer uma moqueca de peixe simples, com ingredientes caseiros e modo de preparo passo a passo. Receita prática para o dia a dia.</description>
+<category>receitas</category>
+<pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/8352777/pexels-photo-8352777.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/8352777/pexels-photo-8352777.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Farofa de Casca de Banana: Receita Simples, Econômica e Saborosa</title>
+<link>https://vitrinecity.com/receitas/farofa-de-casca-de-banana.html</link>
+<guid isPermaLink="true">https://vitrinecity.com/receitas/farofa-de-casca-de-banana.html</guid>
+<description>Aprenda a fazer farofa de casca de banana com ingredientes simples, modo de preparo passo a passo, dicas e variações. Uma receita caseira para aproveitar tudo.</description>
+<category>receitas</category>
+<pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/34284708/pexels-photo-34284708/free-photo-of-comida-do-tipico-brasileiro.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/34284708/pexels-photo-34284708/free-photo-of-comida-do-tipico-brasileiro.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Picadinho de carne com legumes e arroz para um almoço completo e econômico</title>
+<link>https://vitrinecity.com/receitas/picadinho-de-carne-com-legumes-e-arroz-para-um-almoco-completo-e-economico.html</link>
+<guid isPermaLink="true">https://vitrinecity.com/receitas/picadinho-de-carne-com-legumes-e-arroz-para-um-almoco-completo-e-economico.html</guid>
+<description>O picadinho de carne com legumes e arroz é uma excelente escolha para quem gosta de comida caseira com aquele molho bem temperado. A carne fica macia, os…</description>
+<category>receitas</category>
+<pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/29390888/pexels-photo-29390888.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/29390888/pexels-photo-29390888.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Bolo de mandioca (aipim) com coco</title>
+<link>https://vitrinecity.com/receitas/bolo-de-mandioca-aipim-com-coco.html</link>
+<guid isPermaLink="true">https://vitrinecity.com/receitas/bolo-de-mandioca-aipim-com-coco.html</guid>
+<description>Tempo: ~1h20. Rendimento: 12 pedaços. Ingredientes: 1 kg de mandioca crua descascada e ralada; 3 ovos; 1 xícara de açúcar; 2 colheres (sopa) de margarina; 1…</description>
+<category>receitas</category>
+<pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/6210853/pexels-photo-6210853.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/6210853/pexels-photo-6210853.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Mousse de maracujá com 3 ingredientes</title>
+<link>https://vitrinecity.com/receitas/mousse-de-maracuja-com-3-ingredientes.html</link>
+<guid isPermaLink="true">https://vitrinecity.com/receitas/mousse-de-maracuja-com-3-ingredientes.html</guid>
+<description>Tempo: 10 min + ~3 h de geladeira. Rendimento: 6 porções. Ingredientes: 1 lata/caixa de leite condensado (~395 g); 1 caixa de creme de leite (~200 g); ½…</description>
+<category>receitas</category>
+<pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/20438785/pexels-photo-20438785/free-photo-of-placa-prato-restaurante-mao.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/20438785/pexels-photo-20438785/free-photo-of-placa-prato-restaurante-mao.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Feijão tropeiro mineiro bem temperado e fácil de fazer em casa</title>
+<link>https://vitrinecity.com/receitas/feijao-tropeiro-mineiro-bem-temperado-e-facil-de-fazer-em-casa.html</link>
+<guid isPermaLink="true">https://vitrinecity.com/receitas/feijao-tropeiro-mineiro-bem-temperado-e-facil-de-fazer-em-casa.html</guid>
+<description>O feijão tropeiro é um dos pratos mais conhecidos da cozinha mineira. Preparado com feijão, farinha de mandioca, ovos, linguiça e couve, ele reúne sabores…</description>
+<category>receitas</category>
+<pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/34195319/pexels-photo-34195319/free-photo-of-feijoada-brasileira-autentica-com-laranja-e-verduras.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/34195319/pexels-photo-34195319/free-photo-of-feijoada-brasileira-autentica-com-laranja-e-verduras.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Macarrão à bolonhesa simples com molho de carne moída bem saboroso</title>
+<link>https://vitrinecity.com/receitas/macarrao-a-bolonhesa-simples-com-molho-de-carne-moida-bem-saboroso.html</link>
+<guid isPermaLink="true">https://vitrinecity.com/receitas/macarrao-a-bolonhesa-simples-com-molho-de-carne-moida-bem-saboroso.html</guid>
+<description>O macarrão à bolonhesa é uma receita que agrada a diferentes gerações. Com poucos ingredientes, é possível preparar uma refeição gostosa para o almoço de…</description>
+<category>receitas</category>
+<pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/546945/pexels-photo-546945.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/546945/pexels-photo-546945.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Brigadeiro de colher no ponto certo</title>
+<link>https://vitrinecity.com/receitas/brigadeiro-de-colher-no-ponto-certo.html</link>
+<guid isPermaLink="true">https://vitrinecity.com/receitas/brigadeiro-de-colher-no-ponto-certo.html</guid>
+<description>Brigadeiro cremoso de colher, daqueles de comer devagar, direto do potinho. Ingredientes - 1 lata (395 g) de leite condensado - 3 colheres (sopa) de…</description>
+<category>receitas</category>
+<pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+<media:content url="https://images.pexels.com/photos/30464368/pexels-photo-30464368/free-photo-of-comemoracao-de-aniversario-brasileiro-com-bolo-e-brigadeiros.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" medium="image" type="image/jpeg"/>
+<enclosure url="https://images.pexels.com/photos/30464368/pexels-photo-30464368/free-photo-of-comemoracao-de-aniversario-brasileiro-com-bolo-e-brigadeiros.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
