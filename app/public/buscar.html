@@ -1,39 +1,227 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Buscar na VitrineCity</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Buscar na Vitrine City — Perfis, Empresas, Lojas e Guias</title>
+  <meta name="description" content="Busque perfis sociais, empresas, lojas reais, receitas, orações, jardinagem e guias práticos na Vitrine City.">
+  <link rel="canonical" href="https://vitrinecity.com/buscar.html">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <style>
-    :root{--navy:#071f4b;--blue:#1768e6;--bg:#f4f9ff;--line:#d8e7f7;--muted:#5b7192}*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--navy)}header{height:72px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 max(20px,6vw);gap:24px}.brand{font-size:25px;font-weight:900;text-decoration:none}.account{margin-left:auto;color:var(--blue);font-weight:800;text-decoration:none}main{max-width:1050px;margin:auto;padding:48px 20px}.intro{text-align:center}.intro h1{font-size:clamp(34px,5vw,54px);margin:0 0 10px}.intro p{color:var(--muted)}.search{position:relative;max-width:760px;margin:26px auto}.row{display:flex;background:#fff;border:2px solid #b9d5f7;border-radius:18px;overflow:hidden;box-shadow:0 18px 45px #1768e61a}.row input{border:0;outline:0;padding:18px;width:100%;font-size:18px}.row button{border:0;background:var(--blue);color:#fff;padding:0 25px;font-weight:900;cursor:pointer}.suggestions{position:absolute;top:64px;left:0;right:0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 45px #071f4b24;overflow:hidden;z-index:5}.suggestions:empty{display:none}.suggestions button{width:100%;border:0;border-bottom:1px solid #edf3fa;background:#fff;text-align:left;padding:13px 16px;cursor:pointer}.suggestions button:hover{background:#f0f6ff}.suggestions small{display:block;color:var(--muted);margin-top:3px}.section{margin-top:38px}.section h2{font-size:25px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}.card img{width:100%;height:145px;object-fit:cover;border-radius:12px;background:#e8f0fa}.card h3{margin:13px 0 7px}.card p{color:var(--muted);line-height:1.45}.card a{color:var(--blue);font-weight:850}.sponsored{border:2px solid #f0c247;background:linear-gradient(145deg,#fffdf5,#fff)}.sponsored-tag{display:inline-block;background:#fff2bd;color:#755400;border-radius:99px;padding:6px 9px;font-size:11px;font-weight:900;letter-spacing:.04em}.empty{text-align:center;color:var(--muted);padding:45px;background:#fff;border-radius:18px}@media(max-width:760px){.grid{grid-template-columns:1fr}.row button{padding:0 16px}}
+    :root{--navy:#071f4b;--blue:#1768e6;--bg:#f4f9ff;--line:#d8e7f7;--muted:#4b6283}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--navy)}
+    header{min-height:72px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;flex-wrap:wrap;padding:12px max(20px,6vw);gap:18px}
+    .brand{font-size:24px;font-weight:900;text-decoration:none;color:var(--navy)}
+    .nav{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+    .nav a{color:var(--blue);font-weight:700;text-decoration:none;padding:8px 10px;border-radius:10px}
+    .nav a:hover{background:#edf5ff}
+    main{max-width:1050px;margin:auto;padding:36px 20px 64px}
+    .intro{text-align:center}
+    .intro h1{font-size:clamp(30px,5vw,48px);margin:0 0 10px}
+    .intro p{color:var(--muted);font-size:18px;margin:0}
+    .search{position:relative;max-width:760px;margin:24px auto 14px}
+    .row{display:flex;background:#fff;border:2px solid #9cc2f5;border-radius:16px;overflow:hidden;box-shadow:0 12px 32px #1768e618}
+    .row input{border:0;outline:0;padding:16px 18px;width:100%;font-size:18px;color:var(--navy)}
+    .row button{border:0;background:var(--blue);color:#fff;padding:0 24px;font-size:17px;font-weight:800;cursor:pointer;min-height:56px}
+    .suggestions{position:absolute;top:62px;left:0;right:0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 45px #071f4b24;overflow:hidden;z-index:5}
+    .suggestions:empty{display:none}
+    .suggestions button{width:100%;border:0;border-bottom:1px solid #edf3fa;background:#fff;text-align:left;padding:12px 16px;cursor:pointer;color:var(--navy)}
+    .suggestions button:hover{background:#f0f6ff}
+    .suggestions small{display:block;color:var(--muted);margin-top:2px}
+    .quick{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:12px}
+    .quick button,.quick a{border:1px solid #b9d5f7;background:#fff;color:var(--navy);border-radius:999px;padding:8px 14px;font-size:15px;font-weight:700;cursor:pointer;text-decoration:none}
+    .quick button:hover,.quick a:hover{background:#e7f2ff;border-color:var(--blue)}
+    .section{margin-top:34px}
+    .section h2{font-size:22px;margin:0 0 14px;display:flex;align-items:center;gap:8px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px}
+    .card small{color:#1554b4;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+    .card h3{margin:0;font-size:18px;line-height:1.3}
+    .card p{margin:0;color:var(--muted);line-height:1.45;font-size:15px;flex:1}
+    .card a{color:var(--blue);font-weight:800;text-decoration:none}
+    .card a:hover{text-decoration:underline}
+    .empty{text-align:center;color:var(--muted);padding:36px 22px;background:#fff;border:1px solid var(--line);border-radius:18px;margin-top:24px}
+    footer{text-align:center;padding:24px 16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+    footer a{color:var(--blue);font-weight:700;text-decoration:none;margin:0 8px}
+    @media(max-width:700px){.row button{padding:0 16px}}
   </style>
-<script src="/openai-ads.js" defer></script><script src="/analytics.js" defer></script></head>
+  <script src="/openai-ads.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
 <body>
-  <header><a class="brand" href="/">▣ VitrineCity</a><a class="account" href="/minha-conta.html">Minha conta e endereços</a></header>
-  <main><section class="intro"><h1>O que você procura?</h1><p>Encontre lojas, produtos, serviços, notícias, receitas, cursos e livros em uma única busca.</p><form class="search" id="search-form"><div class="row"><input id="q" autocomplete="off" maxlength="80" placeholder="Ex.: adubo, receita, IA, curso ou loja"><button>Buscar</button></div><div class="suggestions" id="suggestions"></div></form></section><div id="results"></div></main>
+  <header>
+    <a class="brand" href="/">Vitrine City</a>
+    <nav class="nav" aria-label="Atalhos principais">
+      <a href="/perfis.html">Perfis Sociais</a>
+      <a href="/para-empresas.html">Para Empresas</a>
+      <a href="/loja">Loja</a>
+      <a href="/cidade">A Cidade</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro">
+      <h1>O que você procura?</h1>
+      <p>Encontre perfis sociais, empresas, lojas reais, orações, receitas, plantas e guias práticos.</p>
+      <form class="search" id="search-form" role="search">
+        <div class="row">
+          <input id="q" name="q" type="search" autocomplete="off" maxlength="100" placeholder="Ex.: perfis, empresas, Frei Gilson, Agrotécnica, cebolinha, oração...">
+          <button type="submit">Buscar</button>
+        </div>
+        <div class="suggestions" id="suggestions" role="listbox" aria-label="Sugestões"></div>
+      </form>
+      <div class="quick">
+        <button type="button" data-q="perfis">Perfis Sociais</button>
+        <button type="button" data-q="empresas">Para Empresas</button>
+        <button type="button" data-q="agrotécnica">Agrotécnica</button>
+        <button type="button" data-q="oração">Orações</button>
+        <button type="button" data-q="receita">Receitas</button>
+        <button type="button" data-q="plantas">Plantas</button>
+      </div>
+    </section>
+    <div id="results" aria-live="polite"></div>
+  </main>
+  <footer>
+    <a href="/">Início</a> ·
+    <a href="/perfis.html">Perfis Sociais</a> ·
+    <a href="/para-empresas.html">Para Empresas</a> ·
+    <a href="/loja">Loja Oficial</a> ·
+    <a href="/cidade">Cidade</a> ·
+    <a href="/privacy.html">Privacidade</a>
+  </footer>
   <script>
-    const q=document.getElementById('q'),suggestions=document.getElementById('suggestions'),results=document.getElementById('results');let timer;
-    const STORE_FALLBACK='/assets/vitriny-city-base.jpg',PRODUCT_FALLBACK='/assets/store-seed/utilidades.svg';
-    const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    const image=(src,fallback,alt)=>`<img src="${esc(src||fallback)}" data-fallback="${fallback}" alt="${esc(alt)}">`;
-    document.addEventListener('error',event=>{const img=event.target;if(!(img instanceof HTMLImageElement)||!img.dataset.fallback||img.dataset.fallbackApplied)return;img.dataset.fallbackApplied='1';img.src=img.dataset.fallback},true);
-    function choose(value){q.value=value;suggestions.innerHTML='';search(value)}
-    q.addEventListener('input',()=>{clearTimeout(timer);const value=q.value.trim();if(value.length<2){suggestions.innerHTML='';return}timer=setTimeout(async()=>{const response=await fetch('/api/search/suggestions?q='+encodeURIComponent(value)),data=await response.json(),typeName={store:'Loja',product:'Produto',content:'Conteúdo',book:'Livro',course:'Curso'};suggestions.innerHTML=data.suggestions.map(item=>`<button type="button" data-label="${esc(item.label)}"><b>${esc(item.label)}</b><small>${typeName[item.type]||'Resultado'}${item.category?' · '+esc(item.category):''}</small></button>`).join('');suggestions.querySelectorAll('button').forEach(button=>button.onclick=()=>choose(button.dataset.label))},220)});
-    document.getElementById('search-form').onsubmit=event=>{event.preventDefault();search(q.value)};
-    async function search(value){
-      value=value.trim();if(value.length<2)return;history.replaceState(null,'','?q='+encodeURIComponent(value));results.innerHTML='<p class="empty">Buscando…</p>';
-      try{
-        const [organicResponse,adsResponse]=await Promise.all([fetch('/api/search?q='+encodeURIComponent(value)),fetch('/api/ads/serve?q='+encodeURIComponent(value))]);
-        const [data,adData]=await Promise.all([organicResponse.json(),adsResponse.json()]);
-        const sponsored=(adData.ads||[]).map(item=>`<article class="card sponsored"><span class="sponsored-tag">PATROCINADO</span>${item.imageUrl?`<img src="${esc(item.imageUrl)}" alt="" style="margin-top:12px">`:''}<h3>${esc(item.title)}</h3><p>${esc(item.text)}</p><a href="${esc(item.clickUrl)}" rel="nofollow sponsored">Ver oferta</a></article>`).join('');
-        const stores=data.stores.map(item=>`<article class="card">${image(item.facadeUrl||item.logoUrl,STORE_FALLBACK,'Fachada de '+item.name)}<h3>${esc(item.name)}</h3><p>${esc(item.description||item.segment||'Loja da VitrineCity')}</p><a href="${item.websiteUrl?esc(item.websiteUrl):'/cidade?lote='+encodeURIComponent(item.lotCode||'')}">Visitar loja</a></article>`).join('');
-        const products=data.products.map(item=>`<article class="card">${image(item.imageUrl,PRODUCT_FALLBACK,item.name)}<h3>${esc(item.name)}</h3><p>${esc(item.storeName)}${item.priceCents!=null?' · '+(item.priceCents/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'}):''}</p><a href="${esc(item.productUrl||'#')}">Ver produto</a></article>`).join('');
-        const generic=(data.contents||[]).map(item=>`<article class="card">${image(item.imageUrl,STORE_FALLBACK,item.title)}<small>${esc(item.portal)}</small><h3>${esc(item.title)}</h3><p>${esc(item.summary)}</p><a href="${esc(item.url)}">Ler conteúdo</a></article>`).join('');
-        const learning=[...(data.courses||[]).map(item=>({...item,label:'Curso'})),...(data.books||[]).map(item=>({...item,description:item.summary,label:'Livro digital'}))].map(item=>`<article class="card">${image(item.imageUrl,STORE_FALLBACK,item.title)}<small>${item.label}</small><h3>${esc(item.title)}</h3><p>${esc(item.description||'Conhecimento disponível na VitrineCity.')}${item.priceCents!=null?' · '+(item.priceCents/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'}):''}</p><a href="${esc(item.url)}">Conhecer</a></article>`).join('');
-        const services=(data.services||[]).map(item=>`<article class="card"><small>Serviço para negócios</small><h3>${esc(item.title)}</h3><p>${esc(item.description)}${item.priceCents!=null?' · '+(item.priceCents/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'}):''}</p><a href="${esc(item.url)}">Contratar serviço</a></article>`).join('');
-        results.innerHTML=(sponsored?`<section class="section"><h2>Ofertas em destaque</h2><div class="grid">${sponsored}</div></section>`:'')+(generic?`<section class="section"><h2>Conteúdos</h2><div class="grid">${generic}</div></section>`:'')+(learning?`<section class="section"><h2>Cursos e livros</h2><div class="grid">${learning}</div></section>`:'')+(stores?`<section class="section"><h2>Lojas</h2><div class="grid">${stores}</div></section>`:'')+(products?`<section class="section"><h2>Produtos</h2><div class="grid">${products}</div></section>`:'')+(services?`<section class="section"><h2>Serviços</h2><div class="grid">${services}</div></section>`:'')||'<p class="empty">Nenhum resultado encontrado. Tente outra palavra.</p>';
-      }catch(_){results.innerHTML='<p class="empty">Não foi possível concluir a busca agora. Tente novamente.</p>'}
+  (function(){
+    const qInput = document.getElementById('q');
+    const suggestions = document.getElementById('suggestions');
+    const results = document.getElementById('results');
+    let indexItems = null;
+    let loading = null;
+    let timer;
+
+    const esc = s => String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+
+    function loadIndex(){
+      if(indexItems) return Promise.resolve(indexItems);
+      if(loading) return loading;
+      loading = fetch('/search-index.json')
+        .then(r => r.ok ? r.json() : [])
+        .then(arr => {
+          indexItems = (Array.isArray(arr) ? arr : []).map(it => ({
+            t: it.t || '',
+            u: it.u || '/',
+            c: it.c || 'Conteúdo',
+            d: it.d || '',
+            _t: norm(it.t || ''),
+            _all: norm((it.t || '') + ' ' + (it.c || '') + ' ' + (it.d || '') + ' ' + (it.k || ''))
+          }));
+          return indexItems;
+        })
+        .catch(() => { indexItems = []; return indexItems; });
+      return loading;
     }
-    const initial=new URLSearchParams(location.search).get('q');if(initial){q.value=initial;search(initial)}
+
+    function matchLocal(raw, items){
+      const q = norm(raw);
+      if(!q) return [];
+      const terms = q.split(/\s+/).filter(Boolean);
+      const out = [];
+      for(let i = 0; i < items.length; i++){
+        const it = items[i];
+        let ok = true;
+        for(let j = 0; j < terms.length; j++){
+          if(!it._all.includes(terms[j])){ ok = false; break; }
+        }
+        if(!ok) continue;
+        let score = 0;
+        if(it._t === q) score += 100;
+        else if(it._t.startsWith(q)) score += 60;
+        else if(it._t.includes(q)) score += 35;
+        if(it.u === '/perfis.html' || it.u === '/para-empresas.html' || it.u === '/loja-agrotecnica.html') score += 30;
+        if(it.c === 'Perfis' || it.c === 'Empresas') score += 10;
+        out.push({it, score});
+      }
+      out.sort((a, b) => b.score - a.score);
+      return out.map(x => x.it);
+    }
+
+    function cardHtml(it){
+      return '<article class="card"><small>' + esc(it.c) + '</small><h3>' + esc(it.t) + '</h3><p>' + esc(it.d || 'Acesse esta página na Vitrine City.') + '</p><a href="' + esc(it.u) + '">Abrir página →</a></article>';
+    }
+
+    function renderGroup(title, list, limit){
+      if(!list.length) return '';
+      return '<section class="section"><h2>' + esc(title) + ' (' + list.length + ')</h2><div class="grid">' + list.slice(0, limit).map(cardHtml).join('') + '</div></section>';
+    }
+
+    async function runSearch(value){
+      const raw = String(value || '').trim();
+      suggestions.innerHTML = '';
+      if(raw.length < 2){
+        results.innerHTML = '<div class="empty"><p>Digite pelo menos 2 letras para buscar perfis, empresas, lojas ou artigos.</p></div>';
+        return;
+      }
+      history.replaceState(null, '', '?q=' + encodeURIComponent(raw));
+      results.innerHTML = '<div class="empty">Buscando na Vitrine City…</div>';
+      const items = await loadIndex();
+      const matches = matchLocal(raw, items);
+      if(!matches.length){
+        results.innerHTML =
+          '<div class="empty">' +
+            '<h2>Nenhum resultado encontrado para "' + esc(raw) + '"</h2>' +
+            '<p>Tente uma palavra mais curta ou acesse diretamente: ' +
+            '<a href="/perfis.html">Perfis Sociais</a> · <a href="/para-empresas.html">Para Empresas</a> · <a href="/loja">Loja</a> · <a href="/oracoes/">Orações</a>.</p>' +
+          '</div>';
+        return;
+      }
+      const perfis = matches.filter(x => x.c === 'Perfis');
+      const empresas = matches.filter(x => x.c === 'Empresas' || x.c === 'Cidade');
+      const outros = matches.filter(x => x.c !== 'Perfis' && x.c !== 'Empresas' && x.c !== 'Cidade');
+      results.innerHTML =
+        renderGroup('Empresas, Lojas e Cidade', empresas, 12) +
+        renderGroup('Perfis Sociais', perfis, 18) +
+        renderGroup('Artigos, Orações, Receitas e Guias', outros, 36);
+    }
+
+    qInput.addEventListener('input', () => {
+      clearTimeout(timer);
+      const val = qInput.value.trim();
+      if(val.length < 2){ suggestions.innerHTML = ''; return; }
+      timer = setTimeout(async () => {
+        const items = await loadIndex();
+        const top = matchLocal(val, items).slice(0, 7);
+        suggestions.innerHTML = top.map(it =>
+          '<button type="button" data-url="' + esc(it.u) + '" data-label="' + esc(it.t) + '"><b>' + esc(it.t) + '</b><small>' + esc(it.c) + '</small></button>'
+        ).join('');
+        suggestions.querySelectorAll('button').forEach(btn => {
+          btn.onclick = () => { qInput.value = btn.dataset.label; runSearch(btn.dataset.label); };
+        });
+      }, 150);
+    });
+
+    document.getElementById('search-form').addEventListener('submit', e => {
+      e.preventDefault();
+      runSearch(qInput.value);
+    });
+
+    document.querySelectorAll('.quick button[data-q]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        qInput.value = btn.dataset.q;
+        runSearch(btn.dataset.q);
+      });
+    });
+
+    const initial = new URLSearchParams(location.search).get('q');
+    if(initial){
+      qInput.value = initial;
+      runSearch(initial);
+    } else {
+      loadIndex().then(items => {
+        const hubs = items.filter(x => x.u === '/perfis.html' || x.u === '/para-empresas.html' || x.u === '/loja-agrotecnica.html' || x.u === '/loja' || x.u === '/cidade' || x.u === '/solucoes.html');
+        results.innerHTML = renderGroup('Destaques: Perfis, Empresas e Lojas', hubs, 6);
+      });
+    }
+  })();
   </script>
 </body>
 </html>

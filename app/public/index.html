@@ -446,7 +446,7 @@
     <h1 id="titulo-busca">O que você procura hoje?</h1>
     <p class="lead">Digite o que precisa abaixo ou toque em um dos assuntos grandes. Tudo simples e direto.</p>
 
-    <form class="search-form" id="home-search" action="/pesquisar" role="search" novalidate>
+    <form class="search-form" id="home-search" action="/buscar.html" role="search" novalidate>
       <label class="search-label" for="campo-busca">Buscar na Vitrine City</label>
       <input
         id="campo-busca"
@@ -454,7 +454,7 @@
         type="search"
         name="q"
         autocomplete="off"
-        placeholder="Ex.: oração, receita, cebolinha, terra, air fryer..."
+        placeholder="Ex.: oração, receita, perfil, empresa, cebolinha, air fryer..."
       >
       <div class="search-actions">
         <button class="btn btn-primary" type="submit">Buscar</button>
@@ -466,7 +466,8 @@
     <div class="quick-tips" aria-label="Sugestões rápidas de busca">
       <span>Sugestões:</span>
       <button type="button" class="chip" data-term="oração">Oração</button>
-      <button type="button" class="chip" data-term="ano novo">Cores no Ano Novo</button>
+      <button type="button" class="chip" data-term="perfis">Perfis sociais</button>
+      <button type="button" class="chip" data-term="empresas">Para empresas</button>
       <button type="button" class="chip" data-term="pão de queijo">Pão de queijo</button>
       <button type="button" class="chip" data-term="agrotécnica">Agrotécnica</button>
     </div>
@@ -523,6 +524,14 @@
         <span class="cat-icon" aria-hidden="true">🌿</span>
         <div><strong>Roteiros de plantas</strong><small>Cuidados fáceis para cada espécie</small></div>
       </a>
+      <a class="cat-card" href="/perfis.html">
+        <span class="cat-icon" aria-hidden="true">👤</span>
+        <div><strong>Perfis sociais</strong><small>Criadores, lojas e canais oficiais em um só lugar</small></div>
+      </a>
+      <a class="cat-card" href="/para-empresas.html">
+        <span class="cat-icon" aria-hidden="true">🏢</span>
+        <div><strong>Para empresas</strong><small>Coloque sua loja ou negócio na Vitrine City</small></div>
+      </a>
     </div>
   </section>
 
@@ -534,7 +543,7 @@
       <div class="store-media">
         <picture>
           <source srcset="/assets/agrotecnica-premium-v2.webp" type="image/webp">
-          <img src="/assets/agrotecnica-premium.jpg" alt="Fachada da loja Agrotécnica na Vitrine City">
+          <img src="/assets/agrotecnica-premium.jpg" alt="Fachada da loja Agrotécnica na Vitrine City" width="640" height="420" loading="lazy">
         </picture>
       </div>
       <div class="store-body">
@@ -566,12 +575,14 @@
 <footer>
   <div><strong>Vitrine City</strong> · operada por Agrotécnica Consultoria e Vendas Ltda.</div>
   <div class="foot-links">
+    <a href="/buscar.html">Buscar</a>
+    <a href="/perfis.html">Perfis Sociais</a>
+    <a href="/para-empresas.html">Para empresas</a>
     <a href="/loja">Loja Oficial VitrineCity</a>
     <a href="/entregas">VC Entregas</a>
     <a href="/descobrir">Descobrir</a>
     <a href="/cidade">A cidade</a>
     <a href="/multiverso?city=vitrine-city">Cidade 3D</a>
-    <a href="/para-empresas.html">Para empresas</a>
     <a href="/solucoes">Serviços</a>
     <a href="/portfolio">Portfólio</a>
     <a href="/privacy.html">Privacidade</a>
@@ -580,31 +591,41 @@
 
 <script>
 (function(){
-  const CATALOGO = [
-    {titulo:"Agrotécnica — Loja real de plantas e jardinagem", desc:"Terra vegetal, substratos, adubos, NPK, esterco bovino, bokashi e calcário.", url:"/loja-agrotecnica.html", tags:"agrotecnica loja real terra adubo npk substrato jardim plantas vaso comprar"},
-    {titulo:"Catálogo da loja (VC Entregas)", desc:"Veja os produtos disponíveis nas lojas reais da Vitrine City.", url:"/loja", tags:"loja catalogo produtos comprar entregas agrotecnica bicarbonato terra npk"},
-    {titulo:"Significado das cores no Ano Novo", desc:"Guia completo das 10 cores da virada: branco, amarelo, verde, azul, vermelho, rosa e mais.", url:"/fe/significado-das-cores-no-ano-novo.html", tags:"ano novo virada cores significado branco amarelo verde roupa festa fe"},
-    {titulo:"Oração para o ano novo que vai começar", desc:"Oração de gratidão e esperança para a virada do ano.", url:"/fe/oracao-para-o-ano-novo-que-vai-comecar.html", tags:"oracao ano novo virada fe familia gratidao"},
-    {titulo:"Salmo 71 completo", desc:"Texto integral do Salmo 71 para leitura e oração.", url:"/fe/salmo-71-completo.html", tags:"salmo 71 biblia fe leitura deus oracao"},
-    {titulo:"Oração por quem vai fazer uma cirurgia", desc:"Oração pedindo calma, proteção e boa recuperação.", url:"/oracoes/oracao-por-quem-vai-fazer-uma-cirurgia-3.html", tags:"oracao cirurgia saude hospital medico protecao"},
-    {titulo:"Pão de queijo mineiro com casquinha dourada", desc:"Receita tradicional passo a passo para o café da tarde.", url:"/receitas/pao-de-queijo-mineiro-com-casquinha-dourada-e-interior-macio.html", tags:"receita pao de queijo mineiro cafe lanche forno"},
-    {titulo:"Brigadeiro de colher no ponto certo", desc:"Receita simples e cremosa de brigadeiro caseiro.", url:"/receitas/brigadeiro-de-colher-no-ponto-certo.html", tags:"receita doce brigadeiro chocolate sobremesa"},
-    {titulo:"Como plantar cebolinha em vaso", desc:"Passo a passo para ter tempero fresco em casa.", url:"/jardinagem/como-plantar-cebolinha-em-vaso.html", tags:"jardinagem horta cebolinha tempero vaso plantar"},
-    {titulo:"Como cuidar da samambaia dentro de casa", desc:"Luz, rega e dicas simples para manter a samambaia bonita.", url:"/plantas-de-casa/como-cuidar-da-samambaia-dentro-de-casa.html", tags:"plantas de casa samambaia rega vaso sombra"},
-    {titulo:"Como fazer a faxina de fim de ano sem se cansar demais", desc:"Roteiro prático por etapas para limpar a casa com calma.", url:"/casa-e-limpeza/como-fazer-a-faxina-de-fim-de-ano-sem-se-cansar-demais.html", tags:"casa limpeza faxina fim de ano organizar"},
-    {titulo:"Air fryer ou forno elétrico: qual escolher?", desc:"Comparativo direto para ajudar na decisão de compra.", url:"/comparativos/air-fryer-ou-forno-eletrico-qual-escolher.html", tags:"comparativos air fryer forno eletrico cozinha escolher"},
-    {titulo:"Seção Orações", desc:"Todas as orações publicadas na Vitrine City.", url:"/oracoes/", tags:"oracoes rezar familia saude paz dormir manha"},
-    {titulo:"Seção Fé e devoções", desc:"Salmos, terço, santos, novenas e textos de fé.", url:"/fe/", tags:"fe devocoes salmos terco rosario santos igreja"},
-    {titulo:"Seção Receitas", desc:"Receitas caseiras simples para o dia a dia.", url:"/receitas/", tags:"receitas comida bolo pao arroz feijao cozinha"},
-    {titulo:"Seção Jardinagem e horta", desc:"Guias para plantar e cuidar de hortas em vasos e quintal.", url:"/jardinagem/", tags:"jardinagem horta plantar adubo terra sementes temperos"},
-    {titulo:"Seção Plantas de casa", desc:"Como cuidar de plantas ornamentais dentro de casa.", url:"/plantas-de-casa/", tags:"plantas de casa vasos folhas rega sombra"},
-    {titulo:"Seção Casa e limpeza", desc:"Dicas simples de limpeza e organização doméstica.", url:"/casa-e-limpeza/", tags:"casa limpeza organizar banheiro cozinha roupas"},
-    {titulo:"Seção Comparativos", desc:"Comparações práticas entre aparelhos e utilidades.", url:"/comparativos/", tags:"comparativos comparar eletrodomesticos qual escolher"},
-    {titulo:"Seção Guias de compra", desc:"Orientações claras para escolher produtos para casa.", url:"/guias-de-compra/", tags:"guias de compra escolher produtos casa"},
-    {titulo:"Seção Pesca e camping", desc:"Dicas de pescaria, acampamento e causos.", url:"/pesca-e-camping/", tags:"pesca camping barraca fogueira peixe pesqueiro"},
-    {titulo:"Seção Roteiros de plantas", desc:"Roteiros de cuidado por espécie de planta.", url:"/roteiros-de-plantas/", tags:"roteiros plantas zamioculca costela de adao hortela"},
-    {titulo:"Colocar minha loja na Vitrine City", desc:"Informações oficiais para lojistas e empresas.", url:"/para-empresas.html", tags:"empresas lojista anunciar colocar minha loja vitrine"}
+  const CATALOGO_BASE = [
+    {t:"Perfis Sociais — Criadores, Lojas e Canais Oficiais", d:"Encontre Instagram, TikTok, YouTube e Google de lojas, criadores e marcas na Vitrine City.", u:"/perfis.html", c:"Perfis", k:"perfis perfil sociais criadores canais youtube instagram tiktok lojas marcas diretorio"},
+    {t:"Para Empresas — Coloque sua Loja na Vitrine City", d:"Planos, fachada digital, mapa da cidade e divulgação oficial para lojistas e empresas.", u:"/para-empresas.html", c:"Empresas", k:"empresas para empresas lojista anunciar colocar minha loja vitrine negocio plano"},
+    {t:"Agrotécnica — Loja real de plantas e jardinagem", d:"Terra vegetal, substratos, adubos, NPK, esterco bovino, bokashi e calcário.", u:"/loja-agrotecnica.html", c:"Empresas", k:"agrotecnica loja real empresa terra adubo npk substrato jardim plantas vaso comprar"},
+    {t:"Catálogo da loja (VC Entregas)", d:"Veja os produtos disponíveis nas lojas reais da Vitrine City.", u:"/loja", c:"Empresas", k:"loja catalogo produtos comprar entregas agrotecnica bicarbonato terra npk"},
+    {t:"Explorar a Cidade Digital — Mapa Vitrine City", d:"Navegue pelo mapa interativo e descubra lojas e serviços locais.", u:"/cidade", c:"Cidade", k:"cidade mapa explorar lojas bairros negocios"},
+    {t:"Soluções e Serviços para Empresas", d:"Serviços digitais e vitrines para negócios na Vitrine City.", u:"/solucoes.html", c:"Empresas", k:"solucoes servicos empresas negocios"},
+    {t:"Portfólio Comercial — Vitrine City", d:"Conheça projetos e entregas comerciais da Vitrine City.", u:"/portfolio.html", c:"Empresas", k:"portfolio comercial empresas lojas"},
+    {t:"Significado das cores no Ano Novo", d:"Guia completo das 10 cores da virada: branco, amarelo, verde, azul, vermelho, rosa e mais.", u:"/fe/significado-das-cores-no-ano-novo.html", c:"Fé e Devoções", k:"ano novo virada cores significado branco amarelo verde roupa festa fe"},
+    {t:"Oração para o ano novo que vai começar", d:"Oração de gratidão e esperança para a virada do ano.", u:"/fe/oracao-para-o-ano-novo-que-vai-comecar.html", c:"Fé e Devoções", k:"oracao ano novo virada fe familia gratidao"},
+    {t:"Salmo 71 completo", d:"Texto integral do Salmo 71 para leitura e oração.", u:"/fe/salmo-71-completo.html", c:"Fé e Devoções", k:"salmo 71 biblia fe leitura deus oracao"},
+    {t:"Oração por quem vai fazer uma cirurgia", d:"Oração pedindo calma, proteção e boa recuperação.", u:"/oracoes/oracao-por-quem-vai-fazer-uma-cirurgia-3.html", c:"Orações", k:"oracao cirurgia saude hospital medico protecao"},
+    {t:"Pão de queijo mineiro com casquinha dourada", d:"Receita tradicional passo a passo para o café da tarde.", u:"/receitas/pao-de-queijo-mineiro-com-casquinha-dourada-e-interior-macio.html", c:"Receitas", k:"receita pao de queijo mineiro cafe lanche forno"},
+    {t:"Brigadeiro de colher no ponto certo", d:"Receita simples e cremosa de brigadeiro caseiro.", u:"/receitas/brigadeiro-de-colher-no-ponto-certo.html", c:"Receitas", k:"receita doce brigadeiro chocolate sobremesa"},
+    {t:"Como plantar cebolinha em vaso", d:"Passo a passo para ter tempero fresco em casa.", u:"/jardinagem/como-plantar-cebolinha-em-vaso.html", c:"Jardinagem", k:"jardinagem horta cebolinha tempero vaso plantar"},
+    {t:"Como cuidar da samambaia dentro de casa", d:"Luz, rega e dicas simples para manter a samambaia bonita.", u:"/plantas-de-casa/como-cuidar-da-samambaia-dentro-de-casa.html", c:"Plantas de Casa", k:"plantas de casa samambaia rega vaso sombra"},
+    {t:"Como fazer a faxina de fim de ano sem se cansar demais", d:"Roteiro prático por etapas para limpar a casa com calma.", u:"/casa-e-limpeza/como-fazer-a-faxina-de-fim-de-ano-sem-se-cansar-demais.html", c:"Casa e Limpeza", k:"casa limpeza faxina fim de ano organizar"},
+    {t:"Air fryer ou forno elétrico: qual escolher?", d:"Comparativo direto para ajudar na decisão de compra.", u:"/comparativos/air-fryer-ou-forno-eletrico-qual-escolher.html", c:"Comparativos", k:"comparativos air fryer forno eletrico cozinha escolher"},
+    {t:"Seção Orações", d:"Todas as orações publicadas na Vitrine City.", u:"/oracoes/", c:"Orações", k:"oracoes rezar familia saude paz dormir manha"},
+    {t:"Seção Fé e devoções", d:"Salmos, terço, santos, novenas e textos de fé.", u:"/fe/", c:"Fé e Devoções", k:"fe devocoes salmos terco rosario santos igreja"},
+    {t:"Seção Receitas", d:"Receitas caseiras simples para o dia a dia.", u:"/receitas/", c:"Receitas", k:"receitas comida bolo pao arroz feijao cozinha"},
+    {t:"Seção Jardinagem e horta", d:"Guias para plantar e cuidar de hortas em vasos e quintal.", u:"/jardinagem/", c:"Jardinagem", k:"jardinagem horta plantar adubo terra sementes temperos"},
+    {t:"Seção Plantas de casa", d:"Como cuidar de plantas ornamentais dentro de casa.", u:"/plantas-de-casa/", c:"Plantas de Casa", k:"plantas de casa vasos folhas rega sombra"},
+    {t:"Seção Casa e limpeza", d:"Dicas simples de limpeza e organização doméstica.", u:"/casa-e-limpeza/", c:"Casa e Limpeza", k:"casa limpeza organizar banheiro cozinha roupas"},
+    {t:"Seção Comparativos", d:"Comparações práticas entre aparelhos e utilidades.", u:"/comparativos/", c:"Comparativos", k:"comparativos comparar eletrodomesticos qual escolher"},
+    {t:"Seção Guias de compra", d:"Orientações claras para escolher produtos para casa.", u:"/guias-de-compra/", c:"Guias de Compra", k:"guias de compra escolher produtos casa"},
+    {t:"Seção Pesca e camping", d:"Dicas de pescaria, acampamento e causos.", u:"/pesca-e-camping/", c:"Pesca e Camping", k:"pesca camping barraca fogueira peixe pesqueiro"},
+    {t:"Seção Roteiros de plantas", d:"Roteiros de cuidado por espécie de planta.", u:"/roteiros-de-plantas/", c:"Roteiros de Plantas", k:"roteiros plantas zamioculca costela de adao hortela"},
+    {t:"Seção Significado dos Sonhos", d:"Interpretações e guias sobre sonhos mais pesquisados.", u:"/sonhos/", c:"Sonhos", k:"sonhos sonhar significado"},
+    {t:"Seção Benefícios e Direitos", d:"Guias claros sobre benefícios, INSS e direitos.", u:"/beneficios/", c:"Benefícios", k:"beneficios inss direitos aposentadoria auxilio"},
+    {t:"Seção Bem-estar", d:"Conteúdos práticos para saúde e rotina equilibrada.", u:"/bem-estar/", c:"Bem-estar", k:"bem estar saude rotina"}
   ];
+
+  let indiceCompleto = null;
+  let carregandoIndice = null;
 
   const form = document.getElementById("home-search");
   const input = document.getElementById("campo-busca");
@@ -617,6 +638,34 @@
   function esc(s){
     return (s || "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   }
+  function prep(list){
+    return list.map(item => ({
+      t: item.t || "",
+      d: item.d || "",
+      u: item.u || "/",
+      c: item.c || "",
+      _t: norm(item.t || ""),
+      _all: norm((item.t || "") + " " + (item.c || "") + " " + (item.d || "") + " " + (item.k || ""))
+    }));
+  }
+
+  let itens = prep(CATALOGO_BASE);
+
+  function carregarIndice(){
+    if(indiceCompleto || carregandoIndice) return carregandoIndice;
+    carregandoIndice = fetch("/search-index.json")
+      .then(r => r.ok ? r.json() : null)
+      .then(data => {
+        if(!Array.isArray(data)) return;
+        const seen = new Set(CATALOGO_BASE.map(x => x.u));
+        const extras = data.filter(x => x && x.u && !seen.has(x.u));
+        indiceCompleto = prep(CATALOGO_BASE.concat(extras));
+        itens = indiceCompleto;
+        if(input.value.trim()) buscar(input.value);
+      })
+      .catch(() => {});
+    return carregandoIndice;
+  }
 
   function buscar(raw){
     const q = norm(raw);
@@ -626,23 +675,38 @@
       box.innerHTML = "";
       return;
     }
+    carregarIndice();
     const termos = q.split(/\s+/).filter(Boolean);
-    const matches = CATALOGO.filter(item => {
-      const alvo = norm(item.titulo + " " + item.desc + " " + item.tags);
-      return termos.every(t => alvo.includes(t));
-    });
+    const scored = [];
+    for(let i = 0; i < itens.length; i++){
+      const item = itens[i];
+      let ok = true;
+      for(let j = 0; j < termos.length; j++){
+        if(!item._all.includes(termos[j])){ ok = false; break; }
+      }
+      if(!ok) continue;
+      let score = 0;
+      if(item._t === q) score += 100;
+      else if(item._t.startsWith(q)) score += 60;
+      else if(item._t.includes(q)) score += 35;
+      if(item.u === "/perfis.html" || item.u === "/para-empresas.html" || item.u === "/loja-agrotecnica.html") score += 25;
+      if(item.c === "Perfis" || item.c === "Empresas") score += 10;
+      scored.push({item, score});
+    }
+    scored.sort((a, b) => b.score - a.score);
+    const matches = scored.map(x => x.item);
 
     box.classList.add("active");
     if(matches.length === 0){
       box.innerHTML =
         '<div class="empty-state">' +
           '<h2>Não encontramos nada com "' + esc(raw.trim()) + '".</h2>' +
-          '<p>Sem problema! Tente usar uma palavra mais curta (como <strong>oração</strong>, <strong>receita</strong>, <strong>terra</strong> ou <strong>plantas</strong>) ou escolha uma opção abaixo:</p>' +
+          '<p>Sem problema! Tente uma palavra mais curta (como <strong>oração</strong>, <strong>perfis</strong>, <strong>empresas</strong>, <strong>receita</strong> ou <strong>plantas</strong>) ou escolha uma opção abaixo:</p>' +
           '<div class="empty-actions">' +
             '<button type="button" class="btn btn-primary" id="btn-reset-vazio">Limpar busca</button>' +
+            '<a class="btn btn-outline" href="/perfis.html">Ver Perfis Sociais</a>' +
+            '<a class="btn btn-outline" href="/para-empresas.html">Para Empresas</a>' +
             '<a class="btn btn-outline" href="/oracoes/">Ver Orações</a>' +
-            '<a class="btn btn-outline" href="/receitas/">Ver Receitas</a>' +
-            '<a class="btn btn-outline" href="/loja-agrotecnica.html">Ver Agrotécnica</a>' +
             '<a class="btn btn-whatsapp" href="https://wa.me/5562991000853" target="_blank" rel="noopener">Pedir ajuda no WhatsApp</a>' +
           '</div>' +
         '</div>';
@@ -651,13 +715,16 @@
     }
 
     const plural = matches.length === 1 ? "1 resultado encontrado:" : matches.length + " resultados encontrados:";
+    const moreLink = matches.length > 10
+      ? '<p style="margin:14px 0 0"><a class="btn btn-outline" href="/buscar.html?q=' + encodeURIComponent(raw.trim()) + '">Ver todos os ' + matches.length + ' resultados →</a></p>'
+      : '';
     box.innerHTML =
       '<p class="results-count">' + plural + '</p>' +
       '<ul class="result-list">' +
-      matches.slice(0, 8).map(m =>
-        '<li class="result-item"><a href="' + m.url + '"><strong>' + esc(m.titulo) + '</strong><span>' + esc(m.desc) + '</span></a></li>'
+      matches.slice(0, 10).map(m =>
+        '<li class="result-item"><a href="' + m.u + '"><strong>' + esc(m.t) + '</strong><span>' + (m.c ? esc(m.c) + ' · ' : '') + esc(m.d) + '</span></a></li>'
       ).join("") +
-      '</ul>';
+      '</ul>' + moreLink;
   }
 
   function limpar(){
@@ -670,6 +737,7 @@
     e.preventDefault();
     buscar(input.value);
   });
+  input.addEventListener("focus", carregarIndice);
   input.addEventListener("input", function(){
     buscar(input.value);
   });
