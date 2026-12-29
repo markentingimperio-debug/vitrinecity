@@ -12,6 +12,14 @@
 <meta property="og:description" content="Rita Lobo (Panelinha): perfil nas redes sociais, vídeos e publicações recentes reunidos na Vitrine City, com links para as redes oficiais.">
 <meta property="og:url" content="https://vitrinecity.com/perfis/rita-lobo.html">
 <meta property="og:locale" content="pt_BR">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-371KXJCRWH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-371KXJCRWH');
+</script>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: Arial, Helvetica, sans-serif; background: #f4f7f2; color: #1c2a1a; line-height: 1.5; }
@@ -43,6 +51,21 @@
   .player.yt { max-width: 640px; }
   .player.yt iframe { aspect-ratio: 16/9; height: auto; }
   .player.vert iframe { aspect-ratio: 9/16; height: auto; }
+  .thumb-video { display: block; position: relative; max-width: 640px; margin: 0 auto 18px; text-decoration: none; }
+  .thumb-video img { width: 100%; border-radius: 12px; display: block; }
+  .thumb-botao { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); background: #c4302b; color: #fff; font-size: 20px; font-weight: bold; padding: 13px 24px; border-radius: 999px; box-shadow: 0 2px 10px rgba(0,0,0,.4); white-space: nowrap; }
+  .a-seguir { text-align: center; font-size: 17px; color: #444; margin: -4px 0 16px; }
+  .vc-barra { position: fixed; left: 50%; transform: translate(-50%, 140%); bottom: 14px; width: min(680px, calc(100% - 20px)); background: #fff; border: 2px solid #1e6b34; border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,.28); z-index: 60; transition: transform .45s ease; padding: 10px 42px 10px 12px; }
+  .vc-barra.visivel { transform: translate(-50%, 0); }
+  .vc-barra .vc-x { position: absolute; top: 4px; right: 6px; background: none; border: 0; font-size: 17px; line-height: 1; color: #666; cursor: pointer; padding: 6px; }
+  .vc-item { display: none; align-items: center; gap: 12px; text-decoration: none; color: #1c2a1a; }
+  .vc-item.ativo { display: flex; }
+  .vc-item img { width: 88px; height: 54px; object-fit: cover; border-radius: 8px; flex: none; background: #ddd; }
+  .vc-txt { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+  .vc-txt small { font-size: 12px; color: #1e6b34; font-weight: bold; text-transform: uppercase; letter-spacing: .3px; }
+  .vc-txt strong { font-size: 16px; line-height: 1.25; }
+  .vc-benef { font-size: 14px; color: #555; }
+  .vc-btn { flex: none; background: #1e6b34; color: #fff; font-weight: bold; padding: 9px 14px; border-radius: 9px; font-size: 15px; }
   .cta { background: #eaf3e6; border: 2px solid #1e6b34; border-radius: 14px; padding: 20px 16px; margin-top: 30px; text-align: center; }
   .cta.azul { background: #e8eef5; border-color: #173a5e; }
   .cta h2 { font-size: 23px; margin-bottom: 10px; }
@@ -62,6 +85,7 @@
     <a class="botao botao-claro-azul" href="https://www.instagram.com/ritalobo" target="_blank" rel="noopener">📷 Instagram oficial</a>
     <h2 class="titulo-secao">Posts mais recentes</h2>
     <div class="grade">
+      <a class="cartao azul" href="https://vitrinecity.com/perfis/rita-lobo/youtube-receitas-com-lentilha-pro-ano-novo-saladas-ensopado-e-pastin.html"><img src="https://i.ytimg.com/vi/B-LP_nRHfEI/hqdefault.jpg" alt="Receitas com lentilha pro Ano Novo: saladas, ensopado e pastinha | Rita Lobo" loading="lazy"><span class="rede">YouTube</span><div class="tit">Receitas com lentilha pro Ano Novo: saladas, ensopado e pastinha | Rita Lobo</div><div class="meta">2026-12-29</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/rita-lobo/youtube-como-lidar-com-o-processo-de-envelhecimento.html"><img src="https://i.ytimg.com/vi/j9csQT-TG7s/hqdefault.jpg" alt="Como lidar com o processo de envelhecimento" loading="lazy"><span class="rede">YouTube</span><div class="tit">Como lidar com o processo de envelhecimento</div><div class="meta">2026-12-27</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/rita-lobo/youtube-costelinha-assada-com-paprica-e-laranja-pro-ano-novo-rita-lo.html"><img src="https://i.ytimg.com/vi/QU2ZPTJ-efs/hqdefault.jpg" alt="Costelinha assada com páprica e laranja pro Ano Novo | Rita Lobo" loading="lazy"><span class="rede">YouTube</span><div class="tit">Costelinha assada com páprica e laranja pro Ano Novo | Rita Lobo</div><div class="meta">2026-12-27</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/rita-lobo/youtube-salada-de-feijao-fradinho-pro-ano-novo-alimentos-da-sorte-ri.html"><img src="https://i.ytimg.com/vi/6GUUm4xCFfk/hqdefault.jpg" alt="Salada de feijão-fradinho pro Ano Novo: alimentos da sorte | Rita Lobo" loading="lazy"><span class="rede">YouTube</span><div class="tit">Salada de feijão-fradinho pro Ano Novo: alimentos da sorte | Rita Lobo</div><div class="meta">2026-12-26</div></a>
@@ -76,7 +100,6 @@
       <a class="cartao azul" href="https://vitrinecity.com/perfis/rita-lobo/youtube-a-importancia-de-estabelecer-limites-para-os-filhos.html"><img src="https://i.ytimg.com/vi/77tgYLaEOuE/hqdefault.jpg" alt="A importância de estabelecer limites para os filhos" loading="lazy"><span class="rede">YouTube</span><div class="tit">A importância de estabelecer limites para os filhos</div><div class="meta">2026-12-19</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/rita-lobo/youtube-como-destrinchar-e-adiantar-o-peru-de-natal-rita-lobo.html"><img src="https://i.ytimg.com/vi/GsQN65U0nj8/hqdefault.jpg" alt="Como destrinchar e adiantar o peru de Natal | Rita Lobo" loading="lazy"><span class="rede">YouTube</span><div class="tit">Como destrinchar e adiantar o peru de Natal | Rita Lobo</div><div class="meta">2026-12-19</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/rita-lobo/youtube-o-que-a-sua-alimentacao-tem-a-ver-com-a-saude-do-seu-cerebro.html"><img src="https://i.ytimg.com/vi/nMR3Da_N7iA/hqdefault.jpg" alt="O que a sua alimentação tem a ver com a saúde do seu cérebro? Tudo!" loading="lazy"><span class="rede">YouTube</span><div class="tit">O que a sua alimentação tem a ver com a saúde do seu cérebro? Tudo!</div><div class="meta">2026-12-18</div></a>
-      <a class="cartao azul" href="https://vitrinecity.com/perfis/rita-lobo/youtube-pernil-desfiado-na-panela-de-pressao-eletrica-pro-natal-rita.html"><img src="https://i.ytimg.com/vi/_oUIs5UzhhE/hqdefault.jpg" alt="Pernil desfiado na panela de pressão elétrica pro Natal | Rita Lobo" loading="lazy"><span class="rede">YouTube</span><div class="tit">Pernil desfiado na panela de pressão elétrica pro Natal | Rita Lobo</div><div class="meta">2026-12-18</div></a>
     </div>
     <div class="cta azul"><h2>Você também pode ter uma página assim</h2><p>Lojas, prestadores e criadores ganham uma página completa na Vitrine City, a cidade digital das lojas.</p><a class="botao botao-azul" href="https://vitrinecity.com">🏙️ Conhecer a Vitrine City</a></div>
   </main>
