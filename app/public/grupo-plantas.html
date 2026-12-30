@@ -160,6 +160,9 @@ footer a{color:#1d7a3a;font-weight:700}
     if(window.gtag)gtag('event','grupo_whatsapp_salvo',{grupo:'plantas'});
     document.getElementById('whats-ok').style.display='block';
     btn.style.display='none';
+    var texto=encodeURIComponent('Olá! Entrei no grupo Ofertas VIP Jardim Plantas e quero receber as ofertas também no meu WhatsApp: '+v);
+    abrir();
+    bolha('💌 <b>Mensagem privada pra você:</b> número salvo! ✅<br><br>Pra receber as ofertas também no seu WhatsApp, toque aqui e envie a mensagem já pronta: <a href="https://wa.me/5562991000853?text='+texto+'" target="_blank" rel="noopener">receber no meu WhatsApp</a>.<br><br>Assim a equipe já te chama no privado com as novidades do grupo. 🌿','agente');
   });
 
   var chat=document.getElementById('chat'),msgs=document.getElementById('msgs'),
