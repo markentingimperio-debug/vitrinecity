@@ -177,6 +177,18 @@ footer a{color:#1d7a3a;font-weight:700}
     input.focus();
   }
   document.getElementById('abrir-chat').addEventListener('click',abrir);
+
+  // Mensagem privada automática para quem entra no grupo
+  try{
+    if(!localStorage.getItem('vc_grupo_plantas_msg_privada')){
+      setTimeout(function(){
+        abrir();
+        bolha('💌 <b>Mensagem privada da equipe Vitrine City só pra você:</b><br><br>Seja muito bem-vindo(a) ao grupo Ofertas VIP Jardim Plantas! 🌿 Você já entrou, sem cadastro e sem pagar nada.<br><br>Aqui você recebe dicas e ofertas de plantas em primeira mão. Me conta: qual planta você mais quer cuidar ou comprar? Eu te ajudo aqui mesmo, no privado.','agente');
+        localStorage.setItem('vc_grupo_plantas_msg_privada',new Date().toISOString());
+        if(window.gtag)gtag('event','grupo_msg_privada_enviada',{grupo:'plantas'});
+      },1800);
+    }
+  }catch(e){}
   document.getElementById('fechar-chat').addEventListener('click',function(){chat.classList.remove('aberto');});
   form.addEventListener('submit',function(ev){
     ev.preventDefault();
