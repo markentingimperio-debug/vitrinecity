@@ -10,6 +10,8 @@
 <meta property="og:title" content="Ofertas VIP Jardim Plantas — Vitrine City">
 <meta property="og:description" content="Dicas de plantas, ofertas e novidades de jardinagem. Grupo gratuito, entre com um toque.">
 <meta property="og:image" content="https://images.pexels.com/photos/39823779/pexels-photo-39823779/free-photo-of-vibrant-indoor-potted-green-plants-in-garden.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1d7a3a">
 <script src="/analytics.js?v=20261228-2"></script>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#e9f2e7;color:#17301b;font-size:19px;line-height:1.5}
@@ -45,6 +47,14 @@ footer a{color:#1d7a3a;font-weight:700}
 #chat form{display:flex;gap:8px;padding:12px;background:#fff}
 #chat input{flex:1;font-size:19px;padding:15px;border:2px solid #1d7a3a;border-radius:12px}
 #chat form button{background:#1d7a3a;color:#fff;border:0;border-radius:12px;padding:0 22px;font-size:19px;font-weight:900;cursor:pointer}
+#popup-app{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:55;max-width:616px;margin:0 auto;background:#fff;border-radius:18px;box-shadow:0 6px 28px #0005;padding:18px}
+#popup-app.mostrar{display:block}
+#popup-app h3{margin:0 0 6px;font-size:21px}
+#popup-app p{margin:0 0 14px;font-size:17px;color:#3c5a42}
+#popup-app .acoes{display:flex;gap:8px}
+#popup-app button{flex:1;border:0;border-radius:12px;padding:15px 6px;font-size:18px;font-weight:900;cursor:pointer}
+#instalar-app{background:#1d7a3a;color:#fff}
+#fechar-popup{background:#e9f2e7;color:#17301b}
 </style>
 </head>
 <body>
@@ -106,6 +116,16 @@ footer a{color:#1d7a3a;font-weight:700}
 </footer>
 </div>
 
+<aside id="popup-app" aria-label="Baixar aplicativo Vitrine City">
+<h3>📲 Baixe o aplicativo Vitrine City</h3>
+<p>🔒 <b>100% seguro e grátis.</b> Fica na tela do seu celular, abre rápido e você não perde nenhuma oferta do grupo. Sem ocupar espaço.</p>
+<div class="acoes">
+<button id="instalar-app" type="button">Baixar aplicativo</button>
+<button id="fechar-popup" type="button">Agora não</button>
+</div>
+<p id="popup-ajuda" style="display:none;margin:12px 0 0">Toque nos <b>três pontinhos ⋮</b> do navegador e depois em <b>“Adicionar à tela inicial”</b> ou <b>“Instalar aplicativo”</b>.</p>
+</aside>
+
 <section id="chat" aria-label="Chat de vendas Vitrine City">
 <div class="cab"><span>🌿 Atendimento Vitrine City</span><button id="fechar-chat" type="button" aria-label="Fechar">✕</button></div>
 <div id="msgs"></div>
@@ -163,6 +183,23 @@ footer a{color:#1d7a3a;font-weight:700}
         if(window.gtag)gtag('event','grupo_chat_pedido_montado',{grupo:'plantas'});}
       else{bolha('Recebido! Se quiser outro produto, é só escrever o nome dele aqui. 🌿','agente');etapa=0;}
     },600);
+  });
+
+  var popup=document.getElementById('popup-app'),promptInstalar=null;
+  window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();promptInstalar=e;});
+  var jaInstalado=window.matchMedia('(display-mode: standalone)').matches;
+  var recusou=0;try{recusou=+localStorage.getItem('vc_popup_app_recusou')||0;}catch(e){}
+  if(!jaInstalado && Date.now()-recusou>7*24*60*60*1000){
+    setTimeout(function(){popup.classList.add('mostrar');},4000);
+  }
+  document.getElementById('fechar-popup').addEventListener('click',function(){
+    popup.classList.remove('mostrar');
+    try{localStorage.setItem('vc_popup_app_recusou',String(Date.now()));}catch(e){}
+  });
+  document.getElementById('instalar-app').addEventListener('click',function(){
+    if(window.gtag)gtag('event','grupo_popup_app_clicou',{grupo:'plantas'});
+    if(promptInstalar){promptInstalar.prompt();}
+    else{document.getElementById('popup-ajuda').style.display='block';}
   });
 })();
 </script>
