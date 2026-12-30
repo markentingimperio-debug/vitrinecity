@@ -29,10 +29,30 @@ h1{font-size:30px;margin:6px 0 4px;line-height:1.2}
 .reacoes{font-size:22px;margin-top:8px}
 footer{text-align:center;font-size:16px;color:#3c5a42;margin-top:28px}
 footer a{color:#1d7a3a;font-weight:700}
+.topbar{position:sticky;top:0;z-index:50;display:flex;gap:8px;margin:0 -14px;padding:10px 14px;background:#fff;box-shadow:0 2px 8px #0002}
+.topbar a,.topbar button{flex:1;text-align:center;font-size:19px;font-weight:900;border:0;border-radius:12px;padding:15px 6px;text-decoration:none;cursor:pointer}
+.btn-whats{background:#25d366;color:#fff}
+.btn-chat{background:#1d7a3a;color:#fff}
+#chat{display:none;position:fixed;inset:auto 0 0 0;z-index:60;background:#fff;border-radius:20px 20px 0 0;box-shadow:0 -4px 24px #0004;max-width:640px;margin:0 auto;max-height:82vh;flex-direction:column}
+#chat.aberto{display:flex}
+#chat .cab{background:#1d7a3a;color:#fff;padding:16px 18px;font-weight:900;font-size:20px;border-radius:20px 20px 0 0;display:flex;justify-content:space-between}
+#chat .cab button{background:none;border:0;color:#fff;font-size:24px;cursor:pointer}
+#msgs{padding:16px;overflow-y:auto;display:flex;flex-direction:column;gap:10px;background:#e9f2e7}
+.msg{max-width:85%;padding:12px 15px;border-radius:16px;font-size:18px;line-height:1.4}
+.msg.agente{background:#fff;align-self:flex-start}
+.msg.cliente{background:#c8f2c8;align-self:flex-end}
+.msg a{color:#1d7a3a;font-weight:800}
+#chat form{display:flex;gap:8px;padding:12px;background:#fff}
+#chat input{flex:1;font-size:19px;padding:15px;border:2px solid #1d7a3a;border-radius:12px}
+#chat form button{background:#1d7a3a;color:#fff;border:0;border-radius:12px;padding:0 22px;font-size:19px;font-weight:900;cursor:pointer}
 </style>
 </head>
 <body>
 <div class="wrap">
+<nav class="topbar">
+<a class="btn-whats" href="https://wa.me/5562991000853?text=Ol%C3%A1!%20Vim%20do%20grupo%20Ofertas%20VIP%20Jardim%20Plantas%20e%20quero%20saber%20das%20ofertas." target="_blank" rel="noopener">💬 WhatsApp</a>
+<button class="btn-chat" id="abrir-chat" type="button">🛒 Falar e comprar aqui</button>
+</nav>
 <header>
 <img class="hero" src="https://images.pexels.com/photos/39823779/pexels-photo-39823779/free-photo-of-vibrant-indoor-potted-green-plants-in-garden.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Plantas verdes vibrantes em vasos, jardim cheio de vida">
 <div class="avatar" aria-hidden="true">🌿</div>
@@ -85,6 +105,13 @@ footer a{color:#1d7a3a;font-weight:700}
 <p><a href="/">Vitrine City</a> · <a href="/social">Vitrine Social</a></p>
 </footer>
 </div>
+
+<section id="chat" aria-label="Chat de vendas Vitrine City">
+<div class="cab"><span>🌿 Atendimento Vitrine City</span><button id="fechar-chat" type="button" aria-label="Fechar">✕</button></div>
+<div id="msgs"></div>
+<form id="chat-form"><input id="chat-input" type="text" placeholder="Escreva sua mensagem..." autocomplete="off"><button type="submit">Enviar</button></form>
+</section>
+
 <script>
 (function(){
   var KEY='vc_grupo_plantas_membro';
@@ -103,6 +130,39 @@ footer a{color:#1d7a3a;font-weight:700}
     if(window.gtag)gtag('event','grupo_whatsapp_salvo',{grupo:'plantas'});
     document.getElementById('whats-ok').style.display='block';
     btn.style.display='none';
+  });
+
+  var chat=document.getElementById('chat'),msgs=document.getElementById('msgs'),
+      form=document.getElementById('chat-form'),input=document.getElementById('chat-input'),
+      etapa=0,pedido={};
+  function bolha(texto,quem){
+    var d=document.createElement('div');d.className='msg '+quem;d.innerHTML=texto;
+    msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;
+  }
+  function abrir(){
+    chat.classList.add('aberto');
+    if(!msgs.children.length){
+      bolha('Olá! 👋 Você já está no grupo Ofertas VIP Jardim Plantas. Eu te ajudo a comprar sem sair daqui. O que você procura? Pode escrever, por exemplo: <b>muda</b>, <b>adubo</b>, <b>vaso</b> ou o nome da planta.','agente');
+    }
+    input.focus();
+  }
+  document.getElementById('abrir-chat').addEventListener('click',abrir);
+  document.getElementById('fechar-chat').addEventListener('click',function(){chat.classList.remove('aberto');});
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var t=input.value.trim();if(!t)return;
+    bolha(t.replace(/</g,'&lt;'),'cliente');input.value='';
+    setTimeout(function(){
+      if(etapa===0){pedido.produto=t;etapa=1;
+        bolha('Perfeito! Anotei: <b>'+pedido.produto.replace(/</g,'&lt;')+'</b>. Qual é o seu nome?','agente');}
+      else if(etapa===1){pedido.nome=t;etapa=2;
+        bolha('Prazer, '+pedido.nome.replace(/</g,'&lt;')+'! De qual cidade você é? Assim confirmo entrega e o melhor preço pra você.','agente');}
+      else if(etapa===2){pedido.cidade=t;etapa=3;
+        var resumo=encodeURIComponent('Olá! Sou '+pedido.nome+', de '+pedido.cidade+'. Vim do grupo Ofertas VIP Jardim Plantas e quero comprar: '+pedido.produto+'. Pode me passar preço e entrega?');
+        bolha('Pronto, '+pedido.nome.replace(/</g,'&lt;')+'! ✅ Seu pedido está montado: <b>'+pedido.produto.replace(/</g,'&lt;')+'</b> para '+pedido.cidade.replace(/</g,'&lt;')+'.<br><br>Para fechar com preço e entrega confirmados pela loja, toque aqui: <a href="https://wa.me/5562991000853?text='+resumo+'" target="_blank" rel="noopener">confirmar meu pedido</a> — já vai tudo preenchido, é só enviar.<br><br>Ou veja direto na <a href="/loja-agrotecnica.html">loja oficial Agrotecnica</a>.','agente');
+        if(window.gtag)gtag('event','grupo_chat_pedido_montado',{grupo:'plantas'});}
+      else{bolha('Recebido! Se quiser outro produto, é só escrever o nome dele aqui. 🌿','agente');etapa=0;}
+    },600);
   });
 })();
 </script>
