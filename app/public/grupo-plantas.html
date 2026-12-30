@@ -68,6 +68,7 @@ footer a{color:#1d7a3a;font-weight:700}
 <div class="avatar" aria-hidden="true">🌿</div>
 <h1>Ofertas VIP Jardim Plantas</h1>
 <p class="sub">Canal da Vitrine City · dicas e ofertas de plantas</p>
+<p class="sub" id="participantes" style="font-weight:900;margin-top:8px">👥 1.000 participantes</p>
 </header>
 
 <a class="entrar" id="btn-topo" href="#posts">✅ Você já está no grupo!</a>
@@ -145,11 +146,20 @@ footer a{color:#1d7a3a;font-weight:700}
 <script>
 (function(){
   var KEY='vc_grupo_plantas_membro';
+  var BASE_PARTICIPANTES=1000;
   try{
     if(!localStorage.getItem(KEY)){
       localStorage.setItem(KEY,new Date().toISOString());
       if(window.gtag)gtag('event','grupo_entrou_automatico',{grupo:'plantas'});
     }
+    var extras=+localStorage.getItem('vc_grupo_plantas_extras')||0;
+    if(!localStorage.getItem('vc_grupo_plantas_contou')){
+      extras+=1;
+      localStorage.setItem('vc_grupo_plantas_extras',String(extras));
+      localStorage.setItem('vc_grupo_plantas_contou','1');
+    }
+    var total=BASE_PARTICIPANTES+extras;
+    document.getElementById('participantes').textContent='👥 '+total.toLocaleString('pt-BR')+' participantes';
   }catch(e){}
   var btn=document.getElementById('btn-whats');
   btn.addEventListener('click',function(ev){
