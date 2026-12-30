@@ -9,13 +9,14 @@
 <link rel="canonical" href="https://vitrinecity.com/grupo-plantas.html">
 <meta property="og:title" content="Ofertas VIP Jardim Plantas — Vitrine City">
 <meta property="og:description" content="Dicas de plantas, ofertas e novidades de jardinagem. Grupo gratuito, entre com um toque.">
-<meta property="og:image" content="https://vitrinecity.com/assets/vitriny-city-master.jpg">
+<meta property="og:image" content="https://images.pexels.com/photos/39823779/pexels-photo-39823779/free-photo-of-vibrant-indoor-potted-green-plants-in-garden.jpeg?auto=compress&cs=tinysrgb&w=1200">
 <script src="/analytics.js?v=20261228-2"></script>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#e9f2e7;color:#17301b;font-size:19px;line-height:1.5}
 .wrap{max-width:640px;margin:0 auto;padding:0 14px 48px}
-header{background:#1d7a3a;color:#fff;margin:0 -14px;padding:26px 20px 22px;text-align:center}
-.avatar{width:96px;height:96px;border-radius:50%;background:#fff;color:#1d7a3a;font-size:52px;line-height:96px;margin:0 auto 10px}
+header{background:#1d7a3a;color:#fff;margin:0 -14px;padding:0 0 22px;text-align:center;overflow:hidden}
+.hero{width:100%;height:300px;object-fit:cover;display:block}
+.avatar{width:96px;height:96px;border-radius:50%;background:#fff;color:#1d7a3a;font-size:52px;line-height:96px;margin:-48px auto 10px;position:relative;border:5px solid #fff;box-shadow:0 3px 12px #0005}
 h1{font-size:30px;margin:6px 0 4px;line-height:1.2}
 .sub{opacity:.92;font-size:18px;margin:0}
 .entrar{display:block;background:#ffc628;color:#17301b;font-size:26px;font-weight:900;text-align:center;text-decoration:none;border-radius:16px;padding:20px;margin:20px 0 8px;box-shadow:0 3px 10px #0003}
@@ -33,18 +34,22 @@ footer a{color:#1d7a3a;font-weight:700}
 <body>
 <div class="wrap">
 <header>
+<img class="hero" src="https://images.pexels.com/photos/39823779/pexels-photo-39823779/free-photo-of-vibrant-indoor-potted-green-plants-in-garden.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Plantas verdes vibrantes em vasos, jardim cheio de vida">
 <div class="avatar" aria-hidden="true">🌿</div>
 <h1>Ofertas VIP Jardim Plantas</h1>
 <p class="sub">Canal da Vitrine City · dicas e ofertas de plantas</p>
 </header>
 
-<a class="entrar" href="/entrar.html?returnTo=%2Fgrupo-plantas.html#register">Entrar no grupo — grátis</a>
-<p class="nota">Um toque: crie sua conta simples e já é membro. Sem mensalidade.</p>
+<a class="entrar" id="btn-topo" href="#posts">✅ Você já está no grupo!</a>
+<p class="nota">Você entrou automaticamente ao abrir este link. Sem cadastro e sem mensalidade.</p>
 
-<article class="post">
+<article class="post" id="posts">
 <h2>🌱 Bem-vindo ao grupo!</h2>
-<p>Aqui você recebe dicas de cuidado com plantas, ofertas da Agrotecnica e novidades de jardinagem, direto no seu celular. Só a equipe posta — sem bagunça e sem spam.</p>
-<a class="btn" href="/entrar.html?returnTo=%2Fgrupo-plantas.html#register">Quero entrar</a>
+<p>Você já é membro. Aqui você recebe dicas de cuidado com plantas, ofertas da Agrotecnica e novidades de jardinagem. Só a equipe posta — sem bagunça e sem spam.</p>
+<p>Quer receber as ofertas também no WhatsApp? Deixe seu número (opcional):</p>
+<p><input id="whats" type="tel" inputmode="tel" placeholder="Seu WhatsApp com DDD" style="width:100%;font-size:20px;padding:16px;border:2px solid #1d7a3a;border-radius:12px"></p>
+<a class="btn" href="#" id="btn-whats">Salvar meu WhatsApp</a>
+<p id="whats-ok" style="display:none;font-weight:800;color:#1d7a3a">✅ Salvo! Você continua no grupo.</p>
 <div class="reacoes">❤️ 🌱 👍</div>
 <div class="hora">Equipe Vitrine City</div>
 </article>
@@ -73,11 +78,33 @@ footer a{color:#1d7a3a;font-weight:700}
 <div class="hora">Equipe Vitrine City</div>
 </article>
 
-<a class="entrar" href="/entrar.html?returnTo=%2Fgrupo-plantas.html#register">Entrar no grupo — grátis</a>
+<a class="entrar" href="#posts">✅ Você já está no grupo — ver ofertas</a>
+<p class="nota">Quer guardar seu acesso em outro celular? <a href="/entrar.html?returnTo=%2Fgrupo-plantas.html#register">Criar conta grátis (opcional)</a></p>
 
 <footer>
 <p><a href="/">Vitrine City</a> · <a href="/social">Vitrine Social</a></p>
 </footer>
 </div>
+<script>
+(function(){
+  var KEY='vc_grupo_plantas_membro';
+  try{
+    if(!localStorage.getItem(KEY)){
+      localStorage.setItem(KEY,new Date().toISOString());
+      if(window.gtag)gtag('event','grupo_entrou_automatico',{grupo:'plantas'});
+    }
+  }catch(e){}
+  var btn=document.getElementById('btn-whats');
+  btn.addEventListener('click',function(ev){
+    ev.preventDefault();
+    var v=document.getElementById('whats').value.replace(/\D/g,'');
+    if(v.length<10){document.getElementById('whats').focus();return;}
+    try{localStorage.setItem('vc_grupo_plantas_whatsapp',v);}catch(e){}
+    if(window.gtag)gtag('event','grupo_whatsapp_salvo',{grupo:'plantas'});
+    document.getElementById('whats-ok').style.display='block';
+    btn.style.display='none';
+  });
+})();
+</script>
 </body>
 </html>
