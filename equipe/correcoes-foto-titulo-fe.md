@@ -13,7 +13,7 @@ Critério: OK = foto pertinente ao tema específico; TROCADA = outro assunto; GE
 | 7 | https://vitrinecity.com/fe/jejum-e-abstinencia-na-fe-catolica.html | Jejum e abstinência na fé católica | velas acesas repetidas | GENÉRICA | banco Pipa: `jejum-vertical.jpg` (QC Ludo, selo IA) |
 | 8 | https://vitrinecity.com/fe/anjo-da-guarda-na-fe-catolica.html | Anjo da Guarda na fé católica | velas acesas repetidas | GENÉRICA | banco Pipa: `anjo-da-guarda-vertical.jpg` (QC Ludo, selo IA) |
 | 9 | https://vitrinecity.com/fe/sagrado-coracao-de-jesus-e-as-primeiras-sextas-feiras.html | Sagrado Coração de Jesus e as primeiras sextas-feiras | velas acesas repetidas | GENÉRICA | banco Pipa: `sagrado-coracao-de-jesus-vertical.jpg` (QC Ludo, selo IA) |
-| 10 | https://vitrinecity.com/fe/como-rezar-o-terco-passo-a-passo.html | Como rezar o terço passo a passo? | velas acesas repetidas | GENÉRICA | sem correspondente no banco — segue em busca |
+| 10 | https://vitrinecity.com/fe/como-rezar-o-terco-passo-a-passo.html | Como rezar o terço passo a passo? | velas acesas repetidas | GENÉRICA | banco Pipa: `avo-rezando-terco-vertical.jpg` (QC Ludo, selo IA) |
 | 11 | https://vitrinecity.com/fe/o-que-e-uma-novena-e-como-fazer.html | O que é uma novena e como fazer? | velas acesas repetidas | GENÉRICA | banco Pipa: `novena-vertical.jpg` (QC Ludo, selo IA) |
 | 12 | https://vitrinecity.com/fe/como-acompanhar-o-santo-do-dia.html | Como acompanhar o santo do dia? | velas acesas repetidas | GENÉRICA | sem correspondente no banco — segue em busca |
 | 13 | https://vitrinecity.com/fe/oracao-da-manha-por-que-tanta-gente-comeca-o-dia-rezando.html | Oração da manhã: por que tanta gente começa o dia rezando? | céu da manhã | OK | — |
@@ -32,7 +32,7 @@ Critério: OK = foto pertinente ao tema específico; TROCADA = outro assunto; GE
 | 26 | https://vitrinecity.com/fe/pagina-3.html | Fé e devoções — Página 3 de 14 | foto genérica de devoção | GENÉRICA | sem correspondente no banco — segue em busca |
 | 27 | https://vitrinecity.com/fe/pagina-14.html | Fé e devoções — Página 14 de 14 | foto genérica de devoção | GENÉRICA | sem correspondente no banco — segue em busca |
 | 28 | https://vitrinecity.com/oracoes/oracao-da-manha-para-comecar-bem-o-dia-salmos-143-8.html | Oração da manhã para começar bem o dia — Salmos 143:8 | mãos em oração/Bíblia repetidas | GENÉRICA | banco Pipa: `oracao-da-manha-vertical.jpg` (QC Ludo, selo IA) |
-| 29 | https://vitrinecity.com/oracoes/oracao-da-noite-para-dormir-em-paz-salmos-4-8.html | Oração da noite, para dormir em paz — Salmos 4:8 | mãos em oração/Bíblia repetidas | GENÉRICA | sem correspondente no banco — segue em busca |
+| 29 | https://vitrinecity.com/oracoes/oracao-da-noite-para-dormir-em-paz-salmos-4-8.html | Oração da noite, para dormir em paz — Salmos 4:8 | mãos em oração/Bíblia repetidas | GENÉRICA | banco Pipa: `oracao-da-noite` (QC Ludo, selo IA) |
 | 30 | https://vitrinecity.com/oracoes/oracao-pelo-esposo-ou-pela-esposa-eclesiastes-4-9.html | Oração pelo esposo ou pela esposa — Eclesiastes 4:9 | mãos em oração/Bíblia repetidas | GENÉRICA | sem correspondente no banco — segue em busca |
 | 31 | https://vitrinecity.com/oracoes/oracao-pelos-pais-idosos-efesios-6-2.html | Oração pelos pais idosos — Efésios 6:2 | mãos em oração/Bíblia repetidas | GENÉRICA | sem correspondente no banco — segue em busca |
 | 32 | https://vitrinecity.com/oracoes/oracao-por-quem-esta-no-hospital-salmos-121-2.html | Oração por quem está no hospital — Salmos 121:2 | mãos em oração/Bíblia repetidas | GENÉRICA | sem correspondente no banco — segue em busca |
@@ -63,3 +63,5 @@ Critério: OK = foto pertinente ao tema específico; TROCADA = outro assunto; GE
 Nota: os índices indicam paginação maior (fé 14 páginas, orações 10); esta varredura cobre as páginas listadas nos índices principais. Arroz de forno não duplicado (já nas TROCADA de receitas).
 
 **Mapeamento banco Pipa (1.254 slugs): 20/52 com slug correspondente, 32 sem correspondente no banco — segue em busca.**
+
+**Remapeamento lista atualizada (2.266 arquivos): das 32 sem correspondente, 2 fecharam, 30 seguem em busca.**
