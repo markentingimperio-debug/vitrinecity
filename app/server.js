@@ -3,6 +3,7 @@ import {cleanPublicRoutes} from './clean-public-routes.js';
 import { setupCatalogProductImages } from './catalog-product-images.js';
 import {setupCityMembership} from './city-membership.js';
 import {setupCampaignPreferences} from './campaign-preferences.js';
+import {setupGrupoPlantasContador} from './grupo-plantas-contador.js';
 import { integrationObserver, openRouterOperation } from './integration-health.js';
 import {videoReceipt,videoPollingUrl,videoPollState,videoFailureMessage,videoRetryableFailure,videoProjectUnchanged,downloadVideo} from './video-provider-receipts.js';
 import express from 'express';
@@ -2662,6 +2663,7 @@ setupCourierAccount({app,db,requireCourier,requireAdmin,sameOriginOnly,hashPassw
   siteUrl:SITE_URL,publicDir:path.join(dir,'public'),redispatch:dispatchNextCourier});
 setupCityMembership(app,{db,currentUser,requireUser,sameOriginOnly,isAdministrativeUser,grantGameReward:cityRewards.grantGame});
 const campaignPreferences=setupCampaignPreferences(app,{db,requireUser,sameOriginOnly,recordConsent});
+setupGrupoPlantasContador(app,{db,requireAdmin});
 const adminAnalytics = setupAdminAnalytics({ app, db, requireAdmin, publicDir: path.join(dir, 'public') });
 setupReviewImporter({ app, db, requireAdmin, sameOriginOnly, publicDir: path.join(dir, 'public') });
 const cryptoObservability = createCryptoObservability(db);
