@@ -35,6 +35,20 @@ SECTIONS = {
     "bem-estar": ("Bem-estar", "Orientações práticas para rotina equilibrada, descanso e qualidade de vida.", "feed.xml"),
 }
 
+# Imagem padrão por seção (fallback de card, validada com exists na emissão)
+SECTION_DEFAULT_IMGS = {
+    "fe": ["img/pool/indice-fe-vertical.jpg", "img/pool/maos-oracao-biblia.jpg"],
+    "oracoes": ["img/pool/indice-oracoes-1-vertical.jpg", "img/pool/maos-oracao-biblia.jpg"],
+    "receitas": ["img/pool/prato-brasileiro.jpg", "img/pool/brigadeiros.jpg"],
+    "jardinagem": ["img/pool/composto-nas-maos.jpg", "img/pool/composteira.jpg"],
+    "plantas-de-casa": ["img/pool/composteira.jpg", "img/pool/composto-nas-maos.jpg"],
+    "roteiros-de-plantas": ["img/pool/composto-nas-maos.jpg", "img/pool/composteira.jpg"],
+    "casa-e-limpeza": ["img/pool/mop-giratorio.jpg"],
+    "comparativos": ["img/pool/air-fryer-e-forninho.jpg"],
+    "guias-de-compra": ["img/pool/air-fryer-e-forninho.jpg"],
+    "pesca-e-camping": ["img/pool/amanhecer-campo.jpg"],
+}
+
 TITLE_RE = re.compile(r"<title>(.*?)</title>", re.S | re.I)
 H1_RE = re.compile(r"<h1[^>]*>(.*?)</h1>", re.S | re.I)
 TAG_RE = re.compile(r"<[^>]+>")
@@ -66,20 +80,42 @@ def read_article_card(sec, fn):
 
     img_src = ""
     img_alt = title
+    # Varre TODAS as imagens do artigo até achar uma válida de verdade:
+    # externa (http) vale; local (absoluto ou relativo) só vale se o arquivo
+    # EXISTE em app/public — src que não resolve pra arquivo real não sai.
+    candidatos = []
     for rx in (FIG_IMG_RE, ANY_IMG_RE):
-        m = rx.search(txt)
-        if m:
-            attrs = m.group(1)
-            sm = ATTR_SRC_RE.search(attrs)
-            if sm and not sm.group(1).startswith("data:"):
-                cand = sm.group(1).strip()
-                if cand.startswith("/"):
-                    if not os.path.isfile(os.path.join(PUB, cand.lstrip("/").split("?")[0])):
-                        continue
-                img_src = cand
-                am = ATTR_ALT_RE.search(attrs)
-                if am and am.group(1).strip():
-                    img_alt = clean(am.group(1))
+        candidatos.extend(rx.findall(txt))
+    for attrs in candidatos:
+        sm = ATTR_SRC_RE.search(attrs)
+        if not sm:
+            continue
+        cand = sm.group(1).strip()
+        if not cand or cand.startswith("data:"):
+            continue
+        if cand.startswith(("http://", "https://")):
+            img_src = cand
+        elif cand.startswith("/"):
+            if not os.path.isfile(os.path.join(PUB, cand.lstrip("/").split("?")[0])):
+                continue
+            img_src = cand
+        else:
+            rel = cand.split("?")[0]
+            if os.path.isfile(os.path.join(PUB, sec, rel)):
+                img_src = f"/{sec}/{rel}"
+            elif os.path.isfile(os.path.join(PUB, rel)):
+                img_src = f"/{rel}"
+            else:
+                continue
+        am = ATTR_ALT_RE.search(attrs)
+        if am and am.group(1).strip():
+            img_alt = clean(am.group(1))
+        break
+    if not img_src:
+        # Fallback: imagem padrão da seção já hospedada no pool (se existir).
+        for padrao in SECTION_DEFAULT_IMGS.get(sec, []):
+            if os.path.isfile(os.path.join(PUB, padrao)):
+                img_src = "/" + padrao
                 break
 
     # Extract existing order hint from current index if needed later; prioritize pilar
