@@ -38,7 +38,7 @@ FEEDS = [
             "comparativos",
             "roteiros-de-plantas",
         ],
-        "limit": 30,
+        "limit": 200,
         "balanced": True,
     },
     {
@@ -47,7 +47,7 @@ FEEDS = [
         "link": f"{SITE}/fe/",
         "description": "Orações, salmos e conteúdos de fé revisados da Vitrine City.",
         "sections": ["fe", "oracoes"],
-        "limit": 25,
+        "limit": 200,
         "balanced": True,
     },
     {
@@ -56,7 +56,7 @@ FEEDS = [
         "link": f"{SITE}/receitas/",
         "description": "Receitas caseiras passo a passo da Vitrine City.",
         "sections": ["receitas"],
-        "limit": 25,
+        "limit": 200,
         "balanced": False,
     },
     {
@@ -65,7 +65,7 @@ FEEDS = [
         "link": f"{SITE}/jardinagem/",
         "description": "Guias práticos de jardinagem, hortas e plantas de casa da Vitrine City.",
         "sections": ["jardinagem", "plantas-de-casa", "roteiros-de-plantas"],
-        "limit": 25,
+        "limit": 200,
         "balanced": True,
     },
     {
@@ -74,7 +74,7 @@ FEEDS = [
         "link": f"{SITE}/casa-e-limpeza/",
         "description": "Dicas práticas de limpeza e organização doméstica da Vitrine City.",
         "sections": ["casa-e-limpeza"],
-        "limit": 25,
+        "limit": 200,
         "balanced": False,
     },
     {
@@ -83,7 +83,7 @@ FEEDS = [
         "link": f"{SITE}/guias-de-compra/",
         "description": "Guias de compra e comparativos úteis para o dia a dia na Vitrine City.",
         "sections": ["guias-de-compra", "comparativos"],
-        "limit": 25,
+        "limit": 200,
         "balanced": True,
     },
 ]
@@ -99,6 +99,41 @@ ANY_IMG_RE = re.compile(r'<img\b[^>]*src=["\']([^"\']+)["\']', re.I)
 JSONLD_RE = re.compile(r'<script\s+type=["\']application/ld\+json["\']\s*>(.*?)</script>', re.S | re.I)
 SCRIPT_STYLE_RE = re.compile(r'<(?:script|style)\b[^>]*>.*?</(?:script|style)>', re.S | re.I)
 TAG_RE = re.compile(r"<[^>]+>")
+
+
+POOL_FILE_RE = re.compile(r"^(.+?)(?:-v(\d+))?-vertical\.(jpg|jpeg|png)$", re.I)
+POOL_GENERIC_RE = re.compile(r"^(.+)\.(jpg|jpeg|png|webp)$", re.I)
+
+
+def load_pool_index():
+    """slug -> arquivo em img/pool (verticais do banco têm prioridade:
+    maior versão vence; genérico só entra se não houver vertical)."""
+    pool_dir = os.path.join(PUB, "img", "pool")
+    idx = {}
+    if not os.path.isdir(pool_dir):
+        return idx, []
+    for nome in os.listdir(pool_dir):
+        m = POOL_FILE_RE.match(nome)
+        if m:
+            slug, ver = m.group(1), int(m.group(2) or 0)
+            if slug not in idx or ver > idx[slug][0]:
+                idx[slug] = (ver, nome)
+            continue
+        g = POOL_GENERIC_RE.match(nome)
+        if g and g.group(1) not in idx:
+            idx[g.group(1)] = (-1, nome)
+    return idx, sorted(idx, key=len, reverse=True)
+
+
+def pool_match(slug, idx, ordenado):
+    """Exato, ou maior slug do pool que é prefixo da página com fronteira
+    de hífen (banco 'salmo-42' x página 'salmo-42-completo-...')."""
+    if slug in idx:
+        return idx[slug][1]
+    for cand in ordenado:
+        if slug.startswith(cand + "-"):
+            return idx[cand][1]
+    return None
 
 
 def load_sitemap_dates():
@@ -170,7 +205,7 @@ def resolve_image(raw_src):
     return url, size, mime
 
 
-def inspect_article(fp, section, sitemap_dates):
+def inspect_article(fp, section, sitemap_dates, pool_idx=None, pool_ordenado=None):
     html = open(fp, encoding="utf-8", errors="ignore").read()
     if NOINDEX_RE.search(html) or REFRESH_RE.search(html):
         return None
@@ -197,15 +232,26 @@ def inspect_article(fp, section, sitemap_dates):
     if words < 650:
         return None
 
-    # Resolve primary image (prefer figure img, then og:image, then any img)
+    # Resolve primary image: vertical do banco hospedada (img/pool, casa
+    # pelo slug) tem prioridade — é o formato de Pin; senão figure/og/img.
     img_url, img_len, img_mime = None, 0, None
-    for rx in (FIG_IMG_RE, OG_IMG_RE, ANY_IMG_RE):
-        m = rx.search(html)
-        if m:
-            u, l, mt = resolve_image(m.group(1))
-            if u:
-                img_url, img_len, img_mime = u, l, mt
-                break
+    if pool_idx:
+        slug = os.path.basename(canon)[:-5] if canon.endswith(".html") else ""
+        nome_pool = pool_match(slug, pool_idx, pool_ordenado or []) if slug else None
+        if nome_pool:
+            caminho = os.path.join(PUB, "img", "pool", nome_pool)
+            if os.path.isfile(caminho) and os.path.getsize(caminho) >= 1024:
+                img_url = f"{SITE}/img/pool/{nome_pool}"
+                img_len = os.path.getsize(caminho)
+                img_mime = "image/png" if nome_pool.lower().endswith(".png") else "image/jpeg"
+    if not img_url:
+        for rx in (FIG_IMG_RE, OG_IMG_RE, ANY_IMG_RE):
+            m = rx.search(html)
+            if m:
+                u, l, mt = resolve_image(m.group(1))
+                if u:
+                    img_url, img_len, img_mime = u, l, mt
+                    break
     if not img_url:
         return None
 
@@ -331,6 +377,8 @@ def render_rss(cfg, items):
 
 def main():
     sitemap_dates = load_sitemap_dates()
+    pool_idx, pool_ordenado = load_pool_index()
+    print(f"Pool de imagens hospedadas: {len(pool_idx)} slugs casáveis.")
     all_sections = sorted({s for cfg in FEEDS for s in cfg["sections"]})
     by_section = {}
     scanned = 0
@@ -346,7 +394,7 @@ def main():
             if not fn.endswith(".html") or fn == "index.html" or fn.startswith("pagina-"):
                 continue
             scanned += 1
-            item = inspect_article(os.path.join(sec_dir, fn), sec, sitemap_dates)
+            item = inspect_article(os.path.join(sec_dir, fn), sec, sitemap_dates, pool_idx, pool_ordenado)
             if item:
                 arr.append(item)
                 passed += 1
