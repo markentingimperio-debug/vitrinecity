@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estamos criando sua página | Vitrine City</title>
+<meta name="description" content="Sua página está sendo criada agora. Enquanto ela nasce, responda ao quiz rápido do tema e ganhe um cupom da Loja Agrotecnica.">
+<meta name="robots" content="noindex,follow">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, Helvetica, sans-serif; background: #f6f8f3; color: #1c2a1c; font-size: 20px; line-height: 1.5; }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 20px 16px 48px; }
+  header { text-align: center; padding: 18px 0 6px; }
+  header .logo { font-size: 26px; font-weight: bold; color: #2e7d32; }
+  h1 { font-size: 27px; text-align: center; margin: 14px 0 6px; }
+  .tema { text-align: center; font-size: 22px; font-weight: bold; color: #2e7d32; margin-bottom: 10px; }
+  .aviso { text-align: center; font-size: 19px; color: #444; }
+  .barra { height: 16px; background: #dfe8d8; border-radius: 10px; overflow: hidden; margin: 18px 0 6px; }
+  .barra > div { height: 100%; width: 12%; background: #43a047; border-radius: 10px; transition: width .8s ease; }
+  .status { text-align: center; font-size: 17px; color: #555; min-height: 26px; }
+  .card { background: #fff; border: 2px solid #dfe8d8; border-radius: 16px; padding: 22px 18px; margin-top: 22px; }
+  .card h2 { font-size: 23px; margin-bottom: 8px; }
+  .card p.sub { font-size: 18px; color: #555; margin-bottom: 14px; }
+  .pergunta { font-size: 21px; font-weight: bold; margin-bottom: 14px; }
+  .opcao { display: block; width: 100%; text-align: left; font-size: 20px; padding: 16px; margin: 10px 0; background: #eef5ea; border: 2px solid #c9dcbf; border-radius: 12px; cursor: pointer; }
+  .opcao:active { background: #dcedd2; }
+  .opcao.certa { background: #c8e6c9; border-color: #43a047; }
+  .opcao.errada { background: #f5d7d7; border-color: #c62828; }
+  .placar { font-size: 22px; font-weight: bold; text-align: center; margin: 10px 0; }
+  .cupom { text-align: center; background: #fff8e1; border: 2px dashed #e0a800; border-radius: 14px; padding: 18px; margin-top: 16px; }
+  .cupom .codigo { font-size: 34px; font-weight: bold; letter-spacing: 2px; color: #8d6e00; }
+  .cupom a { color: #2e7d32; font-weight: bold; }
+  .btn-pronto { display: none; width: 100%; text-align: center; background: #2e7d32; color: #fff; font-size: 24px; font-weight: bold; padding: 20px; border-radius: 14px; text-decoration: none; margin-top: 22px; }
+  .btn-pronto.visivel { display: block; }
+  .video iframe { width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 12px; }
+  .relacionados a { display: block; font-size: 20px; padding: 14px 16px; margin: 8px 0; background: #eef5ea; border-radius: 12px; color: #1c2a1c; text-decoration: none; }
+  footer { text-align: center; font-size: 16px; color: #777; margin-top: 30px; }
+  footer a { color: #2e7d32; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><div class="logo">Vitrine City</div></header>
+
+  <h1>Estamos criando sua página</h1>
+  <div class="tema" id="tema-nome">…</div>
+  <p class="aviso">Ela fica pronta em cerca de 1 minuto. Enquanto isso, responda ao quiz rápido aqui embaixo — no fim você ganha um cupom da nossa loja.</p>
+
+  <div class="barra"><div id="progresso"></div></div>
+  <div class="status" id="status">Preparando sua página…</div>
+
+  <a class="btn-pronto" id="btn-pronto" href="#">Ver sua página</a>
+
+  <div class="card" id="quiz-card">
+    <h2>Quiz rápido de fé</h2>
+    <p class="sub">3 perguntinhas sobre a Bíblia. Toque na resposta certa.</p>
+    <div id="quiz-corpo"></div>
+  </div>
+
+  <div class="card video">
+    <h2>Enquanto espera, assista</h2>
+    <p class="sub">Vídeos dos nossos canais, pra passar o tempo.</p>
+    <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUPN5ciXL85GdPGNjpWRIqrA" title="Vídeos dos canais da Agrotecnica" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+  </div>
+
+  <div class="card relacionados">
+    <h2>Continue navegando</h2>
+    <a href="/fe/">Ver todas as páginas de fé e oração</a>
+    <a href="/">Voltar ao início da Vitrine City</a>
+    <a href="/loja">Conhecer a Loja Agrotecnica</a>
+  </div>
+
+  <footer>Vitrine City — <a href="/">vitrinecity.com</a></footer>
+</div>
+
+<script>
+(function () {
+  var params = new URLSearchParams(location.search);
+  var slug = (params.get('tema') || '').toLowerCase();
+  var cluster = params.get('cluster') || 'fe';
+  var termo = params.get('termo') || slug.replace(/-/g, ' ');
+  var nomeTema = termo ? termo.charAt(0).toUpperCase() + termo.slice(1) : 'Seu tema';
+  document.getElementById('tema-nome').textContent = '“' + nomeTema + '”';
+  document.title = 'Criando sua página: ' + nomeTema + ' | Vitrine City';
+
+  var statusEl = document.getElementById('status');
+  var progressoEl = document.getElementById('progresso');
+  var btnPronto = document.getElementById('btn-pronto');
+  var pronta = false;
+  var progresso = 12;
+
+  // Registra o pedido no servidor (1 termo = 1 página).
+  if (slug) {
+    fetch('/api/pagina-sob-demanda', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ slug: slug, termo: termo, cluster: cluster, pagina_origem: document.referrer || '' })
+    }).catch(function () {});
+  }
+
+  function marcarPronta(url) {
+    if (pronta) return;
+    pronta = true;
+    progressoEl.style.width = '100%';
+    statusEl.textContent = 'Sua página ficou pronta!';
+    btnPronto.href = url;
+    btnPronto.classList.add('visivel');
+    btnPronto.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  function consultar() {
+    if (pronta || !slug) return;
+    fetch('/api/pagina-sob-demanda/status?slug=' + encodeURIComponent(slug))
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d && d.status === 'pronta' && d.url) { marcarPronta(d.url); return; }
+        if (progresso < 88) { progresso += 6; progressoEl.style.width = progresso + '%'; }
+        statusEl.textContent = 'Sua página está sendo criada…';
+      })
+      .catch(function () {});
+  }
+  consultar();
+  setInterval(consultar, 8000);
+
+  // Quiz de fé — 3 perguntas, botões grandes, placar no fim + cupom AGRO5.
+  var perguntas = [
+    { p: 'Quantos salmos tem o livro de Salmos?', opcoes: ['100', '150', '120'], certa: 1 },
+    { p: 'Quem foi lançado na cova dos leões e saiu ileso?', opcoes: ['Jonas', 'Daniel', 'José'], certa: 1 },
+    { p: 'Qual é o primeiro livro da Bíblia?', opcoes: ['Êxodo', 'Salmos', 'Gênesis'], certa: 2 }
+  ];
+  var atual = 0, acertos = 0;
+  var corpo = document.getElementById('quiz-corpo');
+
+  function mostrarPergunta() {
+    if (atual >= perguntas.length) { mostrarFim(); return; }
+    var q = perguntas[atual];
+    corpo.innerHTML = '';
+    var p = document.createElement('div');
+    p.className = 'pergunta';
+    p.textContent = 'Pergunta ' + (atual + 1) + ' de 3: ' + q.p;
+    corpo.appendChild(p);
+    q.opcoes.forEach(function (texto, i) {
+      var b = document.createElement('button');
+      b.className = 'opcao';
+      b.textContent = texto;
+      b.onclick = function () {
+        var botoes = corpo.querySelectorAll('.opcao');
+        botoes.forEach(function (x) { x.disabled = true; });
+        if (i === q.certa) { b.classList.add('certa'); acertos++; }
+        else { b.classList.add('errada'); botoes[q.certa].classList.add('certa'); }
+        atual++;
+        setTimeout(mostrarPergunta, 1100);
+      };
+      corpo.appendChild(b);
+    });
+  }
+
+  function mostrarFim() {
+    corpo.innerHTML = '';
+    var placar = document.createElement('div');
+    placar.className = 'placar';
+    placar.textContent = 'Você acertou ' + acertos + ' de 3!';
+    corpo.appendChild(placar);
+    var cupom = document.createElement('div');
+    cupom.className = 'cupom';
+    cupom.innerHTML = 'Seu presente por esperar com a gente:<br><span class="codigo">AGRO5</span><br>5% de desconto na <a href="/loja">Loja Agrotecnica</a>. É só usar o cupom na hora da compra.';
+    corpo.appendChild(cupom);
+    if (!pronta) statusEl.textContent = 'Quiz completo! Sua página já está quase pronta…';
+  }
+
+  mostrarPergunta();
+})();
+</script>
+</body>
+</html>
