@@ -91,7 +91,7 @@
 
   // Registra o pedido no servidor (1 termo = 1 página).
   if (slug) {
-    fetch('/api/pagina-sob-demanda', {
+    fetch('https://vitrinecity.onrender.com/api/pagina-sob-demanda', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ slug: slug, termo: termo, cluster: cluster, pagina_origem: document.referrer || '' })
@@ -110,7 +110,7 @@
 
   function consultar() {
     if (pronta || !slug) return;
-    fetch('/api/pagina-sob-demanda/status?slug=' + encodeURIComponent(slug))
+    fetch('https://vitrinecity.onrender.com/api/pagina-sob-demanda/status?slug=' + encodeURIComponent(slug))
       .then(function (r) { return r.json(); })
       .then(function (d) {
         if (d && d.status === 'pronta' && d.url) { marcarPronta(d.url); return; }
