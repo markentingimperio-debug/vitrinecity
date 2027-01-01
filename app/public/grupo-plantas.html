@@ -252,7 +252,7 @@ footer a{color:#1d7a3a;font-weight:700}
 <button id="instalar-app" type="button">Baixar aplicativo</button>
 <button id="fechar-popup" type="button">Agora não</button>
 </div>
-<p id="popup-ajuda" style="display:none;margin:12px 0 0">Toque nos <b>três pontinhos ⋮</b> do navegador e depois em <b>“Adicionar à tela inicial”</b> ou <b>“Instalar aplicativo”</b>.</p>
+<p id="popup-ajuda" style="display:none;margin:12px 0 0;text-align:left;font-size:1.05em;line-height:1.5"></p>
 </aside>
 
 <section id="chat" aria-label="Chat de vendas Vitrine City">
@@ -331,7 +331,7 @@ footer a{color:#1d7a3a;font-weight:700}
 
   var popup=document.getElementById('popup-app'),promptInstalar=null;
   window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();promptInstalar=e;});
-  var jaInstalado=window.matchMedia('(display-mode: standalone)').matches;
+  var jaInstalado=window.matchMedia('(display-mode: standalone)').matches;try{if(localStorage.getItem('vc_app_instalado')==='1')jaInstalado=true;}catch(e){}
   var recusou=0;try{recusou=+localStorage.getItem('vc_popup_app_recusou')||0;}catch(e){}
   if(!jaInstalado && Date.now()-recusou>7*24*60*60*1000){
     setTimeout(function(){popup.classList.add('mostrar');},4000);
@@ -342,8 +342,16 @@ footer a{color:#1d7a3a;font-weight:700}
   });
   document.getElementById('instalar-app').addEventListener('click',function(){
     if(window.gtag)gtag('event','grupo_popup_app_clicou',{grupo:'plantas'});
-    if(promptInstalar){promptInstalar.prompt();}
-    else{document.getElementById('popup-ajuda').style.display='block';}
+    if(promptInstalar){promptInstalar.prompt();promptInstalar.userChoice.then(function(){promptInstalar=null;});return;}
+    var ajuda=document.getElementById('popup-ajuda');var ua=navigator.userAgent||'';
+    if(/iphone|ipad|ipod/i.test(ua)){
+      ajuda.innerHTML='No iPhone é assim, é rapidinho:<br>1️⃣ Toque no botão <b>Compartilhar</b> (o quadradinho com uma seta pra cima, embaixo da tela).<br>2️⃣ Toque em <b>“Adicionar à Tela de Início”</b>.<br>3️⃣ Toque em <b>Adicionar</b>. Pronto! O aplicativo fica na sua tela. 📲';
+    }else if(/(FBAN|FBAV|Instagram|WhatsApp|; wv\))/i.test(ua)){
+      ajuda.innerHTML='Você abriu a página <b>dentro de outro aplicativo</b>, e por aqui o navegador não deixa instalar. Faça assim:<br>1️⃣ Toque nos <b>três pontinhos ⋮</b> (no alto da tela).<br>2️⃣ Toque em <b>“Abrir no Chrome”</b> (ou “Abrir no navegador”).<br>3️⃣ No Chrome, toque de novo em <b>Baixar aplicativo</b> aqui nesta página. 📲';
+    }else{
+      ajuda.innerHTML='É rapidinho, olha só:<br>1️⃣ Toque nos <b>três pontinhos ⋮</b> no alto do navegador.<br>2️⃣ Toque em <b>“Instalar aplicativo”</b> ou <b>“Adicionar à tela inicial”</b>.<br>3️⃣ Toque em <b>Instalar</b>. Pronto! O aplicativo fica na sua tela. 📲';
+    }
+    ajuda.style.display='block';
   });
 })();
 </script>
