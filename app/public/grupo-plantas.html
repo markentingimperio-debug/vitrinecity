@@ -73,6 +73,9 @@ footer a{color:#1d7a3a;font-weight:700}
 <a class="entrar" id="btn-topo" href="#posts">✅ Você já está no grupo!</a>
 <p class="nota">Você entrou automaticamente ao abrir este link. Sem cadastro e sem mensalidade.</p>
 
+<a class="entrar" href="https://chat.whatsapp.com/ETCFyhiqLduLPQlzLwUg02" target="_blank" rel="noopener" style="background:#25d366;color:#fff">💬 Entrar também no grupo do WhatsApp</a>
+<p class="nota">Prefere receber as ofertas no WhatsApp? Toque no botão verde acima e entre no grupo espelho: são as mesmas ofertas e dicas, no seu WhatsApp.</p>
+
 <article class="post" id="posts">
 <h2>🌱 Bem-vindo ao grupo!</h2>
 <p>Você já é membro. Aqui você recebe dicas de cuidado com plantas, ofertas da Agrotecnica e novidades de jardinagem. Só a equipe posta — sem bagunça e sem spam.</p>
@@ -261,20 +264,11 @@ footer a{color:#1d7a3a;font-weight:700}
 <script>
 (function(){
   var KEY='vc_grupo_plantas_membro';
-  var BASE_PARTICIPANTES=1000;
   try{
     if(!localStorage.getItem(KEY)){
       localStorage.setItem(KEY,new Date().toISOString());
       if(window.gtag)gtag('event','grupo_entrou_automatico',{grupo:'plantas'});
     }
-    var extras=+localStorage.getItem('vc_grupo_plantas_extras')||0;
-    if(!localStorage.getItem('vc_grupo_plantas_contou')){
-      extras+=1;
-      localStorage.setItem('vc_grupo_plantas_extras',String(extras));
-      localStorage.setItem('vc_grupo_plantas_contou','1');
-    }
-    var total=BASE_PARTICIPANTES+extras;
-    document.getElementById('participantes').textContent='👥 '+total.toLocaleString('pt-BR')+' participantes';
   }catch(e){}
   var btn=document.getElementById('btn-whats');
   btn.addEventListener('click',function(ev){
@@ -353,5 +347,5 @@ footer a{color:#1d7a3a;font-weight:700}
   });
 })();
 </script>
-<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw-grupo.js').catch(function(){})}window.addEventListener('appinstalled',function(){var el=document.getElementById('popup-app');if(el)el.style.display='none';try{localStorage.setItem('vc_app_instalado','1')}catch(e){}});if(window.matchMedia('(display-mode: standalone)').matches){document.addEventListener('DOMContentLoaded',function(){var el=document.getElementById('popup-app');if(el)el.style.display='none'})}</script><style>#participantes{display:inline-block;transition:transform .35s}#participantes.girou{transform:scale(1.18) rotate(-1.5deg);color:#1d7a3a}</style><script>(function(){var el=document.getElementById('participantes');if(!el)return;function numero(){var m=el.textContent.replace(/\D/g,'');return parseInt(m||'1000',10)}function mostra(n,anima){var atual=numero();if(!anima||n===atual){el.textContent='👥 '+n.toLocaleString('pt-BR')+' participantes';return}var passo=n>atual?1:-1;var i=atual;var t=setInterval(function(){i+=passo;el.textContent='👥 '+i.toLocaleString('pt-BR')+' participantes';el.classList.add('girou');if(i===n){clearInterval(t);setTimeout(function(){el.classList.remove('girou')},400)}},60)}var alvo=numero();el.textContent='👥 '+(alvo-12).toLocaleString('pt-BR')+' participantes';setTimeout(function(){mostra(alvo,true)},350);function atualiza(){fetch('/api/grupo-plantas/contador',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&typeof d.total==='number')mostra(1000+d.total,true)}).catch(function(){})}atualiza();setInterval(atualiza,15000);})();</script></body>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw-grupo.js').catch(function(){})}window.addEventListener('appinstalled',function(){var el=document.getElementById('popup-app');if(el)el.style.display='none';try{localStorage.setItem('vc_app_instalado','1')}catch(e){}});if(window.matchMedia('(display-mode: standalone)').matches){document.addEventListener('DOMContentLoaded',function(){var el=document.getElementById('popup-app');if(el)el.style.display='none'})}</script><style>#participantes{display:inline-block;transition:transform .35s}#participantes.girou{transform:scale(1.18) rotate(-1.5deg);color:#1d7a3a}</style><script>(function(){var el=document.getElementById('participantes');if(!el)return;function mostra(total){var novo='👥 '+(1000+total).toLocaleString('pt-BR')+' participantes';if(el.textContent!==novo){el.textContent=novo;el.classList.add('girou');setTimeout(function(){el.classList.remove('girou')},400)}}function atualiza(){fetch('https://vitrinecity.onrender.com/api/grupo-plantas/contador',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&typeof d.total==='number')mostra(d.total)}).catch(function(){})}atualiza();setInterval(atualiza,15000);})();</script><script>(function(){try{var vid=localStorage.getItem('vc_visitor_id');if(!vid){vid='v'+Date.now().toString(36)+Math.random().toString(36).slice(2,12);localStorage.setItem('vc_visitor_id',vid)}var q=new URLSearchParams(location.search);fetch('https://vitrinecity.onrender.com/api/grupo-plantas/entrar',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({visitorId:vid,utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||''})}).catch(function(){})}catch(e){}})();</script></body>
 </html>
