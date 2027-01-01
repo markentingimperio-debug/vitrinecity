@@ -1,0 +1,28 @@
+Você é redator do portal Vitrine City (vitrinecity.com), público brasileiro de 45+ anos, linguagem simples, acolhedora e direta. Escreva uma página de fé completa em português brasileiro sobre a busca exata: "promessa de deus a davi sobre o trono".
+
+REGRAS OBRIGATÓRIAS:
+1. O PRIMEIRO parágrafo responde direto e por completo à busca "promessa de deus a davi sobre o trono".
+2. Texto rico e profundo: entre 850 e 1.050 palavras no corpo.
+3. Subtítulos markdown (##) em 4 a 6 seções: explicação do tema/versículo ou oração, o que a Bíblia diz (cite livro, capítulo e versículo só se tiver certeza; na dúvida descreva sem número), como aplicar na vida de hoje, e uma oração curta ou reflexão ao final quando fizer sentido.
+4. NÃO invente fatos, datas, nomes nem estatísticas. NUNCA use colchetes ou placeholders.
+5. Depois do corpo, inclua "## Perguntas que as pessoas também fazem" com 4 perguntas derivadas destes temas vizinhos reais (responda em 2-3 frases cada): - oração jesus manso e humilde de coração fazei o nosso coração semelhante ao vosso
+- oração poderosa reza antiga com deus me deito com deus me levanto
+- deus usa as coisas loucas deste mundo para confundir as sábias
+- jesus quebra o meu orgulho e faz me olhar para cruz
+- deus me proteja de mim e da maldade de gente boa
+- jesus disse eu sou o caminho a verdade e a vida
+- fé uma palavra tão pequena com um poder tão grande
+- deus de promessa deus que não é homem pra mentir
+6. Termine com "## Leia também" listando EXATAMENTE estas URLs, uma por linha, como link markdown com texto âncora curto e natural (não altere nenhuma URL):
+- https://vitrinecity.com/fe/a-historia-de-davi-e-golias-criacao-declarada-inspirado-em-1-samuel-17.html
+- https://vitrinecity.com/fe/como-rezar-pelos-falecidos-e-o-que-a-igreja-ensina-sobre-o-purgatorio.html
+- https://vitrinecity.com/fe/7-oracoes-para-a-sua-semana.html
+- https://vitrinecity.com/fe/a-ave-maria-comentada-parte-por-parte.html
+- https://vitrinecity.com/fe/a-ave-maria-explicada-parte-a-parte.html
+- https://vitrinecity.com/fe/a-conversao-de-paulo-no-caminho-de-damasco.html
+- https://vitrinecity.com/fe/a-couraca-de-sao-patricio-cristo-em-nossa-vida.html
+- https://vitrinecity.com/fe/a-esperanca-em-tempos-dificeis.html
+- https://vitrinecity.com/fe/a-gratidao-no-dia-a-dia.html
+- https://vitrinecity.com/fe/a-historia-de-santa-barbara-criacao-declarada-com-tradicoes.html
+7. NÃO escreva título H1 nem frontmatter. Comece direto no primeiro parágrafo.
+8. Tom de fé cristã acolhedor, sem prometer milagre, cura ou resultado financeiro.

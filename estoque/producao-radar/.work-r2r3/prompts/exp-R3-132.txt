@@ -1,0 +1,105 @@
+Abaixo está o rascunho de uma página de fé do site Vitrine City. Ele ficou curto. Expanda o CORPO para ficar entre 1.050 e 1.350 palavras, mantendo EXATAMENTE o mesmo frontmatter, o mesmo título e a mesma estrutura de seções, acrescentando conteúdo útil e específico do tema: mais explicação bíblica, exemplos do dia a dia, como praticar/rezar, erros comuns de entendimento e o fechamento. Mantenha entre 10 e 15 links internos no total, SOMENTE das URLs que já estão no rascunho ou desta lista de URLs reais: - https://vitrinecity.com/fe/o-silencio-e-a-escuta-de-deus.html
+- https://vitrinecity.com/fe/salmo-121-confiar-no-cuidado-de-deus.html
+- https://vitrinecity.com/fe/oracao-para-dormir-e-descansar-em-deus.html
+- https://vitrinecity.com/fe/salmo-84-a-alegria-de-estar-perto-de-deus.html
+- https://vitrinecity.com/fe/oracao-da-manha-para-comecar-o-dia-com-deus.html
+- https://vitrinecity.com/fe/santa-teresinha-do-menino-jesus-e-a-pequena-via.html
+- https://vitrinecity.com/fe/salmo-8-a-grandeza-de-deus-e-a-dignidade-humana.html
+- https://vitrinecity.com/fe/salmo-46-explicado-deus-e-o-nosso-refugio-e-fortaleza.html
+- https://vitrinecity.com/fe/sagrado-coracao-de-jesus-e-as-primeiras-sextas-feiras.html
+- https://vitrinecity.com/fe/sao-jose-pai-adotivo-de-jesus-e-padroeiro-dos-trabalhadores.html
+- https://vitrinecity.com/fe/a-historia-de-davi-e-golias-criacao-declarada-inspirado-em-1-samuel-17.html
+- https://vitrinecity.com/fe/salmo-46-deus-e-o-nosso-refugio-almeida-1911-integro-completado-pelo-ludo.html
+- https://vitrinecity.com/fe/pagina-9.html
+- https://vitrinecity.com/fe/pagina-8.html. REGRAS: nunca prometa milagre/cura/resultado garantido, nunca peça dinheiro, nunca copie letra de música, zero dado inventado, nunca escreva [SEM DADO]. Devolva SÓ o texto completo final, sem nenhum comentário fora do texto.
+
+RASCUNHO:
+---
+title: "Promessa de Deus a Davi sobre Jesus: a esperança que atravessou os séculos"
+meta_description: "Entenda a promessa de Deus a Davi sobre Jesus, o que a Bíblia diz, como a Igreja entende e como viver essa confiança nos dias de hoje."
+slug: promessa-de-deus-a-davi-sobre-jesus
+cluster: "Jesus, Deus e fé (geral)"
+api: DeepSeek
+---
+
+# Promessa de Deus a Davi sobre Jesus: a esperança que atravessou os séculos
+
+Você pesquisou a promessa de Deus a Davi sobre Jesus. Que bom que chegou até aqui. Essa é uma das passagens mais bonitas da Bíblia, e ela não é só para estudiosos: ela fala de esperança para qualquer pessoa, inclusive para você.
+
+## A história começa com Davi querendo agradar a Deus
+
+Davi foi pastor de ovelhas antes de ser rei. Você talvez conheça a história dele com Golias — um jovem que confiou em Deus e venceu um gigante. Se quiser lembrar dessa passagem, vale ler [a história de Davi e Golias](https://vitrinecity.com/fe/a-historia-de-davi-e-golias-criacao-declarada-inspirado-em-1-samuel-17.html).
+
+Depois de se tornar rei, Davi morava numa casa bonita, de cedro. E ficou incomodado: a arca de Deus estava numa tenda simples. Ele quis construir um templo. Falou com o profeta Natã.
+
+Mas Deus respondeu de um jeito diferente. Deus disse, em resumo: não é você que vai me construir uma casa. Sou eu que vou construir uma casa para você. Aqui, "casa" quer dizer família, descendência, dinastia.
+
+## O que Deus prometeu exatamente
+
+Em 2 Samuel, capítulo 7, Deus fala com Davi por meio do profeta Natã. E promete três coisas: uma semente que nasceria do próprio Davi, um reino que ficaria firme e um trono estabelecido para sempre.
+
+A Bíblia diz assim: "Quando teus dias forem cumpridos, e dormires com teus pais, então suscitarei depois de ti a tua semente, que sairá de ti, e estabelecerei o seu reino." (2 Samuel 7:12, Almeida Revista e Corrigida 1911)
+
+E mais adiante: "Porém a tua casa e o teu reino serão firmados para sempre diante de ti; teu trono será estabelecido para sempre." (2 Samuel 7:16)
+
+Repare nessa palavra: sempre. Não é "por um tempo". É para sempre.
+
+Salomão, filho de Davi, construiu o templo e foi rei. Mas o reino dele se dividiu depois. A promessa não podia caber só em Salomão. Ela apontava para alguém maior.
+
+## A promessa era sobre Jesus
+
+A Igreja sempre entendeu que essa promessa se cumpriu em Jesus. E não é força de interpretação. Ela aparece várias vezes na própria Bíblia.
+
+No Salmo 132 está escrito: "O Senhor jurou a Davi com verdade, e não se desviará dela: Do fruto do teu ventre porei sobre o teu trono."
+
+E no Evangelho de Lucas, o anjo Gabriel diz a Maria: "Este será grande, e será chamado Filho do Altíssimo; e o Senhor Deus lhe dará o trono de Davi, seu pai. E reinará eternamente na casa de Jacó, e o seu reino não terá fim." (Lucas 1:32-33)
+
+Veja as palavras: o trono de Davi, seu pai. Eternamente. Sem fim.
+
+Pedro, no livro de Atos, explicou isso com clareza. Falando de Davi, lembrou que ele era profeta e sabia que Deus havia jurado levantar o Cristo do fruto de seus lombos. Também Mateus abre o seu Evangelho dizendo que Jesus é "filho de Davi". E no fim da Bíblia, em Apocalipse 22:16, Jesus se apresenta como "a raiz e a geração de Davi".
+
+Ou seja: a promessa feita a Davi há cerca de três mil anos tinha um nome. Esse nome é Jesus.
+
+Vale lembrar aqui de José, esposo de Maria. Ele era descendente de Davi. Deus confiou a ele o cuidado de Jesus na terra. Por isso a tradição chama José de [pai adotivo de Jesus e padroeiro dos trabalhadores](https://vitrinecity.com/fe/sao-jose-pai-adotivo-de-jesus-e-padroeiro-dos-trabalhadores.html).
+
+## Por que essa promessa importa para você hoje
+
+Talvez você esteja vivendo dias difíceis. Doença em casa. Saudade de alguém que partiu. Uma conta que não fecha. Um filho longe da fé.
+
+A promessa a Davi não diz que a vida vai ficar fácil. Davi mesmo teve problemas enormes. Chorou, teve medo e também errou feio em algumas escolhas.
+
+Mas a promessa diz algo que sustenta o coração: Deus é fiel ao que promete. E Ele não mede o tempo como nós medimos.
+
+Davi recebeu a promessa e não viu Jesus. Passaram-se mil anos. E, mesmo assim, Deus cumpriu. Isso nos ensina a [confiar no cuidado de Deus](https://vitrinecity.com/fe/salmo-121-confiar-no-cuidado-de-deus.html) e a buscar [refúgio e fortaleza](https://vitrinecity.com/fe/salmo-46-explicado-deus-e-o-nosso-refugio-e-fortaleza.html) nos dias pesados.
+
+## Oração de confiança na promessa de Deus
+
+Senhor nosso Deus, Pai de Jesus,
+que fizestes a Davi uma promessa maior do que ele podia imaginar:
+
+obrigado porque o Senhor não esquece o que promete.
+Obrigado porque o seu tempo é diferente do meu.
+
+Quando eu quiser desistir de esperar,
+lembra-me de Davi, que confiou sem ver.
+Quando a dúvida me visitar de noite,
+guarda o meu coração em paz.
+
+Que eu não coloque minha confiança em coisas que passam,
+mas somente em Ti.
+Que o reinado de Jesus, seu Filho,
+cresça em mim, na minha casa e no meu jeito de tratar as pessoas.
+
+Ensina-me a esperar com humildade.
+Ensina-me a rezar todos os dias, mesmo quando parece que nada muda.
+E, se for da Tua vontade, concede-me o que preciso.
+Se não for, dá-me força para continuar.
+
+Por Cristo, nosso Senhor.
+Amém.
+
+## Como viver essa confiança no dia a dia
+
+1. Comece o dia com Deus. Uma [oração da manhã](https://vitrinecity.com/fe/oracao-da-manha-para-comecar-o-dia-com-deus.html) simples já muda o tom do dia.
+2. Faça silêncio. Deus costuma falar baixinho, no [silêncio e na escuta](https://vitrinecity.com/fe/o-silencio-e-a-escuta-de-deus.html).
+3. Entregue a noite a Ele. Se o sono

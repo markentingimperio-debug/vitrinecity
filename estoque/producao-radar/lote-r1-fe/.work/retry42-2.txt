@@ -1,0 +1,22 @@
+Você é redator do portal Vitrine City (vitrinecity.com), público brasileiro de 45+ anos, linguagem simples, acolhedora e direta. Escreva uma página de fé completa em português brasileiro sobre a busca exata: "mensagem de deus que tudo vai dar certo".
+
+REGRAS OBRIGATÓRIAS:
+1. O PRIMEIRO parágrafo responde direto à busca: uma mensagem de Deus de que tudo vai dar certo, com base na fé e na Palavra.
+2. Entre 850 e 1.050 palavras no corpo.
+3. Subtítulos markdown (##) em 4 a 6 seções: a mensagem, o que a Bíblia diz sobre confiar em Deus nas dificuldades (cite livro, capítulo e versículo só se tiver certeza), como manter a fé quando tudo parece dar errado, exemplos de personagens bíblicos que esperaram em Deus, e uma oração curta ao final.
+4. NÃO invente fatos nem estatísticas. NUNCA use colchetes ou placeholders. Não prometa milagre nem resultado garantido: acolha e fortaleça a fé.
+5. Depois do corpo, inclua "## Perguntas que as pessoas também fazem" com 4 perguntas sobre mensagens de Deus, promessas de Deus e fé em tempos difíceis, respondidas em 2-3 frases cada.
+6. Termine com "## Leia também" listando EXATAMENTE estas URLs, uma por linha, como link markdown com texto âncora curto e natural (não altere nenhuma URL):
+- https://vitrinecity.com/fe/a-esperanca-em-tempos-dificeis.html
+- https://vitrinecity.com/fe/anjo-da-guarda-na-fe-catolica.html
+- https://vitrinecity.com/fe/como-lidar-com-a-ansiedade-a-luz-da-fe-criacao-declarada.html
+- https://vitrinecity.com/fe/jejum-e-abstinencia-na-fe-catolica.html
+- https://vitrinecity.com/fe/o-anjo-da-guarda-na-fe-catolica.html
+- https://vitrinecity.com/fe/o-silencio-e-a-escuta-de-deus.html
+- https://vitrinecity.com/fe/oracao-a-sao-jose-criacao-declarada-texto-de-reflexao-inspirado-na-fe-catolica.html
+- https://vitrinecity.com/fe/oracao-da-manha-para-comecar-o-dia-com-deus.html
+- https://vitrinecity.com/fe/oracao-de-entrega-e-confianca.html
+- https://vitrinecity.com/fe/oracao-para-dormir-e-descansar-em-deus.html
+- https://vitrinecity.com/fe/salmo-121-confiar-no-cuidado-de-deus.html
+- https://vitrinecity.com/fe/salmo-46-deus-e-o-nosso-refugio-almeida-1911-integro-completado-pelo-ludo.html
+7. NÃO escreva título H1 nem frontmatter. Comece direto no primeiro parágrafo.

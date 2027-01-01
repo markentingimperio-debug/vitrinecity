@@ -1,0 +1,17 @@
+[ok] R2 DeepSeek fe-do-tamanho-de-um-grao-de-mostarda: 1005 palavras, 12 links
+[coerência] fe-do-tamanho-de-um-grao-de-mostarda tent 1 (DeepSeek): título 1.00 / abertura 1.00 | ok (reparo links: +7 links no Leia também)
+[retry 1] mensagem-de-deus-sabe-de-todas-as-coisas: saida curta (0 palavras)
+[ok] R2 DeepSeek mensagem-de-deus-sabe-de-todas-as-coisas: 1525 palavras, 15 links
+[coerência] mensagem-de-deus-sabe-de-todas-as-coisas tent 1 (DeepSeek): título 1.00 / abertura 1.00 | ok (reparo links: -2 links do Leia também)
+[ok] R3 DeepSeek como-orar-segundo-a-vontade-de-deus: 1495 palavras, 15 links
+[coerência] como-orar-segundo-a-vontade-de-deus tent 1 (DeepSeek): título 1.00 / abertura 1.00 | ok
+[retry 1] deus-revela-o-oculto-e-o-escondido: saida curta (495 palavras)
+[ok] R3 DeepSeek deus-revela-o-oculto-e-o-escondido: 1604 palavras, 15 links
+[coerência] deus-revela-o-oculto-e-o-escondido tent 1 (DeepSeek): título 1.00 / abertura 1.00 | ok
+[ok] R3 DeepSeek fe-acreditar-que-tudo-vai-dar-certo: 1113 palavras, 12 links
+[coerência] fe-acreditar-que-tudo-vai-dar-certo tent 1 (DeepSeek): título 1.00 / abertura 1.00 | ok
+[ok] R3 DeepSeek mensagem-de-deus-ja-deu-tudo-certo: 1514 palavras, 13 links
+[coerência] mensagem-de-deus-ja-deu-tudo-certo tent 1 (DeepSeek): título 1.00 / abertura 1.00 | ok
+[ok] R3 DeepSeek mensagem-de-deus-vai-dar-tudo-certo: 1295 palavras, 12 links
+[coerência] mensagem-de-deus-vai-dar-tudo-certo tent 1 (DeepSeek): título 1.00 / abertura 1.00 | ok (reparo links: +3 links no Leia também)
+[retry 1] promessa-de-deus-a-davi-sobre-jesus: saida curta (198 palavras)

@@ -1,0 +1,23 @@
+Escreva SOMENTE o bloco de perguntas frequentes de uma página de fé católica do site Vitrine City, em Markdown, exatamente neste formato:
+
+## Perguntas que as pessoas também fazem
+
+**<pergunta 1>?**
+<resposta curta de 2 a 4 frases>
+
+**<pergunta 2>?**
+<resposta curta de 2 a 4 frases>
+
+**<pergunta 3>?**
+<resposta curta de 2 a 4 frases>
+
+**<pergunta 4>?**
+<resposta curta de 2 a 4 frases>
+
+As 4 perguntas nascem destas buscas reais do mesmo tema/cluster:
+- mensagem de deus vai ficar tudo bem
+- oração do gloria a deus nas alturas
+- promessa de deus a davi sobre jesus
+- promessa de deus para jose do egito
+
+A página é sobre: "mensagem de deus vai dar tudo certo". Regras: português simples e acolhedor (público 45+), fé católica, Bíblia Almeida Revista e Corrigida 1911 quando citar, NUNCA prometa milagre/cura/resultado garantido, nunca peça dinheiro, nenhum link, nenhum comentário fora do bloco.

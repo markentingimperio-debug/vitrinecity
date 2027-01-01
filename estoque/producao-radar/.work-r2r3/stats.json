@@ -1,0 +1,1026 @@
+{
+ "resultados": [
+  {
+   "slug": "jesus-veio-para-desfazer-as-obras-do-diabo",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 51,
+   "palavras": 1514,
+   "links": 11,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "deus-ja-tem-um-caminho-aberto-pelas-aguas",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 53,
+   "palavras": 1102,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-esta-no-controle-de-tudo",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 55,
+   "palavras": 1441,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-gratidao-deus-por-mais-um-dia",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 56,
+   "palavras": 1041,
+   "links": 12,
+   "status": "ok (reparo links: +3 links no Leia também)"
+  },
+  {
+   "slug": "oracao-do-creio-em-deus-pai-todo-poderoso",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 58,
+   "palavras": 1137,
+   "links": 14,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "promessa-de-deus-para-quem-cuida-dos-pais",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 59,
+   "palavras": 1459,
+   "links": 10,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-sabe-de-todas-as-coisas",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 60,
+   "palavras": 1173,
+   "links": 12,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-que-tudo-vai-dar-certo",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 61,
+   "palavras": 1339,
+   "links": 14,
+   "status": "ok"
+  },
+  {
+   "slug": "mensagem-de-deus-que-tudo-vai-ficar-bem",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 62,
+   "palavras": 1352,
+   "links": 11,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "promessa-de-deus-a-abraao-isaque-e-jaco",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 63,
+   "palavras": 1131,
+   "links": 10,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "a-promessa-de-deus-tarda-mas-nao-falha",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 64,
+   "palavras": 951,
+   "links": 10,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-me-livre-de-todo-mal",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 65,
+   "palavras": 1280,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "promessa-de-deus-a-davi-sobre-o-trono",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 66,
+   "palavras": 1479,
+   "links": 13,
+   "status": "ok"
+  },
+  {
+   "slug": "deus-uniu-as-nossas-vidas-de-uma-vez",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 67,
+   "palavras": 1443,
+   "links": 12,
+   "status": "ok"
+  },
+  {
+   "slug": "fe-do-tamanho-de-um-grao-de-mostarda",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 68,
+   "palavras": 1156,
+   "links": 14,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "e-promessa-de-deus-o-fogo-vai-descer",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 69,
+   "palavras": 1476,
+   "links": 14,
+   "status": "ok"
+  },
+  {
+   "slug": "mensagem-de-deus-para-o-dia-de-hoje",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 70,
+   "palavras": 1140,
+   "links": 14,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "oracao-da-deus-e-amor-ao-vivo-agora",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 71,
+   "palavras": 1519,
+   "links": 14,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "fe-que-uma-vez-foi-dada-aos-santos",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 72,
+   "palavras": 1443,
+   "links": 12,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "jesus-e-o-caminho-a-verdade-e-vida",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 73,
+   "palavras": 1169,
+   "links": 12,
+   "status": "ok"
+  },
+  {
+   "slug": "mensagem-de-deus-para-whatsapp-imagens-lindas",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 77,
+   "palavras": 1528,
+   "links": 15,
+   "status": "ok (reparo links: -3 links do Leia também)"
+  },
+  {
+   "slug": "youtube-oracao-forte-para-um-milagre-urgente",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 78,
+   "palavras": 1063,
+   "links": 10,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-quando-tudo-parece-perdido",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 79,
+   "palavras": 1053,
+   "links": 12,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "milagre-milagre-milagre-so-jesus-pode-fazer",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 80,
+   "palavras": 1167,
+   "links": 11,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "oracao-milagrosa-de-jesus-das-santas-chagas",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 81,
+   "palavras": 1318,
+   "links": 14,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "oracao-poderosa-ao-sagrado-coracao-de-jesus",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 82,
+   "palavras": 1336,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-para-uma-mulher-guerreira",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 83,
+   "palavras": 1147,
+   "links": 17,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "bencao-recitada-sobre-o-vinho-no-judaismo",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 85,
+   "palavras": 1221,
+   "links": 8,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-para-colocar-no-whatsapp",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 86,
+   "palavras": 1220,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-para-uma-pessoa-especial",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 87,
+   "palavras": 1260,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "oracao-da-fe-com-missionario-davi-miranda",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 88,
+   "palavras": 1204,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "promessa-de-deus-a-abraao-terra-prometida",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 89,
+   "palavras": 1065,
+   "links": 14,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "deus-limpara-dos-seus-olhos-toda-lagrima",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 90,
+   "palavras": 1177,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "jesus-realmente-nasceu-em-25-de-dezembro",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 94,
+   "palavras": 1194,
+   "links": 8,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-para-recado-do-whatsapp",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 95,
+   "palavras": 1331,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "oracao-da-igreja-pentecostal-deus-e-amor",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 96,
+   "palavras": 1223,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "oracao-forte-tirar-espirito-mal-do-corpo",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 97,
+   "palavras": 1023,
+   "links": 21,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "oracao-poderosa-ao-menino-jesus-de-praga",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 98,
+   "palavras": 1371,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "promessa-de-deus-sobre-a-terra-prometida",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 99,
+   "palavras": 1306,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-para-um-coracao-triste",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 101,
+   "palavras": 1191,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "oracao-poderosa-que-deus-atende-na-hora",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 102,
+   "palavras": 1277,
+   "links": 17,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-para-uma-amiga-triste",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 103,
+   "palavras": 1253,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "oracao-que-jesus-fazia-antes-de-dormir",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 104,
+   "palavras": 1127,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "a-promessa-de-deus-a-zorobabel-estudo",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 105,
+   "palavras": 1201,
+   "links": 14,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "bencao-virao-sobre-ti-e-te-alcancarao",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 107,
+   "palavras": 1088,
+   "links": 9,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-hoje-para-minha-vida",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 109,
+   "palavras": 1259,
+   "links": 19,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-que-acalma-o-coracao",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 110,
+   "palavras": 1064,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "fe-na-vitoria-tem-que-ser-inabalavel",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 112,
+   "palavras": 1259,
+   "links": 3,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-no-controle-de-tudo",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 113,
+   "palavras": 1259,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-para-colocar-no-zap",
+   "lote": "R2",
+   "api": "OpenAI",
+   "ordem": 114,
+   "palavras": 1245,
+   "links": 16,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-tarda-mas-nao-falha",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 115,
+   "palavras": 1519,
+   "links": 11,
+   "status": "ok"
+  },
+  {
+   "slug": "uma-promessa-de-deus-para-minha-vida",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 116,
+   "palavras": 957,
+   "links": 11,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "como-aprender-a-orar-falar-com-deus",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 117,
+   "palavras": 1052,
+   "links": 8,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "como-orar-segundo-a-vontade-de-deus",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 118,
+   "palavras": 1434,
+   "links": 12,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "deus-lhe-abencoe-ou-deus-te-abencoe",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 119,
+   "palavras": 1190,
+   "links": 8,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "deus-os-abencoe-ou-deus-os-abencoem",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 120,
+   "palavras": 1433,
+   "links": 10,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "fe-acreditar-que-tudo-vai-dar-certo",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 121,
+   "palavras": 1185,
+   "links": 12,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-hoje-para-sua-vida",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 123,
+   "palavras": 1301,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-para-perfil-do-zap",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 124,
+   "palavras": 1117,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-para-status-do-zap",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 125,
+   "palavras": 1042,
+   "links": 11,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-que-toca-o-coracao",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 126,
+   "palavras": 1258,
+   "links": 13,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-tudo-vai-dar-certo",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 127,
+   "palavras": 1263,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-tudo-vai-ficar-bem",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 128,
+   "palavras": 1439,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-vai-dar-tudo-certo",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 129,
+   "palavras": 1353,
+   "links": 11,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-vai-ficar-tudo-bem",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 130,
+   "palavras": 1691,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "oracao-do-gloria-a-deus-nas-alturas",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 131,
+   "palavras": 1382,
+   "links": 14,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "promessa-de-deus-a-davi-sobre-jesus",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 132,
+   "palavras": 1280,
+   "links": 21,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "promessa-de-deus-para-jose-do-egito",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 133,
+   "palavras": 1075,
+   "links": 11,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "como-orar-a-deus-para-ser-atendido",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 134,
+   "palavras": 1424,
+   "links": 11,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "deus-revela-o-oculto-e-o-escondido",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 135,
+   "palavras": 1321,
+   "links": 19,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "jesus-is-the-reason-for-the-season",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 136,
+   "palavras": 1327,
+   "links": 12,
+   "status": "ok"
+  },
+  {
+   "slug": "mensagem-de-deus-ja-deu-tudo-certo",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 138,
+   "palavras": 1180,
+   "links": 12,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-para-hoje-a-noite",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 139,
+   "palavras": 1213,
+   "links": 15,
+   "status": "ok"
+  },
+  {
+   "slug": "mensagem-de-deus-para-um-bom-parto",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 140,
+   "palavras": 1406,
+   "links": 12,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-tudo-no-seu-tempo",
+   "lote": "R3",
+   "api": "DeepSeek",
+   "ordem": 141,
+   "palavras": 1071,
+   "links": 12,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "oracao-de-gratidao-a-deus-por-tudo",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 143,
+   "palavras": 1197,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "oracao-forte-da-igreja-deus-e-amor",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 144,
+   "palavras": 1210,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "oracao-para-dormir-em-paz-com-deus",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 145,
+   "palavras": 1068,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "promessa-de-deus-sobre-o-arco-iris",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 146,
+   "palavras": 1181,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "uma-promessa-de-deus-para-mim-hoje",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 147,
+   "palavras": 1310,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "jesus-o-homem-que-dividiu-o-tempo",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 149,
+   "palavras": 1037,
+   "links": 6,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-que-tocam-a-alma",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 150,
+   "palavras": 1244,
+   "links": 16,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "milagre-so-se-vive-nao-se-explica",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 151,
+   "palavras": 1414,
+   "links": 6,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "deus-amou-o-mundo-de-tal-maneira",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 153,
+   "palavras": 1182,
+   "links": 12,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "jejum-de-daniel-o-que-pode-comer",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 154,
+   "palavras": 1334,
+   "links": 9,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "jejum-de-ester-3-dias-como-fazer",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 155,
+   "palavras": 1355,
+   "links": 12,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "promessa-de-deus-a-abraao-e-sara",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 157,
+   "palavras": 1186,
+   "links": 14,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "promessa-de-deus-com-o-arco-iris",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 158,
+   "palavras": 1210,
+   "links": 14,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "promessa-de-deus-para-o-seu-povo",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 159,
+   "palavras": 1302,
+   "links": 12,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "como-rezar-gloria-e-o-meu-jesus",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 160,
+   "palavras": 1431,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "deus-nao-e-homem-para-que-minta",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 161,
+   "palavras": 1225,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "deus-que-nao-e-homem-pra-mentir",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 162,
+   "palavras": 1183,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-no-dia-de-hoje",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 164,
+   "palavras": 1276,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "fe-no-pai-que-o-inimigo-cai",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 165,
+   "palavras": 1157,
+   "links": 11,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "fe-pra-quem-nao-foge-a-luta",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 166,
+   "palavras": 1229,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "fe-em-deus-que-ele-e-justo",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 167,
+   "palavras": 1235,
+   "links": 13,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "deus-me-levanta-para-alcancar-montanhas",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 170,
+   "palavras": 1107,
+   "links": 15,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-segundo-baruch-spinoza",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 171,
+   "palavras": 1111,
+   "links": 18,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-para-jovens-catolicos",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 173,
+   "palavras": 1342,
+   "links": 18,
+   "status": "ja existia valido"
+  },
+  {
+   "slug": "mensagem-de-deus-para-watsapp-whatsapp",
+   "lote": "R3",
+   "api": "OpenAI",
+   "ordem": 174,
+   "palavras": 1252,
+   "links": 15,
+   "status": "ja existia valido"
+  }
+ ],
+ "pulados": [
+  {
+   "ordem": 52,
+   "termo": "jesus vira outra vez aqui jesus vira letra",
+   "motivo": "busca de letra de música"
+  },
+  {
+   "ordem": 54,
+   "termo": "jesus your name is like the morning light",
+   "motivo": "trecho de música em inglês"
+  },
+  {
+   "ordem": 57,
+   "termo": "o plano da promessa de deus walter kaiser",
+   "motivo": "título de livro com autor (busca bibliográfica)"
+  },
+  {
+   "ordem": 74,
+   "termo": "deus e o diabo na terra do sol",
+   "motivo": "título de filme"
+  },
+  {
+   "ordem": 75,
+   "termo": "jejum intermitente de 16h emagrece quantos quilos",
+   "motivo": "tema de saúde (jejum intermitente/emagrecimento), fora do nicho fé"
+  },
+  {
+   "ordem": 76,
+   "termo": "milagre creme para pentear 450g lola cosmetics",
+   "motivo": "nome de produto comercial (creme de pentear)"
+  },
+  {
+   "ordem": 84,
+   "termo": "benção que não tem fim cifra simplificada",
+   "motivo": "busca de cifra de música"
+  },
+  {
+   "ordem": 91,
+   "termo": "deus vai na frente abrindo caminho cifra",
+   "motivo": "busca de cifra de música"
+  },
+  {
+   "ordem": 92,
+   "termo": "deus vai na frente abrindo caminho letra",
+   "motivo": "busca de letra de música"
+  },
+  {
+   "ordem": 93,
+   "termo": "jejum para exame de sangue quantas horas",
+   "motivo": "tema de saúde (jejum para exame de sangue), fora do nicho fé"
+  },
+  {
+   "ordem": 100,
+   "termo": "jejum quanto tempo para exame de sangue",
+   "motivo": "tema de saúde (jejum para exame de sangue), fora do nicho fé"
+  },
+  {
+   "ordem": 106,
+   "termo": "benção que não tem fim isadora pompeo",
+   "motivo": "busca de música por artista"
+  },
+  {
+   "ordem": 108,
+   "termo": "jejum exame de sangue pode tomar agua",
+   "motivo": "tema de saúde (jejum para exame de sangue), fora do nicho fé"
+  },
+  {
+   "ordem": 111,
+   "termo": "deus zeze di camargo e luciano letra",
+   "motivo": "busca de letra de música"
+  },
+  {
+   "ordem": 122,
+   "termo": "fé para quem é forte caetano veloso",
+   "motivo": "busca de música/artista"
+  },
+  {
+   "ordem": 137,
+   "termo": "jesus you are my peace azeem masih",
+   "motivo": "busca de música por artista"
+  },
+  {
+   "ordem": 142,
+   "termo": "o plano da promessa de deus kaiser",
+   "motivo": "título de livro com autor (busca bibliográfica)"
+  },
+  {
+   "ordem": 148,
+   "termo": "benção que nao tem fim sua musica",
+   "motivo": "busca de música"
+  },
+  {
+   "ordem": 152,
+   "termo": "benção que não tem fim em inglês",
+   "motivo": "busca de tradução de título de música"
+  },
+  {
+   "ordem": 156,
+   "termo": "jejum uma vez por semana faz bem",
+   "motivo": "tema de jejum/saúde fora do nicho fé (guarda genérica)"
+  },
+  {
+   "ordem": 163,
+   "termo": "fé mais fé amor mais amor letra",
+   "motivo": "busca de letra/cifra/tradução de música (guarda genérica)"
+  },
+  {
+   "ordem": 168,
+   "termo": "oração kardecista para afastar maus espiritos",
+   "motivo": "oração kardecista — fora da linha católica do cluster de fé do site"
+  },
+  {
+   "ordem": 169,
+   "termo": "promessa de deus ivonaldo albuquerque letra",
+   "motivo": "busca de letra/cifra/tradução de música (guarda genérica)"
+  },
+  {
+   "ordem": 172,
+   "termo": "jejum recomendado para exame de sangue",
+   "motivo": "tema de jejum/saúde fora do nicho fé (guarda genérica)"
+  }
+ ]
+}

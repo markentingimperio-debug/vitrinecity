@@ -1,0 +1,52 @@
+Escreva em português brasileiro simples e acolhedor (público 45+, linguagem do dia a dia, frases curtas) o texto completo de uma página NOVA do site Vitrine City, seção de fé.
+
+BUSCA REAL QUE A PÁGINA RESPONDE (foi assim que as pessoas pesquisaram no Google): "fé que pensa razão que crê"
+SLUG DA PÁGINA: fe-que-pensa-razao-que-cre
+CLUSTER: Jesus, Deus e fé (geral)
+
+FORMATO DE SAÍDA (exatamente assim, sem nenhum comentário fora do texto):
+
+---
+title: "<título claro e atrativo nascido da frase da busca, com a primeira letra maiúscula>"
+meta_description: "<resumo honesto da página em até 160 caracteres, entre aspas>"
+slug: fe-que-pensa-razao-que-cre
+cluster: "Jesus, Deus e fé (geral)"
+api: DeepSeek
+---
+
+# <o mesmo título, sem aspas>
+
+<corpo da página em Markdown, com seções ## quando ajudar>
+
+EXTENSÃO: corpo entre 1.000 e 1.350 palavras (conteúdo de verdade, específico do tema — nada de encheção repetida).
+
+RESPOSTA DIRETA (obrigatório): o PRIMEIRO parágrafo do corpo é a acolhida — 2 a 3 frases curtas conversando com quem vive essa situação ou fez essa busca, dizendo o sentido do tema; o aprofundamento (e a oração completa, quando o tema pedir) vem logo em seguida.
+
+ORIENTAÇÃO DO TEMA: página de fé católica acolhedora: introdução que conversa com o leitor, o conteúdo central fiel à tradição da Igreja (significado, o que a Bíblia diz, como rezar/praticar), oração ORIGINAL escrita por você quando o tema pedir (nunca copie letra de música nem texto protegido — se a busca citar uma canção conhecida, escreva uma reflexão/mensagem sobre o tema, sem reproduzir a letra), como viver isso no dia a dia, e fechamento curto. Se citar a Bíblia, use a tradução Almeida Revista e Corrigida 1911.
+
+PERGUNTAS RELACIONADAS (obrigatório): perto do fim, inclua a seção "## Perguntas que as pessoas também fazem" com 4 perguntas nascidas destas buscas reais do mesmo cluster, cada uma com resposta curta de 2 a 4 frases:
+- deus tem o melhor pra mim
+- fé de um grão de mostarda
+- fé mais fé amor mais amor
+- fé que tudo vai dar certo
+
+LINKS INTERNOS CONTEXTUAIS (obrigatório — estilo Wikipédia): NÃO deixe os links só pro fim. Dentro do corpo, quando o texto mencionar um assunto vizinho, transforme a menção em link na hora, com âncora natural e variada (nunca "clique aqui"). Total na página: entre 10 e 15 links internos, SOMENTE destas URLs reais:
+- https://vitrinecity.com/fe/pagina-9.html
+- https://vitrinecity.com/fe/pagina-8.html
+- https://vitrinecity.com/fe/pagina-7.html
+- https://vitrinecity.com/fe/pagina-6.html
+- https://vitrinecity.com/fe/pagina-5.html
+- https://vitrinecity.com/fe/pagina-4.html
+- https://vitrinecity.com/fe/pagina-3.html
+- https://vitrinecity.com/fe/pagina-2.html
+- https://vitrinecity.com/fe/pagina-14.html
+- https://vitrinecity.com/fe/pagina-13.html
+- https://vitrinecity.com/fe/pagina-12.html
+- https://vitrinecity.com/fe/pagina-11.html
+- https://vitrinecity.com/fe/pagina-10.html
+- https://vitrinecity.com/fe/sao-sebastiao.html
+No fim do corpo, mantenha a seção "## Leia também" com 3 ou 4 links dessa mesma lista (podem repetir os mais importantes do corpo).
+NUNCA invente link fora da lista. Se um assunto vizinho não estiver na lista, mencione sem link.
+
+REGRAS INEGOCIÁVEIS DE FÉ: NUNCA prometa milagre, cura, prosperidade, emprego ou qualquer resultado garantido — a oração é confiança em Deus, não fórmula mágica nem amuleto. NUNCA peça dinheiro, doação ou oferta. Tom respeitoso, acolhedor e honesto.
+REGRAS GERAIS INEGOCIÁVEIS: ZERO dado inventado (nada de telefone, endereço, preço, data, estatística ou nome próprio que não seja conhecimento bíblico/geral consolidado). NUNCA escreva [SEM DADO] nem qualquer marcador de posição. Nada de sensacionalismo. Entregue só o texto da página.

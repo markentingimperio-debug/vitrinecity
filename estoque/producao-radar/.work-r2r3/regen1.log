@@ -1,0 +1,4 @@
+[retry 1] promessa-de-deus-a-davi-sobre-jesus: saida curta (0 palavras)
+[ok] R3 DeepSeek promessa-de-deus-a-davi-sobre-jesus: 1374 palavras, 15 links
+[coerência] promessa-de-deus-a-davi-sobre-jesus tent 1 (DeepSeek): título 1.00 / abertura 1.00 | ok
+REGEN: [{"slug": "promessa-de-deus-a-davi-sobre-jesus", "api_final": "DeepSeek", "tentativas": 1, "coerencia": [1.0, 1.0], "status": "ok"}]

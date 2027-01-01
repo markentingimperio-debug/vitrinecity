@@ -1,0 +1,51 @@
+Escreva em português brasileiro simples e acolhedor (público 45+, linguagem do dia a dia, frases curtas) o texto completo de uma página NOVA do site Vitrine City, seção de fé.
+
+BUSCA REAL QUE A PÁGINA RESPONDE (foi assim que as pessoas pesquisaram no Google): "mensagem de deus quando estamos triste"
+SLUG DA PÁGINA: mensagem-de-deus-quando-estamos-triste
+CLUSTER: Jesus, Deus e fé (geral)
+
+FORMATO DE SAÍDA (exatamente assim, sem nenhum comentário fora do texto):
+
+---
+title: "<título claro e atrativo nascido da frase da busca, com a primeira letra maiúscula>"
+meta_description: "<resumo honesto da página em até 160 caracteres, entre aspas>"
+slug: mensagem-de-deus-quando-estamos-triste
+cluster: "Jesus, Deus e fé (geral)"
+api: DeepSeek
+---
+
+# <o mesmo título, sem aspas>
+
+<corpo da página em Markdown, com seções ## quando ajudar>
+
+EXTENSÃO: corpo entre 1.000 e 1.350 palavras (conteúdo de verdade, específico do tema — nada de encheção repetida).
+
+RESPOSTA DIRETA (obrigatório): o PRIMEIRO parágrafo do corpo é a acolhida — 2 a 3 frases curtas conversando com quem vive essa situação ou fez essa busca, dizendo o sentido do tema; o aprofundamento (e a oração completa, quando o tema pedir) vem logo em seguida.
+
+ORIENTAÇÃO DO TEMA: página de fé católica acolhedora: introdução que conversa com o leitor, o conteúdo central fiel à tradição da Igreja (significado, o que a Bíblia diz, como rezar/praticar), oração ORIGINAL escrita por você quando o tema pedir (nunca copie letra de música nem texto protegido — se a busca citar uma canção conhecida, escreva uma reflexão/mensagem sobre o tema, sem reproduzir a letra), como viver isso no dia a dia, e fechamento curto. Se citar a Bíblia, use a tradução Almeida Revista e Corrigida 1911.
+
+PERGUNTAS RELACIONADAS (obrigatório): perto do fim, inclua a seção "## Perguntas que as pessoas também fazem" com 4 perguntas nascidas destas buscas reais do mesmo cluster, cada uma com resposta curta de 2 a 4 frases:
+- mensagem de deus repreendendo todo mal
+- milagre transformação da agua em vinho
+- oracao milagrosa menino jesus de praga
+- oracao poderosa por um milagre urgente
+
+LINKS INTERNOS CONTEXTUAIS (obrigatório — estilo Wikipédia): NÃO deixe os links só pro fim. Dentro do corpo, quando o texto mencionar um assunto vizinho, transforme a menção em link na hora, com âncora natural e variada (nunca "clique aqui"). Total na página: entre 10 e 15 links internos, SOMENTE destas URLs reais:
+- https://vitrinecity.com/fe/mensagem-de-bom-dia.html
+- https://vitrinecity.com/fe/mensagem-de-ano-novo.html
+- https://vitrinecity.com/fe/mensagem-de-boa-tarde.html
+- https://vitrinecity.com/fe/mensagem-de-boa-noite.html
+- https://vitrinecity.com/fe/mensagem-de-aniversario.html
+- https://vitrinecity.com/fe/o-silencio-e-a-escuta-de-deus.html
+- https://vitrinecity.com/fe/salmo-121-confiar-no-cuidado-de-deus.html
+- https://vitrinecity.com/fe/oracao-para-dormir-e-descansar-em-deus.html
+- https://vitrinecity.com/fe/salmo-84-a-alegria-de-estar-perto-de-deus.html
+- https://vitrinecity.com/fe/oracao-da-manha-para-comecar-o-dia-com-deus.html
+- https://vitrinecity.com/fe/salmo-8-a-grandeza-de-deus-e-a-dignidade-humana.html
+- https://vitrinecity.com/fe/salmo-46-explicado-deus-e-o-nosso-refugio-e-fortaleza.html
+- https://vitrinecity.com/fe/salmo-46-deus-e-o-nosso-refugio-almeida-1911-integro-completado-pelo-ludo.html
+No fim do corpo, mantenha a seção "## Leia também" com 3 ou 4 links dessa mesma lista (podem repetir os mais importantes do corpo).
+NUNCA invente link fora da lista. Se um assunto vizinho não estiver na lista, mencione sem link.
+
+REGRAS INEGOCIÁVEIS DE FÉ: NUNCA prometa milagre, cura, prosperidade, emprego ou qualquer resultado garantido — a oração é confiança em Deus, não fórmula mágica nem amuleto. NUNCA peça dinheiro, doação ou oferta. Tom respeitoso, acolhedor e honesto.
+REGRAS GERAIS INEGOCIÁVEIS: ZERO dado inventado (nada de telefone, endereço, preço, data, estatística ou nome próprio que não seja conhecimento bíblico/geral consolidado). NUNCA escreva [SEM DADO] nem qualquer marcador de posição. Nada de sensacionalismo. Entregue só o texto da página.

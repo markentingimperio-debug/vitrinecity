@@ -1,0 +1,108 @@
+{
+ "removidos": [
+  [
+   "deus-ja-tem-um-caminho-aberto-pelas-aguas",
+   1106
+  ],
+  [
+   "jesus-veio-para-desfazer-as-obras-do-diabo",
+   1184
+  ],
+  [
+   "mensagem-de-deus-esta-no-controle-de-tudo",
+   1244
+  ],
+  [
+   "mensagem-de-deus-que-tudo-vai-ficar-bem",
+   1130
+  ],
+  [
+   "mensagem-de-gratidao-deus-por-mais-um-dia",
+   1264
+  ],
+  [
+   "oracao-do-creio-em-deus-pai-todo-poderoso",
+   1300
+  ],
+  [
+   "promessa-de-deus-para-quem-cuida-dos-pais",
+   1272
+  ]
+ ],
+ "mantidos_stub": [
+  [
+   "mensagem-de-deus-que-tudo-vai-dar-certo",
+   9
+  ],
+  [
+   "mensagem-de-deus-sabe-de-todas-as-coisas",
+   184
+  ]
+ ],
+ "substitutos": [
+  {
+   "slug": "mensagem-de-deus-quando-estamos-triste",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 175,
+   "palavras": 1625,
+   "links": 15,
+   "status": "ok (reparo links: -1 links do Leia também)"
+  },
+  {
+   "slug": "mensagem-de-deus-repreendendo-todo-mal",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 176,
+   "palavras": 1139,
+   "links": 14,
+   "status": "ok"
+  },
+  {
+   "slug": "milagre-transformacao-da-agua-em-vinho",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 177,
+   "palavras": 1363,
+   "links": 15,
+   "status": "ok (reparo links: -3 links do Leia também)"
+  },
+  {
+   "slug": "oracao-milagrosa-menino-jesus-de-praga",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 178,
+   "palavras": 1479,
+   "links": 15,
+   "status": "ok"
+  },
+  {
+   "slug": "oracao-poderosa-por-um-milagre-urgente",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 179,
+   "palavras": 1076,
+   "links": 10,
+   "status": "ok"
+  },
+  {
+   "slug": "oracao-forte-nosso-senhor-jesus-cristo",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 180,
+   "palavras": 1658,
+   "links": 14,
+   "status": "ok"
+  },
+  {
+   "slug": "promessa-de-deus-lea-mendonca-playback",
+   "lote": "R2",
+   "api": "DeepSeek",
+   "ordem": 181,
+   "palavras": 1244,
+   "links": 12,
+   "status": "ok"
+  }
+ ],
+ "pulados_faixa": []
+}

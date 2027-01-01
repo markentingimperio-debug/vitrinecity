@@ -1,0 +1,656 @@
+{
+ "R2": {
+  "n": 50,
+  "rows": [
+   {
+    "slug": "a-promessa-de-deus-a-zorobabel-estudo",
+    "api": "OpenAI",
+    "palavras": 1201,
+    "links": 14
+   },
+   {
+    "slug": "a-promessa-de-deus-tarda-mas-nao-falha",
+    "api": "DeepSeek",
+    "palavras": 1233,
+    "links": 10
+   },
+   {
+    "slug": "bencao-recitada-sobre-o-vinho-no-judaismo",
+    "api": "OpenAI",
+    "palavras": 1233,
+    "links": 12
+   },
+   {
+    "slug": "bencao-virao-sobre-ti-e-te-alcancarao",
+    "api": "OpenAI",
+    "palavras": 1097,
+    "links": 12
+   },
+   {
+    "slug": "deus-limpara-dos-seus-olhos-toda-lagrima",
+    "api": "OpenAI",
+    "palavras": 1177,
+    "links": 15
+   },
+   {
+    "slug": "deus-uniu-as-nossas-vidas-de-uma-vez",
+    "api": "DeepSeek",
+    "palavras": 1443,
+    "links": 12
+   },
+   {
+    "slug": "e-promessa-de-deus-o-fogo-vai-descer",
+    "api": "DeepSeek",
+    "palavras": 1476,
+    "links": 14
+   },
+   {
+    "slug": "fe-do-tamanho-de-um-grao-de-mostarda",
+    "api": "DeepSeek",
+    "palavras": 1324,
+    "links": 12
+   },
+   {
+    "slug": "fe-na-vitoria-tem-que-ser-inabalavel",
+    "api": "OpenAI",
+    "palavras": 1286,
+    "links": 12
+   },
+   {
+    "slug": "fe-que-uma-vez-foi-dada-aos-santos",
+    "api": "DeepSeek",
+    "palavras": 1752,
+    "links": 12
+   },
+   {
+    "slug": "jesus-e-o-caminho-a-verdade-e-vida",
+    "api": "DeepSeek",
+    "palavras": 1169,
+    "links": 12
+   },
+   {
+    "slug": "jesus-realmente-nasceu-em-25-de-dezembro",
+    "api": "OpenAI",
+    "palavras": 1206,
+    "links": 12
+   },
+   {
+    "slug": "mensagem-de-deus-hoje-para-minha-vida",
+    "api": "OpenAI",
+    "palavras": 1273,
+    "links": 14
+   },
+   {
+    "slug": "mensagem-de-deus-me-livre-de-todo-mal",
+    "api": "DeepSeek",
+    "palavras": 1280,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-no-controle-de-tudo",
+    "api": "OpenAI",
+    "palavras": 1259,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-para-colocar-no-whatsapp",
+    "api": "OpenAI",
+    "palavras": 1220,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-para-colocar-no-zap",
+    "api": "OpenAI",
+    "palavras": 1275,
+    "links": 14
+   },
+   {
+    "slug": "mensagem-de-deus-para-o-dia-de-hoje",
+    "api": "DeepSeek",
+    "palavras": 1483,
+    "links": 14
+   },
+   {
+    "slug": "mensagem-de-deus-para-recado-do-whatsapp",
+    "api": "OpenAI",
+    "palavras": 1331,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-para-um-coracao-triste",
+    "api": "OpenAI",
+    "palavras": 1191,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-para-uma-amiga-triste",
+    "api": "OpenAI",
+    "palavras": 1253,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-para-uma-mulher-guerreira",
+    "api": "OpenAI",
+    "palavras": 1173,
+    "links": 14
+   },
+   {
+    "slug": "mensagem-de-deus-para-uma-pessoa-especial",
+    "api": "OpenAI",
+    "palavras": 1260,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-para-whatsapp-imagens-lindas",
+    "api": "DeepSeek",
+    "palavras": 1528,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-quando-estamos-triste",
+    "api": "DeepSeek",
+    "palavras": 1625,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-quando-tudo-parece-perdido",
+    "api": "DeepSeek",
+    "palavras": 1308,
+    "links": 13
+   },
+   {
+    "slug": "mensagem-de-deus-que-acalma-o-coracao",
+    "api": "OpenAI",
+    "palavras": 1064,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-que-tudo-vai-dar-certo",
+    "api": "DeepSeek",
+    "palavras": 1339,
+    "links": 14
+   },
+   {
+    "slug": "mensagem-de-deus-repreendendo-todo-mal",
+    "api": "DeepSeek",
+    "palavras": 1139,
+    "links": 14
+   },
+   {
+    "slug": "mensagem-de-deus-sabe-de-todas-as-coisas",
+    "api": "DeepSeek",
+    "palavras": 1525,
+    "links": 15
+   },
+   {
+    "slug": "milagre-milagre-milagre-so-jesus-pode-fazer",
+    "api": "DeepSeek",
+    "palavras": 1500,
+    "links": 12
+   },
+   {
+    "slug": "milagre-transformacao-da-agua-em-vinho",
+    "api": "DeepSeek",
+    "palavras": 1363,
+    "links": 15
+   },
+   {
+    "slug": "oracao-da-deus-e-amor-ao-vivo-agora",
+    "api": "DeepSeek",
+    "palavras": 1847,
+    "links": 14
+   },
+   {
+    "slug": "oracao-da-fe-com-missionario-davi-miranda",
+    "api": "OpenAI",
+    "palavras": 1204,
+    "links": 15
+   },
+   {
+    "slug": "oracao-da-igreja-pentecostal-deus-e-amor",
+    "api": "OpenAI",
+    "palavras": 1223,
+    "links": 15
+   },
+   {
+    "slug": "oracao-forte-nosso-senhor-jesus-cristo",
+    "api": "DeepSeek",
+    "palavras": 1658,
+    "links": 14
+   },
+   {
+    "slug": "oracao-forte-tirar-espirito-mal-do-corpo",
+    "api": "OpenAI",
+    "palavras": 1043,
+    "links": 15
+   },
+   {
+    "slug": "oracao-milagrosa-de-jesus-das-santas-chagas",
+    "api": "DeepSeek",
+    "palavras": 1318,
+    "links": 14
+   },
+   {
+    "slug": "oracao-milagrosa-menino-jesus-de-praga",
+    "api": "DeepSeek",
+    "palavras": 1479,
+    "links": 15
+   },
+   {
+    "slug": "oracao-poderosa-ao-menino-jesus-de-praga",
+    "api": "OpenAI",
+    "palavras": 1371,
+    "links": 15
+   },
+   {
+    "slug": "oracao-poderosa-ao-sagrado-coracao-de-jesus",
+    "api": "OpenAI",
+    "palavras": 1336,
+    "links": 15
+   },
+   {
+    "slug": "oracao-poderosa-por-um-milagre-urgente",
+    "api": "DeepSeek",
+    "palavras": 1098,
+    "links": 14
+   },
+   {
+    "slug": "oracao-poderosa-que-deus-atende-na-hora",
+    "api": "OpenAI",
+    "palavras": 1292,
+    "links": 14
+   },
+   {
+    "slug": "oracao-que-jesus-fazia-antes-de-dormir",
+    "api": "OpenAI",
+    "palavras": 1127,
+    "links": 15
+   },
+   {
+    "slug": "promessa-de-deus-a-abraao-isaque-e-jaco",
+    "api": "DeepSeek",
+    "palavras": 1517,
+    "links": 12
+   },
+   {
+    "slug": "promessa-de-deus-a-abraao-terra-prometida",
+    "api": "OpenAI",
+    "palavras": 1065,
+    "links": 14
+   },
+   {
+    "slug": "promessa-de-deus-a-davi-sobre-o-trono",
+    "api": "DeepSeek",
+    "palavras": 1479,
+    "links": 13
+   },
+   {
+    "slug": "promessa-de-deus-para-vida-sentimental",
+    "api": "DeepSeek",
+    "palavras": 1135,
+    "links": 15
+   },
+   {
+    "slug": "promessa-de-deus-sobre-a-terra-prometida",
+    "api": "OpenAI",
+    "palavras": 1306,
+    "links": 15
+   },
+   {
+    "slug": "youtube-oracao-forte-para-um-milagre-urgente",
+    "api": "DeepSeek",
+    "palavras": 1381,
+    "links": 14
+   }
+  ],
+  "problemas": [],
+  "deepseek": 25,
+  "openai": 25,
+  "palavras": {
+   "min": 1043,
+   "mediana": 1283,
+   "max": 1847
+  },
+  "links": {
+   "min": 10,
+   "mediana": 14,
+   "max": 15
+  },
+  "abaixo850": []
+ },
+ "R3": {
+  "n": 50,
+  "rows": [
+   {
+    "slug": "como-aprender-a-orar-falar-com-deus",
+    "api": "DeepSeek",
+    "palavras": 1067,
+    "links": 12
+   },
+   {
+    "slug": "como-orar-a-deus-para-ser-atendido",
+    "api": "DeepSeek",
+    "palavras": 1702,
+    "links": 12
+   },
+   {
+    "slug": "como-orar-segundo-a-vontade-de-deus",
+    "api": "DeepSeek",
+    "palavras": 1495,
+    "links": 15
+   },
+   {
+    "slug": "como-rezar-gloria-e-o-meu-jesus",
+    "api": "OpenAI",
+    "palavras": 1431,
+    "links": 15
+   },
+   {
+    "slug": "deus-amou-o-mundo-de-tal-maneira",
+    "api": "OpenAI",
+    "palavras": 1182,
+    "links": 12
+   },
+   {
+    "slug": "deus-lhe-abencoe-ou-deus-te-abencoe",
+    "api": "DeepSeek",
+    "palavras": 1205,
+    "links": 12
+   },
+   {
+    "slug": "deus-me-levanta-para-alcancar-montanhas",
+    "api": "OpenAI",
+    "palavras": 1107,
+    "links": 15
+   },
+   {
+    "slug": "deus-nao-e-homem-para-que-minta",
+    "api": "OpenAI",
+    "palavras": 1225,
+    "links": 15
+   },
+   {
+    "slug": "deus-os-abencoe-ou-deus-os-abencoem",
+    "api": "DeepSeek",
+    "palavras": 1749,
+    "links": 12
+   },
+   {
+    "slug": "deus-que-nao-e-homem-pra-mentir",
+    "api": "OpenAI",
+    "palavras": 1183,
+    "links": 15
+   },
+   {
+    "slug": "deus-revela-o-oculto-e-o-escondido",
+    "api": "DeepSeek",
+    "palavras": 1604,
+    "links": 15
+   },
+   {
+    "slug": "fe-acreditar-que-tudo-vai-dar-certo",
+    "api": "DeepSeek",
+    "palavras": 1113,
+    "links": 12
+   },
+   {
+    "slug": "fe-em-deus-que-ele-e-justo",
+    "api": "OpenAI",
+    "palavras": 1235,
+    "links": 13
+   },
+   {
+    "slug": "fe-no-pai-que-o-inimigo-cai",
+    "api": "OpenAI",
+    "palavras": 1157,
+    "links": 11
+   },
+   {
+    "slug": "fe-pra-quem-nao-foge-a-luta",
+    "api": "OpenAI",
+    "palavras": 1229,
+    "links": 15
+   },
+   {
+    "slug": "jejum-de-daniel-o-que-pode-comer",
+    "api": "OpenAI",
+    "palavras": 1343,
+    "links": 12
+   },
+   {
+    "slug": "jejum-de-ester-3-dias-como-fazer",
+    "api": "OpenAI",
+    "palavras": 1355,
+    "links": 12
+   },
+   {
+    "slug": "jesus-is-the-reason-for-the-season",
+    "api": "DeepSeek",
+    "palavras": 1601,
+    "links": 12
+   },
+   {
+    "slug": "jesus-o-homem-que-dividiu-o-tempo",
+    "api": "OpenAI",
+    "palavras": 1055,
+    "links": 12
+   },
+   {
+    "slug": "mensagem-de-deus-hoje-para-sua-vida",
+    "api": "DeepSeek",
+    "palavras": 1301,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-ja-deu-tudo-certo",
+    "api": "DeepSeek",
+    "palavras": 1897,
+    "links": 13
+   },
+   {
+    "slug": "mensagem-de-deus-no-dia-de-hoje",
+    "api": "OpenAI",
+    "palavras": 1276,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-para-hoje-a-noite",
+    "api": "DeepSeek",
+    "palavras": 1213,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-para-jovens-catolicos",
+    "api": "OpenAI",
+    "palavras": 1378,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-para-perfil-do-zap",
+    "api": "DeepSeek",
+    "palavras": 1117,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-para-status-do-zap",
+    "api": "DeepSeek",
+    "palavras": 1054,
+    "links": 13
+   },
+   {
+    "slug": "mensagem-de-deus-para-um-bom-parto",
+    "api": "DeepSeek",
+    "palavras": 1719,
+    "links": 14
+   },
+   {
+    "slug": "mensagem-de-deus-para-watsapp-whatsapp",
+    "api": "OpenAI",
+    "palavras": 1252,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-que-toca-o-coracao",
+    "api": "DeepSeek",
+    "palavras": 1600,
+    "links": 14
+   },
+   {
+    "slug": "mensagem-de-deus-que-tocam-a-alma",
+    "api": "OpenAI",
+    "palavras": 1263,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-segundo-baruch-spinoza",
+    "api": "OpenAI",
+    "palavras": 1130,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-tarda-mas-nao-falha",
+    "api": "DeepSeek",
+    "palavras": 1826,
+    "links": 14
+   },
+   {
+    "slug": "mensagem-de-deus-tudo-no-seu-tempo",
+    "api": "DeepSeek",
+    "palavras": 1411,
+    "links": 13
+   },
+   {
+    "slug": "mensagem-de-deus-tudo-vai-dar-certo",
+    "api": "DeepSeek",
+    "palavras": 1263,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-tudo-vai-ficar-bem",
+    "api": "DeepSeek",
+    "palavras": 1439,
+    "links": 15
+   },
+   {
+    "slug": "mensagem-de-deus-vai-dar-tudo-certo",
+    "api": "DeepSeek",
+    "palavras": 1295,
+    "links": 12
+   },
+   {
+    "slug": "mensagem-de-deus-vai-ficar-tudo-bem",
+    "api": "DeepSeek",
+    "palavras": 1691,
+    "links": 15
+   },
+   {
+    "slug": "milagre-so-se-vive-nao-se-explica",
+    "api": "OpenAI",
+    "palavras": 1432,
+    "links": 12
+   },
+   {
+    "slug": "oracao-de-gratidao-a-deus-por-tudo",
+    "api": "OpenAI",
+    "palavras": 1197,
+    "links": 15
+   },
+   {
+    "slug": "oracao-do-gloria-a-deus-nas-alturas",
+    "api": "DeepSeek",
+    "palavras": 1382,
+    "links": 14
+   },
+   {
+    "slug": "oracao-forte-da-igreja-deus-e-amor",
+    "api": "OpenAI",
+    "palavras": 1210,
+    "links": 15
+   },
+   {
+    "slug": "oracao-para-dormir-em-paz-com-deus",
+    "api": "OpenAI",
+    "palavras": 1068,
+    "links": 15
+   },
+   {
+    "slug": "promessa-de-deus-a-abraao-e-sara",
+    "api": "OpenAI",
+    "palavras": 1186,
+    "links": 14
+   },
+   {
+    "slug": "promessa-de-deus-a-davi-sobre-jesus",
+    "api": "DeepSeek",
+    "palavras": 1374,
+    "links": 15
+   },
+   {
+    "slug": "promessa-de-deus-com-o-arco-iris",
+    "api": "OpenAI",
+    "palavras": 1210,
+    "links": 14
+   },
+   {
+    "slug": "promessa-de-deus-para-jose-do-egito",
+    "api": "DeepSeek",
+    "palavras": 1109,
+    "links": 14
+   },
+   {
+    "slug": "promessa-de-deus-para-o-seu-povo",
+    "api": "OpenAI",
+    "palavras": 1302,
+    "links": 12
+   },
+   {
+    "slug": "promessa-de-deus-sobre-o-arco-iris",
+    "api": "OpenAI",
+    "palavras": 1181,
+    "links": 15
+   },
+   {
+    "slug": "uma-promessa-de-deus-para-mim-hoje",
+    "api": "OpenAI",
+    "palavras": 1310,
+    "links": 15
+   },
+   {
+    "slug": "uma-promessa-de-deus-para-minha-vida",
+    "api": "DeepSeek",
+    "palavras": 1275,
+    "links": 11
+   }
+  ],
+  "problemas": [],
+  "deepseek": 25,
+  "openai": 25,
+  "palavras": {
+   "min": 1054,
+   "mediana": 1269,
+   "max": 1897
+  },
+  "links": {
+   "min": 11,
+   "mediana": 14,
+   "max": 15
+  },
+  "abaixo850": []
+ },
+ "colisoes": {
+  "R1xR2": [
+   "a-promessa-de-deus-tarda-mas-nao-falha",
+   "deus-uniu-as-nossas-vidas-de-uma-vez",
+   "e-promessa-de-deus-o-fogo-vai-descer",
+   "fe-do-tamanho-de-um-grao-de-mostarda",
+   "mensagem-de-deus-me-livre-de-todo-mal",
+   "mensagem-de-deus-que-tudo-vai-dar-certo",
+   "mensagem-de-deus-sabe-de-todas-as-coisas",
+   "promessa-de-deus-a-abraao-isaque-e-jaco",
+   "promessa-de-deus-a-davi-sobre-o-trono"
+  ],
+  "R1xR3": [],
+  "R2xR3": [],
+  "r1_total": 51
+ }
+}

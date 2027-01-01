@@ -1,0 +1,25 @@
+remover (R1 completo): [('deus-ja-tem-um-caminho-aberto-pelas-aguas', 1106), ('jesus-veio-para-desfazer-as-obras-do-diabo', 1184), ('mensagem-de-deus-esta-no-controle-de-tudo', 1244), ('mensagem-de-deus-que-tudo-vai-ficar-bem', 1130), ('mensagem-de-gratidao-deus-por-mais-um-dia', 1264), ('oracao-do-creio-em-deus-pai-todo-poderoso', 1300), ('promessa-de-deus-para-quem-cuida-dos-pais', 1272)]
+manter (R1 stub): [('mensagem-de-deus-que-tudo-vai-dar-certo', 9), ('mensagem-de-deus-sabe-de-todas-as-coisas', 184)]
+substitutos: [(175, 'mensagem-de-deus-quando-estamos-triste'), (176, 'mensagem-de-deus-repreendendo-todo-mal'), (177, 'milagre-transformacao-da-agua-em-vinho'), (178, 'oracao-milagrosa-menino-jesus-de-praga'), (179, 'oracao-poderosa-por-um-milagre-urgente'), (180, 'oracao-forte-nosso-senhor-jesus-cristo'), (181, 'promessa-de-deus-lea-mendonca-playback')]
+pulados na faixa: []
+[retry 1] mensagem-de-deus-quando-estamos-triste: saida curta (83 palavras)
+[ok] R2 DeepSeek mensagem-de-deus-quando-estamos-triste: 1625 palavras, 15 links
+{'slug': 'mensagem-de-deus-quando-estamos-triste', 'lote': 'R2', 'api': 'DeepSeek', 'ordem': 175, 'palavras': 1625, 'links': 15, 'status': 'ok (reparo links: -1 links do Leia também)'}
+[ok] R2 DeepSeek mensagem-de-deus-repreendendo-todo-mal: 1139 palavras, 14 links
+{'slug': 'mensagem-de-deus-repreendendo-todo-mal', 'lote': 'R2', 'api': 'DeepSeek', 'ordem': 176, 'palavras': 1139, 'links': 14, 'status': 'ok'}
+[retry 1] milagre-transformacao-da-agua-em-vinho: saida curta (202 palavras)
+[ok] R2 DeepSeek milagre-transformacao-da-agua-em-vinho: 1363 palavras, 15 links
+{'slug': 'milagre-transformacao-da-agua-em-vinho', 'lote': 'R2', 'api': 'DeepSeek', 'ordem': 177, 'palavras': 1363, 'links': 15, 'status': 'ok (reparo links: -3 links do Leia também)'}
+[retry 1] oracao-milagrosa-menino-jesus-de-praga: saida curta (0 palavras)
+[retry 2] oracao-milagrosa-menino-jesus-de-praga: saida curta (0 palavras)
+[ok] R2 DeepSeek oracao-milagrosa-menino-jesus-de-praga: 1479 palavras, 15 links
+{'slug': 'oracao-milagrosa-menino-jesus-de-praga', 'lote': 'R2', 'api': 'DeepSeek', 'ordem': 178, 'palavras': 1479, 'links': 15, 'status': 'ok'}
+[retry 1] oracao-poderosa-por-um-milagre-urgente: saida curta (0 palavras)
+[retry 2] oracao-poderosa-por-um-milagre-urgente: saida curta (572 palavras)
+[ok] R2 DeepSeek oracao-poderosa-por-um-milagre-urgente: 1076 palavras, 10 links
+{'slug': 'oracao-poderosa-por-um-milagre-urgente', 'lote': 'R2', 'api': 'DeepSeek', 'ordem': 179, 'palavras': 1076, 'links': 10, 'status': 'ok'}
+[ok] R2 DeepSeek oracao-forte-nosso-senhor-jesus-cristo: 1658 palavras, 14 links
+{'slug': 'oracao-forte-nosso-senhor-jesus-cristo', 'lote': 'R2', 'api': 'DeepSeek', 'ordem': 180, 'palavras': 1658, 'links': 14, 'status': 'ok'}
+[ok] R2 DeepSeek promessa-de-deus-lea-mendonca-playback: 1244 palavras, 12 links
+{'slug': 'promessa-de-deus-lea-mendonca-playback', 'lote': 'R2', 'api': 'DeepSeek', 'ordem': 181, 'palavras': 1244, 'links': 12, 'status': 'ok'}
+FIM substitutos: 7 / 7
