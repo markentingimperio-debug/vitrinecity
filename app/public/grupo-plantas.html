@@ -271,7 +271,7 @@ footer a{color:#1d7a3a;font-weight:700}
     }
   }catch(e){}
   var btn=document.getElementById('btn-whats');
-  btn.addEventListener('click',function(ev){
+  if(btn)btn.addEventListener('click',function(ev){
     ev.preventDefault();
     var v=document.getElementById('whats').value.replace(/\D/g,'');
     if(v.length<10){document.getElementById('whats').focus();return;}
