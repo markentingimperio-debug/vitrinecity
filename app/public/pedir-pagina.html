@@ -32,6 +32,10 @@
   .cupom a { color: #2e7d32; font-weight: bold; }
   .btn-pronto { display: none; width: 100%; text-align: center; background: #2e7d32; color: #fff; font-size: 24px; font-weight: bold; padding: 20px; border-radius: 14px; text-decoration: none; margin-top: 22px; }
   .btn-pronto.visivel { display: block; }
+  .campo-tema { width: 100%; font-size: 22px; padding: 16px; border: 2px solid #c9dcbf; border-radius: 12px; margin: 10px 0; }
+  .btn-criar { display: block; width: 100%; background: #2e7d32; color: #fff; font-size: 24px; font-weight: bold; padding: 18px; border: 0; border-radius: 14px; cursor: pointer; }
+  .dica { font-size: 17px; color: #777; text-align: center; margin-top: 10px; }
+  .erro { font-size: 18px; color: #c62828; text-align: center; margin-top: 10px; min-height: 24px; }
   .video iframe { width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 12px; }
   .relacionados a { display: block; font-size: 20px; padding: 14px 16px; margin: 8px 0; background: #eef5ea; border-radius: 12px; color: #1c2a1c; text-decoration: none; }
   footer { text-align: center; font-size: 16px; color: #777; margin-top: 30px; }
@@ -42,12 +46,23 @@
 <div class="wrap">
   <header><div class="logo">Vitrine City</div></header>
 
-  <h1>Estamos criando sua página</h1>
+  <h1 id="titulo">Estamos criando sua página</h1>
   <div class="tema" id="tema-nome">…</div>
-  <p class="aviso">Ela fica pronta em cerca de 1 minuto. Enquanto isso, responda ao quiz rápido aqui embaixo — no fim você ganha um cupom da nossa loja.</p>
+  <p class="aviso" id="aviso">Ela fica pronta em poucos minutos. Enquanto isso, responda ao quiz rápido aqui embaixo — no fim você ganha um cupom da nossa loja.</p>
 
+  <div class="card" id="form-card" style="display:none">
+    <h2>Qual tema você quer?</h2>
+    <p class="sub">Escreva o tema da página de fé que você procura — por exemplo: <b>oração para dormir em paz</b>. Se ela ainda não existir, a gente cria pra você na hora.</p>
+    <input class="campo-tema" id="campo-tema" type="text" placeholder="Escreva o tema aqui" maxlength="90" autocomplete="off">
+    <button class="btn-criar" id="btn-criar" type="button">Criar minha página</button>
+    <div class="erro" id="form-erro"></div>
+    <p class="dica">Use de 2 a 12 palavras descrevendo o tema.</p>
+  </div>
+
+  <div id="espera">
   <div class="barra"><div id="progresso"></div></div>
   <div class="status" id="status">Preparando sua página…</div>
+  </div>
 
   <a class="btn-pronto" id="btn-pronto" href="#">Ver sua página</a>
 
@@ -79,14 +94,46 @@
   var slug = (params.get('tema') || '').toLowerCase();
   var cluster = params.get('cluster') || 'fe';
   var termo = params.get('termo') || slug.replace(/-/g, ' ');
-  var nomeTema = termo ? termo.charAt(0).toUpperCase() + termo.slice(1) : 'Seu tema';
-  document.getElementById('tema-nome').textContent = '“' + nomeTema + '”';
-  document.title = 'Criando sua página: ' + nomeTema + ' | Vitrine City';
+  var nomeTema = termo ? termo.charAt(0).toUpperCase() + termo.slice(1) : '';
+
+  function slugificar(texto) {
+    return texto.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  }
+
+  if (!slug) {
+    // Sem tema na URL: esta página é a porta de entrada — mostra o formulário de pedido.
+    document.getElementById('titulo').textContent = 'Peça sua página';
+    document.getElementById('tema-nome').style.display = 'none';
+    document.getElementById('aviso').textContent = 'Digite o tema que você procura: se a página ainda não existir, a gente cria ela pra você na hora.';
+    document.title = 'Peça sua página | Vitrine City';
+    document.getElementById('espera').style.display = 'none';
+    document.getElementById('quiz-card').style.display = 'none';
+    document.getElementById('form-card').style.display = 'block';
+    var campo = document.getElementById('campo-tema');
+    var erroForm = document.getElementById('form-erro');
+    function enviarPedido() {
+      var t = campo.value.trim().replace(/\s+/g, ' ');
+      var palavras = t ? t.split(' ').length : 0;
+      var s = slugificar(t);
+      if (palavras < 2 || palavras > 12 || s.length < 8) {
+        erroForm.textContent = 'Escreva um tema com 2 a 12 palavras — por exemplo: oração para dormir em paz.';
+        return;
+      }
+      location.href = 'pedir-pagina.html?tema=' + s + '&termo=' + encodeURIComponent(t) + '&cluster=' + cluster;
+    }
+    document.getElementById('btn-criar').onclick = enviarPedido;
+    campo.addEventListener('keydown', function (e) { if (e.key === 'Enter') enviarPedido(); });
+    campo.focus();
+  } else {
+    document.getElementById('tema-nome').textContent = '“' + nomeTema + '”';
+    document.title = 'Criando sua página: ' + nomeTema + ' | Vitrine City';
+  }
 
   var statusEl = document.getElementById('status');
   var progressoEl = document.getElementById('progresso');
   var btnPronto = document.getElementById('btn-pronto');
   var pronta = false;
+  var falhou = false;
   var progresso = 12;
 
   // Registra o pedido no servidor (1 termo = 1 página).
@@ -95,6 +142,12 @@
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ slug: slug, termo: termo, cluster: cluster, pagina_origem: document.referrer || '' })
+    }).then(function (r) {
+      if (!r.ok) {
+        falhou = true;
+        progressoEl.style.width = '0%';
+        statusEl.textContent = 'Esse tema não entrou na fila. Confira se é um tema de fé, com 2 a 12 palavras, e tente de novo.';
+      }
     }).catch(function () {});
   }
 
@@ -109,7 +162,7 @@
   }
 
   function consultar() {
-    if (pronta || !slug) return;
+    if (pronta || falhou || !slug) return;
     fetch('https://vitrinecity.onrender.com/api/pagina-sob-demanda/status?slug=' + encodeURIComponent(slug))
       .then(function (r) { return r.json(); })
       .then(function (d) {
