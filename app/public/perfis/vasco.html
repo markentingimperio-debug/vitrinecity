@@ -54,6 +54,11 @@
   .thumb-video { display: block; position: relative; max-width: 640px; margin: 0 auto 18px; text-decoration: none; }
   .thumb-video img { width: 100%; border-radius: 12px; display: block; }
   .thumb-botao { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); background: #c4302b; color: #fff; font-size: 20px; font-weight: bold; padding: 13px 24px; border-radius: 999px; box-shadow: 0 2px 10px rgba(0,0,0,.4); white-space: nowrap; }
+  .lite-yt { position: relative; display: block; width: 100%; padding: 0; border: 0; background: #000; border-radius: 12px; overflow: hidden; cursor: pointer; }
+  .lite-yt img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+  .player.vert .lite-yt img { aspect-ratio: 9/16; }
+  .lite-yt .thumb-botao { bottom: auto; top: 50%; transform: translate(-50%, -50%); }
+  .link-yt { display: block; text-align: center; font-size: 16px; color: #555; margin: 2px 0 16px; }
   .a-seguir { text-align: center; font-size: 17px; color: #444; margin: -4px 0 16px; }
   .vc-barra { position: fixed; left: 50%; transform: translate(-50%, 140%); bottom: 14px; width: min(680px, calc(100% - 20px)); background: #fff; border: 2px solid #1e6b34; border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,.28); z-index: 60; transition: transform .45s ease; padding: 10px 42px 10px 12px; }
   .vc-barra.visivel { transform: translate(-50%, 0); }
@@ -74,6 +79,7 @@
   .rodape { text-align: center; font-size: 15px; color: #555; padding: 0 16px 30px; }
   .rodape a { color: #1e6b34; }
 </style>
+<link rel="stylesheet" href="/assets/vc-design.css">
 </head>
 <body>
   <div class="faixa azul"><div style="font-size:64px">⚽</div><h1>Vasco da Gama</h1><p>Perfil nas redes sociais</p></div>
@@ -85,6 +91,8 @@
     <a class="botao botao-claro-azul" href="https://www.instagram.com/vascodagama" target="_blank" rel="noopener">📷 Instagram oficial</a>
     <h2 class="titulo-secao">Posts mais recentes</h2>
     <div class="grade">
+      <a class="cartao azul" href="https://vitrinecity.com/perfis/vasco/youtube-carlos-vinicius-e-do-vasco.html"><img src="https://i.ytimg.com/vi/x096NGIQmLM/hqdefault.jpg" alt="Carlos Vinícius é do Vasco! 💢" loading="lazy"><span class="rede">YouTube</span><div class="tit">Carlos Vinícius é do Vasco! 💢</div><div class="meta">2027-01-02</div></a>
+      <a class="cartao azul" href="https://vitrinecity.com/perfis/vasco/youtube-alerta-de-frieza-a-caminho.html"><img src="https://i.ytimg.com/vi/m6BdbQyY-Rw/hqdefault.jpg" alt="Alerta de frieza a caminho. 🥶⚽️💢" loading="lazy"><span class="rede">YouTube</span><div class="tit">Alerta de frieza a caminho. 🥶⚽️💢</div><div class="meta">2027-01-02</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/vasco/youtube-treino-30-12-vascotv.html"><img src="https://i.ytimg.com/vi/Tu_1DwrwMGc/hqdefault.jpg" alt="TREINO 30.12 | VASCOTV" loading="lazy"><span class="rede">YouTube</span><div class="tit">TREINO 30.12 | VASCOTV</div><div class="meta">2026-12-30</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/vasco/youtube-treino-29-12-vascotv.html"><img src="https://i.ytimg.com/vi/0fjkqcpNnxM/hqdefault.jpg" alt="TREINO 29.12 | VASCOTV" loading="lazy"><span class="rede">YouTube</span><div class="tit">TREINO 29.12 | VASCOTV</div><div class="meta">2026-12-29</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/vasco/youtube-uma-palavra-para-2027.html"><img src="https://i.ytimg.com/vi/6tXmJXD8HTU/hqdefault.jpg" alt="Uma palavra para 2027 💬💢" loading="lazy"><span class="rede">YouTube</span><div class="tit">Uma palavra para 2027 💬💢</div><div class="meta">2026-12-29</div></a>
@@ -98,8 +106,6 @@
       <a class="cartao azul" href="https://vitrinecity.com/perfis/vasco/youtube-1997.html"><img src="https://i.ytimg.com/vi/XImui6S7cRE/hqdefault.jpg" alt="1997 ⭐⭐⭐💢" loading="lazy"><span class="rede">YouTube</span><div class="tit">1997 ⭐⭐⭐💢</div><div class="meta">2026-12-21</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/vasco/youtube-pumita-falando-girias.html"><img src="https://i.ytimg.com/vi/euIc9VNOtUM/hqdefault.jpg" alt="PUMITA FALANDO GÍRIAS 🤣💢" loading="lazy"><span class="rede">YouTube</span><div class="tit">PUMITA FALANDO GÍRIAS 🤣💢</div><div class="meta">2026-12-21</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/vasco/youtube-pumita-e-apelido.html"><img src="https://i.ytimg.com/vi/_mQdw5uetN0/hqdefault.jpg" alt="PUMITA É APELIDO? 🧐💢" loading="lazy"><span class="rede">YouTube</span><div class="tit">PUMITA É APELIDO? 🧐💢</div><div class="meta">2026-12-20</div></a>
-      <a class="cartao azul" href="https://vitrinecity.com/perfis/vasco/youtube-a-virada-do-seculo.html"><img src="https://i.ytimg.com/vi/yYuU6JeMeVg/hqdefault.jpg" alt="A VIRADA DO SÉCULO! 🏆💢" loading="lazy"><span class="rede">YouTube</span><div class="tit">A VIRADA DO SÉCULO! 🏆💢</div><div class="meta">2026-12-20</div></a>
-      <a class="cartao azul" href="https://vitrinecity.com/perfis/vasco/youtube-crias-da-colina-ludmila-ep-15-vascotv.html"><img src="https://i.ytimg.com/vi/sXFgfe05VMo/hqdefault.jpg" alt="CRIAS DA COLINA - LUDMILA - EP.15 | VASCOTV" loading="lazy"><span class="rede">YouTube</span><div class="tit">CRIAS DA COLINA - LUDMILA - EP.15 | VASCOTV</div><div class="meta">2026-12-19</div></a>
     </div>
     <div class="cta azul"><h2>Você também pode ter uma página assim</h2><p>Lojas, prestadores e criadores ganham uma página completa na Vitrine City, a cidade digital das lojas.</p><a class="botao botao-azul" href="https://vitrinecity.com">🏙️ Conhecer a Vitrine City</a></div>
   </main>
