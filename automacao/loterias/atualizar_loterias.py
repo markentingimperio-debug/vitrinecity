@@ -6,11 +6,15 @@ Atualizador das páginas de Loterias da Vitrine City (páginas vivas).
 Fonte oficial: API pública das Loterias Caixa
   https://servicebus2.caixa.gov.br/portaldeloterias/api/<modalidade>
 A Caixa bloqueia (HTTP 403, WAF Azion) acessos vindos de IPs de datacenter
-fora do Brasil — caso desta VM. Quando a API responde, o script usa o dado
-oficial ao vivo; quando não responde, usa a última base verificada em
-dados-loterias.json (mesma pasta), que o próprio script atualiza a cada
-execução bem-sucedida. Idempotente: rodar de novo com os mesmos dados gera
-os mesmos arquivos (o git não mostra diferença).
+fora do Brasil — caso desta VM. Por isso o script tenta, nesta ordem:
+  1. a API da Caixa direto;
+  2. a PONTE no Render (app/loterias-api.js: GET /api/loterias/<modalidade>,
+     protegida pelo mesmo token interno da ponte da Meta — arquivo local
+     fora do git, nunca impresso), que busca a mesma API oficial;
+  3. a última base verificada em dados-loterias.json (mesma pasta), que o
+     próprio script atualiza a cada execução bem-sucedida.
+Idempotente: rodar de novo com os mesmos dados gera os mesmos arquivos
+(o git não mostra diferença).
 
 Uso:
   python3 atualizar_loterias.py [--sem-api] [--saida <dir app/public>]
@@ -28,6 +32,15 @@ from datetime import date
 BASE = os.path.dirname(os.path.abspath(__file__))
 DADOS = os.path.join(BASE, "dados-loterias.json")
 API = "https://servicebus2.caixa.gov.br/portaldeloterias/api/{mod}"
+# Ponte no Render (fallback quando a Caixa bloqueia a saída desta VM).
+# URL sobrescrevível por LOTERIAS_PONTE_URL; token no arquivo local fora
+# do git (caminho sobrescrevível por LOTERIAS_PONTE_TOKEN; valor nunca
+# é impresso) — mesmo arquivo/token da ponte da Meta.
+PONTE = os.environ.get(
+    "LOTERIAS_PONTE_URL", "https://vitrinecity.onrender.com/api/loterias/{mod}")
+TOKEN_PONTE_PATH = os.path.expanduser(os.environ.get(
+    "LOTERIAS_PONTE_TOKEN",
+    "~/workspace/vitrinecity-publish-work/meta-proxy-token.txt"))
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                   "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -81,6 +94,26 @@ def buscar_api(mod_api):
     req = urllib.request.Request(API.format(mod=mod_api), headers=HEADERS)
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.loads(r.read().decode("utf-8"))
+
+
+def buscar_ponte(mod_api):
+    with open(TOKEN_PONTE_PATH, encoding="utf-8") as f:
+        token = f.read().strip()
+    req = urllib.request.Request(
+        PONTE.format(mod=mod_api), headers={"x-token": token})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        resp = json.loads(r.read().decode("utf-8"))
+    if not resp.get("ok") or not resp.get("dados"):
+        raise RuntimeError(f"ponte recusou: {resp.get('motivo', 'sem motivo')}")
+    return resp["dados"]
+
+
+def buscar(mod_api):
+    """Retorna (dados, via): tenta a Caixa direto, depois a ponte."""
+    try:
+        return buscar_api(mod_api), "direto"
+    except Exception:
+        return buscar_ponte(mod_api), "ponte Render"
 
 
 def mapear_api(m, d):
@@ -348,17 +381,17 @@ def main():
         mudou = False
         for m in mods:
             try:
-                d = buscar_api(m["api"])
+                d, via = buscar(m["api"])
                 if d and d.get("numero", 0) >= m["concurso"]:
                     novo = mapear_api(m, d)
                     if novo != m:
                         m.update(novo)
                         mudou = True
-                    fontes[m["slug"]] = "API oficial Caixa"
+                    fontes[m["slug"]] = f"API oficial Caixa ({via})"
                 else:
-                    fontes[m["slug"]] = "base verificada (API sem dado novo)"
-            except Exception as e:  # 403 do WAF etc.
-                fontes[m["slug"]] = f"base verificada (API indisponível: {type(e).__name__})"
+                    fontes[m["slug"]] = f"base verificada (API sem dado novo, via {via})"
+            except Exception as e:  # 403 do WAF, ponte fora etc.
+                fontes[m["slug"]] = f"base verificada (API e ponte indisponíveis: {type(e).__name__})"
         if mudou:
             base["atualizado_em"] = HOJE
             with open(DADOS, "w", encoding="utf-8") as f:
