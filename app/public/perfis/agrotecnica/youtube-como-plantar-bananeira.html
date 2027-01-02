@@ -67,6 +67,12 @@
   .voltar { display: block; text-align: center; font-size: 18px; color: #1e6b34; margin-top: 26px; }
   .rodape { text-align: center; font-size: 15px; color: #555; padding: 0 16px 30px; }
   .rodape a { color: #1e6b34; }
+
+  .lite-yt { position: relative; display: block; width: 100%; padding: 0; border: 0; background: #000; border-radius: 12px; overflow: hidden; cursor: pointer; }
+  .lite-yt img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+  .player.vert .lite-yt img { aspect-ratio: 9/16; }
+  .lite-yt .thumb-botao { bottom: auto; top: 50%; transform: translate(-50%, -50%); }
+  .link-yt { display: block; text-align: center; font-size: 16px; color: #555; margin: 2px 0 16px; }
 </style>
 <style>
 .thumb-video { display: block; position: relative; max-width: 640px; margin: 0 auto 18px; text-decoration: none; }
@@ -85,19 +91,11 @@
 .vc-benef { font-size: 14px; color: #555; }
 .vc-btn { flex: none; background: #1e6b34; color: #fff; font-weight: bold; padding: 9px 14px; border-radius: 9px; font-size: 15px; }
 </style>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-371KXJCRWH"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-371KXJCRWH');
-</script>
 </head>
 <body>
   <div class="faixa"><h1>🎬 Como Plantar Bananeira e Colher Cacho Farto | Dica Prática do Seu Tonico</h1><p>Agrotécnica no YouTube · 3:34 · 38 visualizações · há 12 dias</p></div>
   <main class="conteudo">
-    <div class="player yt"><iframe id="vc-player" src="https://www.youtube-nocookie.com/embed/i3QD_22raMU?enablejsapi=1&rel=0" title="Como Plantar Bananeira e Colher Cacho Farto | Dica Prática do Seu Tonico" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <div class="player yt"><button type="button" class="lite-yt" data-vc-src="https://www.youtube-nocookie.com/embed/i3QD_22raMU?autoplay=1&enablejsapi=1&rel=0" data-vc-titulo="Como Plantar Bananeira e Colher Cacho Farto | Dica Prática do Seu Tonico" aria-label="Assistir aqui: Como Plantar Bananeira e Colher Cacho Farto | Dica Prática do Seu Tonico"><img src="https://i.ytimg.com/vi/i3QD_22raMU/maxresdefault.jpg" alt="Como Plantar Bananeira e Colher Cacho Farto | Dica Prática do Seu Tonico" loading="lazy"><span class="thumb-botao">▶ Assistir aqui</span></button></div><script>(function(){var b=document.currentScript.previousElementSibling.querySelector(".lite-yt");b.addEventListener("click",function(){var f=document.createElement("iframe");f.id="vc-player";f.src=b.getAttribute("data-vc-src");f.title=b.getAttribute("data-vc-titulo");f.setAttribute("allow","accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture");f.setAttribute("allowfullscreen","");b.replaceWith(f);if(window.vcLigaPlayer){window.vcLigaPlayer();}});})();</script>
     <p class="a-seguir" id="vc-next">A seguir: <strong>Terra Fraca e Sem Vida no Vaso? Como Recuperar o Solo e Fazer a Planta Crescer</strong></p>
     <script>
     (function(){
@@ -155,24 +153,32 @@
         atualizaAviso();
         setTimeout(vigia, 3500);
       }
-      var tag = document.createElement("script");
-      tag.src = "https://www.youtube.com/iframe_api";
-      document.getElementsByTagName("head")[0].appendChild(tag);
-      window.onYouTubeIframeAPIReady = function(){
-        player = new YT.Player("vc-player", {events: {
-          onStateChange: function(e){
-            if (e.data === YT.PlayerState.PLAYING) { pendente = -1; escondeCartao(); }
-            if (e.data === YT.PlayerState.ENDED) {
-              if (window.vcBarra) { window.vcBarra(); }
-              carregaProximo();
+      var ligado = false;
+      window.vcLigaPlayer = function(){
+        if (ligado) { return; }
+        ligado = true;
+        function cria(){
+          player = new YT.Player("vc-player", {events: {
+            onStateChange: function(e){
+              if (e.data === YT.PlayerState.PLAYING) { pendente = -1; escondeCartao(); }
+              if (e.data === YT.PlayerState.ENDED) {
+                if (window.vcBarra) { window.vcBarra(); }
+                carregaProximo();
+              }
             }
-          }
-        }});
+          }});
+        }
+        if (window.YT && YT.Player) { cria(); return; }
+        var tag = document.createElement("script");
+        tag.src = "https://www.youtube.com/iframe_api";
+        document.getElementsByTagName("head")[0].appendChild(tag);
+        var anterior = window.onYouTubeIframeAPIReady;
+        window.onYouTubeIframeAPIReady = function(){ if (anterior) { anterior(); } cria(); };
       };
     })();
     </script>
     <p>Este vídeo é do canal <strong>Agrotécnica</strong> no YouTube, que ensina de um jeito simples, direto e sem complicação como cuidar das plantas, da horta e do campo. Aperte o play e assista aqui mesmo, sem sair da Vitrine City.</p>
-    <a class="botao botao-claro" href="https://www.youtube.com/watch?v=i3QD_22raMU" target="_blank" rel="noopener">▶️ Ver no YouTube</a>
+    <a class="link-yt" href="https://www.youtube.com/watch?v=i3QD_22raMU" target="_blank" rel="noopener">Prefere assistir no YouTube? Toque aqui ↗</a>
     <a class="botao botao-loja" href="/loja-agrotecnica.html">🛒 Comprar na loja oficial da Agrotecnica</a>
     <a class="voltar" href="https://vitrinecity.com/perfis/agrotecnica.html">← Voltar ao perfil da Agrotecnica</a>
   </main>
@@ -209,5 +215,5 @@
     });
   })();
   </script>
-</body>
+<script src="/analytics.js?v=20261228-2" data-vc-google-analytics="enabled" defer></script></body>
 </html>

@@ -12,14 +12,6 @@
 <meta property="og:description" content="Vídeo do canal 🔴 AO VIVO: CRUZEIRO x FLAMENGO | NBB - 29/12. Assista aqui mesmo, na Vitrine City, ou direto no YouTube.">
 <meta property="og:url" content="https://vitrinecity.com/perfis/flamengo/youtube-ao-vivo-cruzeiro-x-flamengo-nbb-29-12.html">
 <meta property="og:locale" content="pt_BR">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-371KXJCRWH"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-371KXJCRWH');
-</script>
 <meta property="og:image" content="https://i.ytimg.com/vi/ujZvY69jf4Q/maxresdefault.jpg">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
@@ -94,12 +86,18 @@
   .voltar { display: block; text-align: center; font-size: 18px; color: #1e6b34; margin-top: 26px; }
   .rodape { text-align: center; font-size: 15px; color: #555; padding: 0 16px 30px; }
   .rodape a { color: #1e6b34; }
+
+  .lite-yt { position: relative; display: block; width: 100%; padding: 0; border: 0; background: #000; border-radius: 12px; overflow: hidden; cursor: pointer; }
+  .lite-yt img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+  .player.vert .lite-yt img { aspect-ratio: 9/16; }
+  .lite-yt .thumb-botao { bottom: auto; top: 50%; transform: translate(-50%, -50%); }
+  .link-yt { display: block; text-align: center; font-size: 16px; color: #555; margin: 2px 0 16px; }
 </style>
 </head>
 <body>
   <div class="faixa azul"><h1>🎬 🔴 AO VIVO: CRUZEIRO x FLAMENGO | NBB - 29/12</h1><p>Flamengo no YouTube</p></div>
   <main class="conteudo">
-    <div class="player yt"><iframe id="vc-player" src="https://www.youtube-nocookie.com/embed/ujZvY69jf4Q?enablejsapi=1&rel=0" title="🔴 AO VIVO: CRUZEIRO x FLAMENGO | NBB - 29/12" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <div class="player yt"><button type="button" class="lite-yt" data-vc-src="https://www.youtube-nocookie.com/embed/ujZvY69jf4Q?autoplay=1&enablejsapi=1&rel=0" data-vc-titulo="🔴 AO VIVO: CRUZEIRO x FLAMENGO | NBB - 29/12" aria-label="Assistir aqui: 🔴 AO VIVO: CRUZEIRO x FLAMENGO | NBB - 29/12"><img src="https://i.ytimg.com/vi/ujZvY69jf4Q/maxresdefault.jpg" alt="🔴 AO VIVO: CRUZEIRO x FLAMENGO | NBB - 29/12" loading="lazy"><span class="thumb-botao">▶ Assistir aqui</span></button></div><script>(function(){var b=document.currentScript.previousElementSibling.querySelector(".lite-yt");b.addEventListener("click",function(){var f=document.createElement("iframe");f.id="vc-player";f.src=b.getAttribute("data-vc-src");f.title=b.getAttribute("data-vc-titulo");f.setAttribute("allow","accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture");f.setAttribute("allowfullscreen","");b.replaceWith(f);if(window.vcLigaPlayer){window.vcLigaPlayer();}});})();</script>
     <p class="a-seguir" id="vc-next">A seguir: <strong>NÃO PASSA NADA! TOP 10 DEFESAS DO FLAMENGO EM 2026</strong></p>
     <script>
     (function(){
@@ -157,24 +155,32 @@
         atualizaAviso();
         setTimeout(vigia, 3500);
       }
-      var tag = document.createElement("script");
-      tag.src = "https://www.youtube.com/iframe_api";
-      document.getElementsByTagName("head")[0].appendChild(tag);
-      window.onYouTubeIframeAPIReady = function(){
-        player = new YT.Player("vc-player", {events: {
-          onStateChange: function(e){
-            if (e.data === YT.PlayerState.PLAYING) { pendente = -1; escondeCartao(); }
-            if (e.data === YT.PlayerState.ENDED) {
-              if (window.vcBarra) { window.vcBarra(); }
-              carregaProximo();
+      var ligado = false;
+      window.vcLigaPlayer = function(){
+        if (ligado) { return; }
+        ligado = true;
+        function cria(){
+          player = new YT.Player("vc-player", {events: {
+            onStateChange: function(e){
+              if (e.data === YT.PlayerState.PLAYING) { pendente = -1; escondeCartao(); }
+              if (e.data === YT.PlayerState.ENDED) {
+                if (window.vcBarra) { window.vcBarra(); }
+                carregaProximo();
+              }
             }
-          }
-        }});
+          }});
+        }
+        if (window.YT && YT.Player) { cria(); return; }
+        var tag = document.createElement("script");
+        tag.src = "https://www.youtube.com/iframe_api";
+        document.getElementsByTagName("head")[0].appendChild(tag);
+        var anterior = window.onYouTubeIframeAPIReady;
+        window.onYouTubeIframeAPIReady = function(){ if (anterior) { anterior(); } cria(); };
       };
     })();
     </script>
     <p>Vídeo do canal 🔴 AO VIVO: CRUZEIRO x FLAMENGO | NBB - 29/12. Assista aqui mesmo, na Vitrine City, ou direto no YouTube.</p>
-    <a class="botao botao-claro-azul" href="https://www.youtube.com/watch?v=ujZvY69jf4Q" target="_blank" rel="noopener">▶️ Ver no YouTube</a>
+    <a class="link-yt" href="https://www.youtube.com/watch?v=ujZvY69jf4Q" target="_blank" rel="noopener">Prefere assistir no YouTube? Toque aqui ↗</a>
     <a class="voltar" href="https://vitrinecity.com/perfis/flamengo.html">← Voltar ao perfil</a>
   </main>
   <p class="rodape"><a href="https://vitrinecity.com">Vitrine City</a> · <a href="https://vitrinecity.com/perfis.html">Perfis Sociais</a></p>
@@ -209,5 +215,5 @@
     });
   })();
   </script>
-</body>
+<script src="/analytics.js?v=20261228-2" data-vc-google-analytics="enabled" defer></script></body>
 </html>
