@@ -1,0 +1,2452 @@
+{
+ "cidades": [
+  {
+   "slug": "goiania",
+   "nome": "Goiânia",
+   "uf": "GO",
+   "lat": -16.6864,
+   "lon": -49.2643,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "aracaju",
+   "nome": "Aracaju",
+   "uf": "SE",
+   "lat": -10.9091,
+   "lon": -37.0677,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "belo-horizonte",
+   "nome": "Belo Horizonte",
+   "uf": "MG",
+   "lat": -19.9102,
+   "lon": -43.9266,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "belem",
+   "nome": "Belém",
+   "uf": "PA",
+   "lat": -1.4554,
+   "lon": -48.4898,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "boa-vista",
+   "nome": "Boa Vista",
+   "uf": "RR",
+   "lat": 2.82384,
+   "lon": -60.6753,
+   "tz": "America/Porto_Velho",
+   "capital": true
+  },
+  {
+   "slug": "brasilia",
+   "nome": "Brasília",
+   "uf": "DF",
+   "lat": -15.7795,
+   "lon": -47.9297,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "campo-grande",
+   "nome": "Campo Grande",
+   "uf": "MS",
+   "lat": -20.4486,
+   "lon": -54.6295,
+   "tz": "America/Porto_Velho",
+   "capital": true
+  },
+  {
+   "slug": "cuiaba",
+   "nome": "Cuiabá",
+   "uf": "MT",
+   "lat": -15.601,
+   "lon": -56.0974,
+   "tz": "America/Porto_Velho",
+   "capital": true
+  },
+  {
+   "slug": "curitiba",
+   "nome": "Curitiba",
+   "uf": "PR",
+   "lat": -25.4195,
+   "lon": -49.2646,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "florianopolis",
+   "nome": "Florianópolis",
+   "uf": "SC",
+   "lat": -27.5945,
+   "lon": -48.5477,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "fortaleza",
+   "nome": "Fortaleza",
+   "uf": "CE",
+   "lat": -3.71664,
+   "lon": -38.5423,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "joao-pessoa",
+   "nome": "João Pessoa",
+   "uf": "PB",
+   "lat": -7.11509,
+   "lon": -34.8641,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "macapa",
+   "nome": "Macapá",
+   "uf": "AP",
+   "lat": 0.034934,
+   "lon": -51.0694,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "maceio",
+   "nome": "Maceió",
+   "uf": "AL",
+   "lat": -9.66599,
+   "lon": -35.735,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "manaus",
+   "nome": "Manaus",
+   "uf": "AM",
+   "lat": -3.11866,
+   "lon": -60.0212,
+   "tz": "America/Porto_Velho",
+   "capital": true
+  },
+  {
+   "slug": "natal",
+   "nome": "Natal",
+   "uf": "RN",
+   "lat": -5.79357,
+   "lon": -35.1986,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "palmas",
+   "nome": "Palmas",
+   "uf": "TO",
+   "lat": -10.24,
+   "lon": -48.3558,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "porto-alegre",
+   "nome": "Porto Alegre",
+   "uf": "RS",
+   "lat": -30.0318,
+   "lon": -51.2065,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "porto-velho",
+   "nome": "Porto Velho",
+   "uf": "RO",
+   "lat": -8.76077,
+   "lon": -63.8999,
+   "tz": "America/Porto_Velho",
+   "capital": true
+  },
+  {
+   "slug": "recife",
+   "nome": "Recife",
+   "uf": "PE",
+   "lat": -8.04666,
+   "lon": -34.8771,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "rio-branco",
+   "nome": "Rio Branco",
+   "uf": "AC",
+   "lat": -9.97499,
+   "lon": -67.8243,
+   "tz": "America/Rio_Branco",
+   "capital": true
+  },
+  {
+   "slug": "rio-de-janeiro",
+   "nome": "Rio de Janeiro",
+   "uf": "RJ",
+   "lat": -22.9129,
+   "lon": -43.2003,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "salvador",
+   "nome": "Salvador",
+   "uf": "BA",
+   "lat": -12.9718,
+   "lon": -38.5011,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "sao-luis",
+   "nome": "São Luís",
+   "uf": "MA",
+   "lat": -2.53874,
+   "lon": -44.2825,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "sao-paulo",
+   "nome": "São Paulo",
+   "uf": "SP",
+   "lat": -23.5329,
+   "lon": -46.6395,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "teresina",
+   "nome": "Teresina",
+   "uf": "PI",
+   "lat": -5.09194,
+   "lon": -42.8034,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "vitoria",
+   "nome": "Vitória",
+   "uf": "ES",
+   "lat": -20.3155,
+   "lon": -40.3128,
+   "tz": "America/Sao_Paulo",
+   "capital": true
+  },
+  {
+   "slug": "abadia-de-goias",
+   "nome": "Abadia de Goiás",
+   "uf": "GO",
+   "lat": -16.7573,
+   "lon": -49.4412,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "abadiania",
+   "nome": "Abadiânia",
+   "uf": "GO",
+   "lat": -16.197,
+   "lon": -48.7057,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "acreuna",
+   "nome": "Acreúna",
+   "uf": "GO",
+   "lat": -17.396,
+   "lon": -50.3749,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "adelandia",
+   "nome": "Adelândia",
+   "uf": "GO",
+   "lat": -16.4127,
+   "lon": -50.1657,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "alexania",
+   "nome": "Alexânia",
+   "uf": "GO",
+   "lat": -16.0834,
+   "lon": -48.5076,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "aloandia",
+   "nome": "Aloândia",
+   "uf": "GO",
+   "lat": -17.7292,
+   "lon": -49.4769,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "alto-horizonte",
+   "nome": "Alto Horizonte",
+   "uf": "GO",
+   "lat": -14.1978,
+   "lon": -49.3378,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "alto-paraiso-de-goias",
+   "nome": "Alto Paraíso de Goiás",
+   "uf": "GO",
+   "lat": -14.1305,
+   "lon": -47.51,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "alvorada-do-norte",
+   "nome": "Alvorada do Norte",
+   "uf": "GO",
+   "lat": -14.4797,
+   "lon": -46.491,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "amaralina",
+   "nome": "Amaralina",
+   "uf": "GO",
+   "lat": -13.9236,
+   "lon": -49.2962,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "americano-do-brasil",
+   "nome": "Americano do Brasil",
+   "uf": "GO",
+   "lat": -16.2514,
+   "lon": -49.9831,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "amorinopolis",
+   "nome": "Amorinópolis",
+   "uf": "GO",
+   "lat": -16.6151,
+   "lon": -51.0919,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "anhanguera",
+   "nome": "Anhanguera",
+   "uf": "GO",
+   "lat": -18.3339,
+   "lon": -48.2204,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "anicuns",
+   "nome": "Anicuns",
+   "uf": "GO",
+   "lat": -16.4642,
+   "lon": -49.9617,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "anapolis",
+   "nome": "Anápolis",
+   "uf": "GO",
+   "lat": -16.3281,
+   "lon": -48.953,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "aparecida-de-goiania",
+   "nome": "Aparecida de Goiânia",
+   "uf": "GO",
+   "lat": -16.8198,
+   "lon": -49.2469,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "aparecida-do-rio-doce",
+   "nome": "Aparecida do Rio Doce",
+   "uf": "GO",
+   "lat": -18.2941,
+   "lon": -51.1516,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "apore",
+   "nome": "Aporé",
+   "uf": "GO",
+   "lat": -18.9607,
+   "lon": -51.9232,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "aragarcas",
+   "nome": "Aragarças",
+   "uf": "GO",
+   "lat": -15.8955,
+   "lon": -52.2372,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "aragoiania",
+   "nome": "Aragoiânia",
+   "uf": "GO",
+   "lat": -16.9087,
+   "lon": -49.4476,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "araguapaz",
+   "nome": "Araguapaz",
+   "uf": "GO",
+   "lat": -15.0909,
+   "lon": -50.6315,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "aracu",
+   "nome": "Araçu",
+   "uf": "GO",
+   "lat": -16.3563,
+   "lon": -49.6804,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "arenopolis",
+   "nome": "Arenópolis",
+   "uf": "GO",
+   "lat": -16.3837,
+   "lon": -51.5563,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "aruana",
+   "nome": "Aruanã",
+   "uf": "GO",
+   "lat": -14.9166,
+   "lon": -51.075,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "aurilandia",
+   "nome": "Aurilândia",
+   "uf": "GO",
+   "lat": -16.6773,
+   "lon": -50.4641,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "avelinopolis",
+   "nome": "Avelinópolis",
+   "uf": "GO",
+   "lat": -16.4672,
+   "lon": -49.7579,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "baliza",
+   "nome": "Baliza",
+   "uf": "GO",
+   "lat": -16.1966,
+   "lon": -52.5393,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "barro-alto",
+   "nome": "Barro Alto",
+   "uf": "GO",
+   "lat": -14.9658,
+   "lon": -48.9086,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "bela-vista-de-goias",
+   "nome": "Bela Vista de Goiás",
+   "uf": "GO",
+   "lat": -16.9693,
+   "lon": -48.9513,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "bom-jardim-de-goias",
+   "nome": "Bom Jardim de Goiás",
+   "uf": "GO",
+   "lat": -16.2063,
+   "lon": -52.1728,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "bom-jesus-de-goias",
+   "nome": "Bom Jesus de Goiás",
+   "uf": "GO",
+   "lat": -18.2173,
+   "lon": -49.74,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "bonfinopolis",
+   "nome": "Bonfinópolis",
+   "uf": "GO",
+   "lat": -16.6173,
+   "lon": -48.9616,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "bonopolis",
+   "nome": "Bonópolis",
+   "uf": "GO",
+   "lat": -13.6329,
+   "lon": -49.8106,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "brazabrantes",
+   "nome": "Brazabrantes",
+   "uf": "GO",
+   "lat": -16.4281,
+   "lon": -49.3863,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "britania",
+   "nome": "Britânia",
+   "uf": "GO",
+   "lat": -15.2428,
+   "lon": -51.1602,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "buriti-alegre",
+   "nome": "Buriti Alegre",
+   "uf": "GO",
+   "lat": -18.1378,
+   "lon": -49.0404,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "buriti-de-goias",
+   "nome": "Buriti de Goiás",
+   "uf": "GO",
+   "lat": -16.1792,
+   "lon": -50.4302,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "buritinopolis",
+   "nome": "Buritinópolis",
+   "uf": "GO",
+   "lat": -14.4772,
+   "lon": -46.4076,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "cabeceiras",
+   "nome": "Cabeceiras",
+   "uf": "GO",
+   "lat": -15.7995,
+   "lon": -46.9265,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "cachoeira-alta",
+   "nome": "Cachoeira Alta",
+   "uf": "GO",
+   "lat": -18.7618,
+   "lon": -50.9432,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "cachoeira-dourada",
+   "nome": "Cachoeira Dourada",
+   "uf": "GO",
+   "lat": -18.4859,
+   "lon": -49.4766,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "cachoeira-de-goias",
+   "nome": "Cachoeira de Goiás",
+   "uf": "GO",
+   "lat": -16.6635,
+   "lon": -50.646,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "caiaponia",
+   "nome": "Caiapônia",
+   "uf": "GO",
+   "lat": -16.9539,
+   "lon": -51.8091,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "caldas-novas",
+   "nome": "Caldas Novas",
+   "uf": "GO",
+   "lat": -17.7441,
+   "lon": -48.6246,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "caldazinha",
+   "nome": "Caldazinha",
+   "uf": "GO",
+   "lat": -16.7117,
+   "lon": -49.0013,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "campestre-de-goias",
+   "nome": "Campestre de Goiás",
+   "uf": "GO",
+   "lat": -16.7624,
+   "lon": -49.695,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "campinacu",
+   "nome": "Campinaçu",
+   "uf": "GO",
+   "lat": -13.787,
+   "lon": -48.5704,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "campinorte",
+   "nome": "Campinorte",
+   "uf": "GO",
+   "lat": -14.3137,
+   "lon": -49.1511,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "campo-alegre-de-goias",
+   "nome": "Campo Alegre de Goiás",
+   "uf": "GO",
+   "lat": -17.6363,
+   "lon": -47.7768,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "campo-limpo-de-goias",
+   "nome": "Campo Limpo de Goiás",
+   "uf": "GO",
+   "lat": -16.2971,
+   "lon": -49.0895,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "campos-belos",
+   "nome": "Campos Belos",
+   "uf": "GO",
+   "lat": -13.035,
+   "lon": -46.7681,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "campos-verdes",
+   "nome": "Campos Verdes",
+   "uf": "GO",
+   "lat": -14.2442,
+   "lon": -49.6528,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "carmo-do-rio-verde",
+   "nome": "Carmo do Rio Verde",
+   "uf": "GO",
+   "lat": -15.3549,
+   "lon": -49.708,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "castelandia",
+   "nome": "Castelândia",
+   "uf": "GO",
+   "lat": -18.0921,
+   "lon": -50.203,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "catalao",
+   "nome": "Catalão",
+   "uf": "GO",
+   "lat": -18.1656,
+   "lon": -47.944,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "caturai",
+   "nome": "Caturaí",
+   "uf": "GO",
+   "lat": -16.4447,
+   "lon": -49.4936,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "cavalcante",
+   "nome": "Cavalcante",
+   "uf": "GO",
+   "lat": -13.7976,
+   "lon": -47.4566,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "cacu",
+   "nome": "Caçu",
+   "uf": "GO",
+   "lat": -18.5594,
+   "lon": -51.1328,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "ceres",
+   "nome": "Ceres",
+   "uf": "GO",
+   "lat": -15.3061,
+   "lon": -49.6,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "cezarina",
+   "nome": "Cezarina",
+   "uf": "GO",
+   "lat": -16.9718,
+   "lon": -49.7758,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "chapadao-do-ceu",
+   "nome": "Chapadão do Céu",
+   "uf": "GO",
+   "lat": -18.4073,
+   "lon": -52.549,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "cidade-ocidental",
+   "nome": "Cidade Ocidental",
+   "uf": "GO",
+   "lat": -16.0765,
+   "lon": -47.9252,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "cocalzinho-de-goias",
+   "nome": "Cocalzinho de Goiás",
+   "uf": "GO",
+   "lat": -15.7914,
+   "lon": -48.7747,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "colinas-do-sul",
+   "nome": "Colinas do Sul",
+   "uf": "GO",
+   "lat": -14.1528,
+   "lon": -48.076,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "corumbaiba",
+   "nome": "Corumbaíba",
+   "uf": "GO",
+   "lat": -18.1415,
+   "lon": -48.5626,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "corumba-de-goias",
+   "nome": "Corumbá de Goiás",
+   "uf": "GO",
+   "lat": -15.9245,
+   "lon": -48.8117,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "cristalina",
+   "nome": "Cristalina",
+   "uf": "GO",
+   "lat": -16.7676,
+   "lon": -47.6131,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "cristianopolis",
+   "nome": "Cristianópolis",
+   "uf": "GO",
+   "lat": -17.1987,
+   "lon": -48.7034,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "crixas",
+   "nome": "Crixás",
+   "uf": "GO",
+   "lat": -14.5412,
+   "lon": -49.974,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "crominia",
+   "nome": "Cromínia",
+   "uf": "GO",
+   "lat": -17.2883,
+   "lon": -49.3798,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "cumari",
+   "nome": "Cumari",
+   "uf": "GO",
+   "lat": -18.2644,
+   "lon": -48.1511,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "corrego-do-ouro",
+   "nome": "Córrego do Ouro",
+   "uf": "GO",
+   "lat": -16.2918,
+   "lon": -50.5503,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "damianopolis",
+   "nome": "Damianópolis",
+   "uf": "GO",
+   "lat": -14.5604,
+   "lon": -46.178,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "damolandia",
+   "nome": "Damolândia",
+   "uf": "GO",
+   "lat": -16.2544,
+   "lon": -49.3631,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "davinopolis",
+   "nome": "Davinópolis",
+   "uf": "GO",
+   "lat": -18.1501,
+   "lon": -47.5568,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "diorama",
+   "nome": "Diorama",
+   "uf": "GO",
+   "lat": -16.2329,
+   "lon": -51.2543,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "divinopolis-de-goias",
+   "nome": "Divinópolis de Goiás",
+   "uf": "GO",
+   "lat": -13.2853,
+   "lon": -46.3999,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "doverlandia",
+   "nome": "Doverlândia",
+   "uf": "GO",
+   "lat": -16.7188,
+   "lon": -52.3189,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "edealina",
+   "nome": "Edealina",
+   "uf": "GO",
+   "lat": -17.4239,
+   "lon": -49.6644,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "edeia",
+   "nome": "Edéia",
+   "uf": "GO",
+   "lat": -17.3406,
+   "lon": -49.9295,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "estrela-do-norte",
+   "nome": "Estrela do Norte",
+   "uf": "GO",
+   "lat": -13.8665,
+   "lon": -49.0716,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "faina",
+   "nome": "Faina",
+   "uf": "GO",
+   "lat": -15.4473,
+   "lon": -50.3622,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "fazenda-nova",
+   "nome": "Fazenda Nova",
+   "uf": "GO",
+   "lat": -16.1834,
+   "lon": -50.7781,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "firminopolis",
+   "nome": "Firminópolis",
+   "uf": "GO",
+   "lat": -16.5778,
+   "lon": -50.304,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "flores-de-goias",
+   "nome": "Flores de Goiás",
+   "uf": "GO",
+   "lat": -14.4451,
+   "lon": -47.0417,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "formosa",
+   "nome": "Formosa",
+   "uf": "GO",
+   "lat": -15.54,
+   "lon": -47.337,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "formoso",
+   "nome": "Formoso",
+   "uf": "GO",
+   "lat": -13.6499,
+   "lon": -48.8775,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "gameleira-de-goias",
+   "nome": "Gameleira de Goiás",
+   "uf": "GO",
+   "lat": -16.4854,
+   "lon": -48.6454,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "goiandira",
+   "nome": "Goiandira",
+   "uf": "GO",
+   "lat": -18.1352,
+   "lon": -48.0875,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "goianira",
+   "nome": "Goianira",
+   "uf": "GO",
+   "lat": -16.4947,
+   "lon": -49.427,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "goianapolis",
+   "nome": "Goianápolis",
+   "uf": "GO",
+   "lat": -16.5098,
+   "lon": -49.0234,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "goianesia",
+   "nome": "Goianésia",
+   "uf": "GO",
+   "lat": -15.3118,
+   "lon": -49.1162,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "goiatuba",
+   "nome": "Goiatuba",
+   "uf": "GO",
+   "lat": -18.0105,
+   "lon": -49.3658,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "goias",
+   "nome": "Goiás",
+   "uf": "GO",
+   "lat": -15.9333,
+   "lon": -50.14,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "gouvelandia",
+   "nome": "Gouvelândia",
+   "uf": "GO",
+   "lat": -18.6238,
+   "lon": -50.0805,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "guapo",
+   "nome": "Guapó",
+   "uf": "GO",
+   "lat": -16.8297,
+   "lon": -49.5345,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "guarani-de-goias",
+   "nome": "Guarani de Goiás",
+   "uf": "GO",
+   "lat": -13.9421,
+   "lon": -46.4868,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "guaraita",
+   "nome": "Guaraíta",
+   "uf": "GO",
+   "lat": -15.6121,
+   "lon": -50.0265,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "guarinos",
+   "nome": "Guarinos",
+   "uf": "GO",
+   "lat": -14.7292,
+   "lon": -49.7006,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "heitorai",
+   "nome": "Heitoraí",
+   "uf": "GO",
+   "lat": -15.719,
+   "lon": -49.8268,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "hidrolina",
+   "nome": "Hidrolina",
+   "uf": "GO",
+   "lat": -14.7261,
+   "lon": -49.4634,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "hidrolandia",
+   "nome": "Hidrolândia",
+   "uf": "GO",
+   "lat": -16.9626,
+   "lon": -49.2265,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "iaciara",
+   "nome": "Iaciara",
+   "uf": "GO",
+   "lat": -14.1011,
+   "lon": -46.6335,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "inaciolandia",
+   "nome": "Inaciolândia",
+   "uf": "GO",
+   "lat": -18.4869,
+   "lon": -49.9888,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "indiara",
+   "nome": "Indiara",
+   "uf": "GO",
+   "lat": -17.1387,
+   "lon": -49.9862,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "inhumas",
+   "nome": "Inhumas",
+   "uf": "GO",
+   "lat": -16.3611,
+   "lon": -49.5001,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "ipameri",
+   "nome": "Ipameri",
+   "uf": "GO",
+   "lat": -17.7215,
+   "lon": -48.1581,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "ipiranga-de-goias",
+   "nome": "Ipiranga de Goiás",
+   "uf": "GO",
+   "lat": -15.1689,
+   "lon": -49.6695,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "ipora",
+   "nome": "Iporá",
+   "uf": "GO",
+   "lat": -16.4398,
+   "lon": -51.118,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "israelandia",
+   "nome": "Israelândia",
+   "uf": "GO",
+   "lat": -16.3144,
+   "lon": -50.9087,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "itaberai",
+   "nome": "Itaberaí",
+   "uf": "GO",
+   "lat": -16.0206,
+   "lon": -49.806,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "itaguari",
+   "nome": "Itaguari",
+   "uf": "GO",
+   "lat": -15.918,
+   "lon": -49.6071,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "itaguaru",
+   "nome": "Itaguaru",
+   "uf": "GO",
+   "lat": -15.7565,
+   "lon": -49.6354,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "itaja",
+   "nome": "Itajá",
+   "uf": "GO",
+   "lat": -19.0673,
+   "lon": -51.5495,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "itapaci",
+   "nome": "Itapaci",
+   "uf": "GO",
+   "lat": -14.9522,
+   "lon": -49.5511,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "itapirapua",
+   "nome": "Itapirapuã",
+   "uf": "GO",
+   "lat": -15.8205,
+   "lon": -50.6094,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "itapuranga",
+   "nome": "Itapuranga",
+   "uf": "GO",
+   "lat": -15.5606,
+   "lon": -49.949,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "itaruma",
+   "nome": "Itarumã",
+   "uf": "GO",
+   "lat": -18.7646,
+   "lon": -51.3485,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "itaucu",
+   "nome": "Itauçu",
+   "uf": "GO",
+   "lat": -16.2029,
+   "lon": -49.6109,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "itumbiara",
+   "nome": "Itumbiara",
+   "uf": "GO",
+   "lat": -18.4093,
+   "lon": -49.2158,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "ivolandia",
+   "nome": "Ivolândia",
+   "uf": "GO",
+   "lat": -16.5995,
+   "lon": -50.7921,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "jandaia",
+   "nome": "Jandaia",
+   "uf": "GO",
+   "lat": -17.0481,
+   "lon": -50.1453,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "jaragua",
+   "nome": "Jaraguá",
+   "uf": "GO",
+   "lat": -15.7529,
+   "lon": -49.3344,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "jatai",
+   "nome": "Jataí",
+   "uf": "GO",
+   "lat": -17.8784,
+   "lon": -51.7204,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "jaupaci",
+   "nome": "Jaupaci",
+   "uf": "GO",
+   "lat": -16.1773,
+   "lon": -50.9508,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "jesupolis",
+   "nome": "Jesúpolis",
+   "uf": "GO",
+   "lat": -15.9484,
+   "lon": -49.3739,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "joviania",
+   "nome": "Joviânia",
+   "uf": "GO",
+   "lat": -17.802,
+   "lon": -49.6197,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "jussara",
+   "nome": "Jussara",
+   "uf": "GO",
+   "lat": -15.8659,
+   "lon": -50.8668,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "lagoa-santa",
+   "nome": "Lagoa Santa",
+   "uf": "GO",
+   "lat": -19.1832,
+   "lon": -51.3998,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "leopoldo-de-bulhoes",
+   "nome": "Leopoldo de Bulhões",
+   "uf": "GO",
+   "lat": -16.619,
+   "lon": -48.7428,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "luziania",
+   "nome": "Luziânia",
+   "uf": "GO",
+   "lat": -16.253,
+   "lon": -47.95,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "mairipotaba",
+   "nome": "Mairipotaba",
+   "uf": "GO",
+   "lat": -17.2975,
+   "lon": -49.4898,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "mambai",
+   "nome": "Mambaí",
+   "uf": "GO",
+   "lat": -14.4823,
+   "lon": -46.1165,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "mara-rosa",
+   "nome": "Mara Rosa",
+   "uf": "GO",
+   "lat": -14.0148,
+   "lon": -49.1777,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "marzagao",
+   "nome": "Marzagão",
+   "uf": "GO",
+   "lat": -17.983,
+   "lon": -48.6415,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "matrincha",
+   "nome": "Matrinchã",
+   "uf": "GO",
+   "lat": -15.4342,
+   "lon": -50.7456,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "maurilandia",
+   "nome": "Maurilândia",
+   "uf": "GO",
+   "lat": -17.9719,
+   "lon": -50.3388,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "mimoso-de-goias",
+   "nome": "Mimoso de Goiás",
+   "uf": "GO",
+   "lat": -15.0515,
+   "lon": -48.1611,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "minacu",
+   "nome": "Minaçu",
+   "uf": "GO",
+   "lat": -13.5304,
+   "lon": -48.2206,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "mineiros",
+   "nome": "Mineiros",
+   "uf": "GO",
+   "lat": -17.5654,
+   "lon": -52.5537,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "moipora",
+   "nome": "Moiporá",
+   "uf": "GO",
+   "lat": -16.5434,
+   "lon": -50.739,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "monte-alegre-de-goias",
+   "nome": "Monte Alegre de Goiás",
+   "uf": "GO",
+   "lat": -13.2552,
+   "lon": -46.8928,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "montes-claros-de-goias",
+   "nome": "Montes Claros de Goiás",
+   "uf": "GO",
+   "lat": -16.0059,
+   "lon": -51.3979,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "montividiu",
+   "nome": "Montividiu",
+   "uf": "GO",
+   "lat": -17.4439,
+   "lon": -51.1728,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "montividiu-do-norte",
+   "nome": "Montividiu do Norte",
+   "uf": "GO",
+   "lat": -13.3485,
+   "lon": -48.6853,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "morrinhos",
+   "nome": "Morrinhos",
+   "uf": "GO",
+   "lat": -17.7334,
+   "lon": -49.1059,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "morro-agudo-de-goias",
+   "nome": "Morro Agudo de Goiás",
+   "uf": "GO",
+   "lat": -15.3184,
+   "lon": -50.0553,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "mossamedes",
+   "nome": "Mossâmedes",
+   "uf": "GO",
+   "lat": -16.124,
+   "lon": -50.2136,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "mozarlandia",
+   "nome": "Mozarlândia",
+   "uf": "GO",
+   "lat": -14.7457,
+   "lon": -50.5713,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "mundo-novo",
+   "nome": "Mundo Novo",
+   "uf": "GO",
+   "lat": -13.7729,
+   "lon": -50.2814,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "mutunopolis",
+   "nome": "Mutunópolis",
+   "uf": "GO",
+   "lat": -13.7303,
+   "lon": -49.2745,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "nazario",
+   "nome": "Nazário",
+   "uf": "GO",
+   "lat": -16.5808,
+   "lon": -49.8817,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "neropolis",
+   "nome": "Nerópolis",
+   "uf": "GO",
+   "lat": -16.4047,
+   "lon": -49.2227,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "niquelandia",
+   "nome": "Niquelândia",
+   "uf": "GO",
+   "lat": -14.4662,
+   "lon": -48.4599,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "nova-america",
+   "nome": "Nova América",
+   "uf": "GO",
+   "lat": -15.0206,
+   "lon": -49.8953,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "nova-aurora",
+   "nome": "Nova Aurora",
+   "uf": "GO",
+   "lat": -18.0597,
+   "lon": -48.2552,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "nova-crixas",
+   "nome": "Nova Crixás",
+   "uf": "GO",
+   "lat": -14.0957,
+   "lon": -50.33,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "nova-gloria",
+   "nome": "Nova Glória",
+   "uf": "GO",
+   "lat": -15.145,
+   "lon": -49.5737,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "nova-iguacu-de-goias",
+   "nome": "Nova Iguaçu de Goiás",
+   "uf": "GO",
+   "lat": -14.2868,
+   "lon": -49.3872,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "nova-roma",
+   "nome": "Nova Roma",
+   "uf": "GO",
+   "lat": -13.7388,
+   "lon": -46.8734,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "nova-veneza",
+   "nome": "Nova Veneza",
+   "uf": "GO",
+   "lat": -16.3695,
+   "lon": -49.3168,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "novo-brasil",
+   "nome": "Novo Brasil",
+   "uf": "GO",
+   "lat": -16.0313,
+   "lon": -50.7113,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "novo-gama",
+   "nome": "Novo Gama",
+   "uf": "GO",
+   "lat": -16.0592,
+   "lon": -48.0417,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "novo-planalto",
+   "nome": "Novo Planalto",
+   "uf": "GO",
+   "lat": -13.2424,
+   "lon": -49.506,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "orizona",
+   "nome": "Orizona",
+   "uf": "GO",
+   "lat": -17.0334,
+   "lon": -48.2964,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "ouro-verde-de-goias",
+   "nome": "Ouro Verde de Goiás",
+   "uf": "GO",
+   "lat": -16.2181,
+   "lon": -49.1942,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "ouvidor",
+   "nome": "Ouvidor",
+   "uf": "GO",
+   "lat": -18.2277,
+   "lon": -47.8355,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "padre-bernardo",
+   "nome": "Padre Bernardo",
+   "uf": "GO",
+   "lat": -15.1605,
+   "lon": -48.2833,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "palestina-de-goias",
+   "nome": "Palestina de Goiás",
+   "uf": "GO",
+   "lat": -16.7392,
+   "lon": -51.5309,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "palmeiras-de-goias",
+   "nome": "Palmeiras de Goiás",
+   "uf": "GO",
+   "lat": -16.8044,
+   "lon": -49.924,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "palmelo",
+   "nome": "Palmelo",
+   "uf": "GO",
+   "lat": -17.3258,
+   "lon": -48.426,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "palminopolis",
+   "nome": "Palminópolis",
+   "uf": "GO",
+   "lat": -16.7924,
+   "lon": -50.1652,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "panama",
+   "nome": "Panamá",
+   "uf": "GO",
+   "lat": -18.1783,
+   "lon": -49.355,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "paranaiguara",
+   "nome": "Paranaiguara",
+   "uf": "GO",
+   "lat": -18.9141,
+   "lon": -50.6539,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "parauna",
+   "nome": "Paraúna",
+   "uf": "GO",
+   "lat": -16.9463,
+   "lon": -50.4484,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "perolandia",
+   "nome": "Perolândia",
+   "uf": "GO",
+   "lat": -17.5258,
+   "lon": -52.065,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "petrolina-de-goias",
+   "nome": "Petrolina de Goiás",
+   "uf": "GO",
+   "lat": -16.0968,
+   "lon": -49.3364,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "pilar-de-goias",
+   "nome": "Pilar de Goiás",
+   "uf": "GO",
+   "lat": -14.7608,
+   "lon": -49.5784,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "piracanjuba",
+   "nome": "Piracanjuba",
+   "uf": "GO",
+   "lat": -17.302,
+   "lon": -49.017,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "piranhas",
+   "nome": "Piranhas",
+   "uf": "GO",
+   "lat": -16.4258,
+   "lon": -51.8235,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "pirenopolis",
+   "nome": "Pirenópolis",
+   "uf": "GO",
+   "lat": -15.8507,
+   "lon": -48.9584,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "pires-do-rio",
+   "nome": "Pires do Rio",
+   "uf": "GO",
+   "lat": -17.3019,
+   "lon": -48.2768,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "planaltina",
+   "nome": "Planaltina",
+   "uf": "GO",
+   "lat": -15.452,
+   "lon": -47.6089,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "pontalina",
+   "nome": "Pontalina",
+   "uf": "GO",
+   "lat": -17.5225,
+   "lon": -49.4489,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "porangatu",
+   "nome": "Porangatu",
+   "uf": "GO",
+   "lat": -13.4391,
+   "lon": -49.1503,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "porteirao",
+   "nome": "Porteirão",
+   "uf": "GO",
+   "lat": -17.8143,
+   "lon": -50.1653,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "portelandia",
+   "nome": "Portelândia",
+   "uf": "GO",
+   "lat": -17.3554,
+   "lon": -52.6799,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "posse",
+   "nome": "Posse",
+   "uf": "GO",
+   "lat": -14.0859,
+   "lon": -46.3704,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "professor-jamil",
+   "nome": "Professor Jamil",
+   "uf": "GO",
+   "lat": -17.2497,
+   "lon": -49.244,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "quirinopolis",
+   "nome": "Quirinópolis",
+   "uf": "GO",
+   "lat": -18.4472,
+   "lon": -50.4547,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "rialma",
+   "nome": "Rialma",
+   "uf": "GO",
+   "lat": -15.3145,
+   "lon": -49.5814,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "rianapolis",
+   "nome": "Rianápolis",
+   "uf": "GO",
+   "lat": -15.4456,
+   "lon": -49.5114,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "rio-quente",
+   "nome": "Rio Quente",
+   "uf": "GO",
+   "lat": -17.774,
+   "lon": -48.7725,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "rio-verde",
+   "nome": "Rio Verde",
+   "uf": "GO",
+   "lat": -17.7923,
+   "lon": -50.9192,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "rubiataba",
+   "nome": "Rubiataba",
+   "uf": "GO",
+   "lat": -15.1617,
+   "lon": -49.8048,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "sanclerlandia",
+   "nome": "Sanclerlândia",
+   "uf": "GO",
+   "lat": -16.197,
+   "lon": -50.3124,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "santa-barbara-de-goias",
+   "nome": "Santa Bárbara de Goiás",
+   "uf": "GO",
+   "lat": -16.5714,
+   "lon": -49.6954,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "santa-cruz-de-goias",
+   "nome": "Santa Cruz de Goiás",
+   "uf": "GO",
+   "lat": -17.3155,
+   "lon": -48.4809,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "santa-fe-de-goias",
+   "nome": "Santa Fé de Goiás",
+   "uf": "GO",
+   "lat": -15.7664,
+   "lon": -51.1037,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "santa-helena-de-goias",
+   "nome": "Santa Helena de Goiás",
+   "uf": "GO",
+   "lat": -17.8115,
+   "lon": -50.5977,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "santa-isabel",
+   "nome": "Santa Isabel",
+   "uf": "GO",
+   "lat": -15.2958,
+   "lon": -49.4259,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "santa-rita-do-araguaia",
+   "nome": "Santa Rita do Araguaia",
+   "uf": "GO",
+   "lat": -17.3269,
+   "lon": -53.2012,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "santa-rita-do-novo-destino",
+   "nome": "Santa Rita do Novo Destino",
+   "uf": "GO",
+   "lat": -15.1351,
+   "lon": -49.1203,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "santa-rosa-de-goias",
+   "nome": "Santa Rosa de Goiás",
+   "uf": "GO",
+   "lat": -16.084,
+   "lon": -49.4953,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "santa-tereza-de-goias",
+   "nome": "Santa Tereza de Goiás",
+   "uf": "GO",
+   "lat": -13.7138,
+   "lon": -49.0144,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "santa-terezinha-de-goias",
+   "nome": "Santa Terezinha de Goiás",
+   "uf": "GO",
+   "lat": -14.4326,
+   "lon": -49.7091,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "santo-antonio-da-barra",
+   "nome": "Santo Antônio da Barra",
+   "uf": "GO",
+   "lat": -17.5585,
+   "lon": -50.6345,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "santo-antonio-de-goias",
+   "nome": "Santo Antônio de Goiás",
+   "uf": "GO",
+   "lat": -16.4815,
+   "lon": -49.3096,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "santo-antonio-do-descoberto",
+   "nome": "Santo Antônio do Descoberto",
+   "uf": "GO",
+   "lat": -15.9412,
+   "lon": -48.2578,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "senador-canedo",
+   "nome": "Senador Canedo",
+   "uf": "GO",
+   "lat": -16.7084,
+   "lon": -49.0914,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "serranopolis",
+   "nome": "Serranópolis",
+   "uf": "GO",
+   "lat": -18.3067,
+   "lon": -51.9586,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "silvania",
+   "nome": "Silvânia",
+   "uf": "GO",
+   "lat": -16.66,
+   "lon": -48.6083,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "simolandia",
+   "nome": "Simolândia",
+   "uf": "GO",
+   "lat": -14.4644,
+   "lon": -46.4847,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "sao-domingos",
+   "nome": "São Domingos",
+   "uf": "GO",
+   "lat": -13.621,
+   "lon": -46.7415,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "sao-francisco-de-goias",
+   "nome": "São Francisco de Goiás",
+   "uf": "GO",
+   "lat": -15.9256,
+   "lon": -49.2605,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "sao-joao-d-alianca",
+   "nome": "São João d'Aliança",
+   "uf": "GO",
+   "lat": -14.7048,
+   "lon": -47.5228,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "sao-joao-da-parauna",
+   "nome": "São João da Paraúna",
+   "uf": "GO",
+   "lat": -16.8126,
+   "lon": -50.4092,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "sao-luiz-do-norte",
+   "nome": "São Luiz do Norte",
+   "uf": "GO",
+   "lat": -14.8608,
+   "lon": -49.3285,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "sao-luis-de-montes-belos",
+   "nome": "São Luís de Montes Belos",
+   "uf": "GO",
+   "lat": -16.5211,
+   "lon": -50.3726,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "sao-miguel-do-araguaia",
+   "nome": "São Miguel do Araguaia",
+   "uf": "GO",
+   "lat": -13.2731,
+   "lon": -50.1634,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "sao-miguel-do-passa-quatro",
+   "nome": "São Miguel do Passa Quatro",
+   "uf": "GO",
+   "lat": -17.0582,
+   "lon": -48.662,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "sao-patricio",
+   "nome": "São Patrício",
+   "uf": "GO",
+   "lat": -15.35,
+   "lon": -49.818,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "sao-simao",
+   "nome": "São Simão",
+   "uf": "GO",
+   "lat": -18.996,
+   "lon": -50.547,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "sitio-d-abadia",
+   "nome": "Sítio d'Abadia",
+   "uf": "GO",
+   "lat": -14.7992,
+   "lon": -46.2506,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "taquaral-de-goias",
+   "nome": "Taquaral de Goiás",
+   "uf": "GO",
+   "lat": -16.0521,
+   "lon": -49.6039,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "teresina-de-goias",
+   "nome": "Teresina de Goiás",
+   "uf": "GO",
+   "lat": -13.7801,
+   "lon": -47.2659,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "terezopolis-de-goias",
+   "nome": "Terezópolis de Goiás",
+   "uf": "GO",
+   "lat": -16.3945,
+   "lon": -49.0797,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "trindade",
+   "nome": "Trindade",
+   "uf": "GO",
+   "lat": -16.6517,
+   "lon": -49.4927,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "trombas",
+   "nome": "Trombas",
+   "uf": "GO",
+   "lat": -13.5079,
+   "lon": -48.7417,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "tres-ranchos",
+   "nome": "Três Ranchos",
+   "uf": "GO",
+   "lat": -18.3539,
+   "lon": -47.776,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "turvelandia",
+   "nome": "Turvelândia",
+   "uf": "GO",
+   "lat": -17.8502,
+   "lon": -50.3024,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "turvania",
+   "nome": "Turvânia",
+   "uf": "GO",
+   "lat": -16.6125,
+   "lon": -50.1369,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "uirapuru",
+   "nome": "Uirapuru",
+   "uf": "GO",
+   "lat": -14.2835,
+   "lon": -49.9201,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "uruana",
+   "nome": "Uruana",
+   "uf": "GO",
+   "lat": -15.4993,
+   "lon": -49.6861,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "uruacu",
+   "nome": "Uruaçu",
+   "uf": "GO",
+   "lat": -14.5238,
+   "lon": -49.1396,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "urutai",
+   "nome": "Urutaí",
+   "uf": "GO",
+   "lat": -17.4651,
+   "lon": -48.2015,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "valparaiso-de-goias",
+   "nome": "Valparaíso de Goiás",
+   "uf": "GO",
+   "lat": -16.0651,
+   "lon": -47.9757,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "varjao",
+   "nome": "Varjão",
+   "uf": "GO",
+   "lat": -17.0471,
+   "lon": -49.6312,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "vianopolis",
+   "nome": "Vianópolis",
+   "uf": "GO",
+   "lat": -16.7405,
+   "lon": -48.5159,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "vicentinopolis",
+   "nome": "Vicentinópolis",
+   "uf": "GO",
+   "lat": -17.7322,
+   "lon": -49.8047,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "vila-boa",
+   "nome": "Vila Boa",
+   "uf": "GO",
+   "lat": -15.0387,
+   "lon": -47.052,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "vila-propicio",
+   "nome": "Vila Propício",
+   "uf": "GO",
+   "lat": -15.4542,
+   "lon": -48.8819,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "agua-fria-de-goias",
+   "nome": "Água Fria de Goiás",
+   "uf": "GO",
+   "lat": -14.9778,
+   "lon": -47.7823,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "agua-limpa",
+   "nome": "Água Limpa",
+   "uf": "GO",
+   "lat": -18.0771,
+   "lon": -48.7603,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  },
+  {
+   "slug": "aguas-lindas-de-goias",
+   "nome": "Águas Lindas de Goiás",
+   "uf": "GO",
+   "lat": -15.7617,
+   "lon": -48.2816,
+   "tz": "America/Sao_Paulo",
+   "capital": false
+  }
+ ]
+}
