@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel da Operação | Vitrine City</title>
+<meta name="robots" content="noindex,nofollow">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, Helvetica, sans-serif; background: #f6f8f3; color: #1c2a1c; font-size: 20px; line-height: 1.5; }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 20px 16px 48px; }
+  header { text-align: center; padding: 14px 0 4px; }
+  header .logo { font-size: 26px; font-weight: bold; color: #2e7d32; }
+  h1 { font-size: 27px; text-align: center; margin: 10px 0 4px; }
+  .atualizado { text-align: center; font-size: 17px; color: #555; margin-bottom: 8px; }
+  .card { background: #fff; border: 2px solid #dfe8d8; border-radius: 16px; padding: 20px 18px; margin-top: 20px; }
+  .card h2 { font-size: 23px; margin-bottom: 10px; }
+  .numero { font-size: 40px; font-weight: bold; color: #2e7d32; text-align: center; }
+  .legenda { text-align: center; font-size: 18px; color: #555; }
+  .linha { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 0; border-bottom: 1px solid #eef3e8; }
+  .linha:last-child { border-bottom: 0; }
+  .nome { font-size: 20px; font-weight: bold; }
+  .detalhe { font-size: 16px; color: #666; }
+  .chip { display: inline-block; font-size: 16px; font-weight: bold; padding: 4px 12px; border-radius: 999px; white-space: nowrap; }
+  .ok { background: #c8e6c9; color: #1b5e20; }
+  .meio { background: #fff3c4; color: #7a5c00; }
+  .ruim { background: #f5d7d7; color: #8e1414; }
+  .pausa { background: #e0e0e0; color: #333; }
+  .btn { display: block; width: 100%; font-size: 21px; font-weight: bold; padding: 16px; border: 0; border-radius: 14px; cursor: pointer; margin-top: 10px; }
+  .btn-pausar { background: #c62828; color: #fff; }
+  .btn-retomar { background: #2e7d32; color: #fff; }
+  .btn-atualizar { background: #2e7d32; color: #fff; }
+  .btn:active { opacity: .85; }
+  .aviso { font-size: 17px; color: #7a5c00; background: #fff8e1; border-radius: 10px; padding: 12px; margin-top: 12px; }
+  .erro { font-size: 18px; color: #c62828; text-align: center; margin-top: 12px; min-height: 24px; }
+  .post { padding: 10px 0; border-bottom: 1px solid #eef3e8; font-size: 18px; }
+  .post:last-child { border-bottom: 0; }
+  .post a { color: #2e7d32; font-weight: bold; text-decoration: none; }
+  .post .quando { font-size: 15px; color: #777; }
+  details { margin-top: 8px; }
+  summary { font-size: 19px; font-weight: bold; color: #2e7d32; padding: 10px 0; cursor: pointer; }
+  .destino { font-size: 17px; padding: 7px 0; border-bottom: 1px solid #f0f4ec; }
+  footer { text-align: center; font-size: 15px; color: #777; margin-top: 28px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><div class="logo">Vitrine City</div></header>
+  <h1>📊 Painel da Operação</h1>
+  <p class="atualizado" id="atualizado">Carregando…</p>
+
+  <div class="card" id="card-grupo">
+    <h2>🌱 Grupo Plantas</h2>
+    <div class="numero" id="grupo-total">…</div>
+    <p class="legenda" id="grupo-legenda">entradas reais no grupo</p>
+  </div>
+
+  <div class="card" id="card-fila">
+    <h2>📦 Distribuidor de conteúdo</h2>
+    <div class="linha"><span class="nome">Na fila agora</span><span class="chip meio" id="fila-aguardando">…</span></div>
+    <div class="linha"><span class="nome">Publicados hoje</span><span class="chip ok" id="fila-hoje">…</span></div>
+    <div class="linha"><span class="nome">Itens no estoque</span><span class="chip pausa" id="fila-itens">…</span></div>
+  </div>
+
+  <div class="card" id="card-redes">
+    <h2>🔌 Redes do distribuidor</h2>
+    <div id="redes-lista"></div>
+    <div class="aviso" id="redes-aviso" style="display:none"></div>
+    <div class="erro" id="redes-erro"></div>
+  </div>
+
+  <div class="card" id="card-conexoes">
+    <h2>🗂️ Todas as conexões</h2>
+    <p class="legenda" id="conexoes-resumo" style="text-align:left">…</p>
+    <div id="conexoes-lista"></div>
+  </div>
+
+  <div class="card" id="card-poster">
+    <h2>✈️ Telegram — últimas publicações</h2>
+    <div id="poster-lista"></div>
+  </div>
+
+  <button class="btn btn-atualizar" id="btn-atualizar" type="button">🔄 Atualizar o painel</button>
+  <div class="erro" id="erro-geral"></div>
+
+  <footer>
+    Painel interno da operação Vitrine City.<br>
+    Os botões de pausar/retomar só funcionam abrindo este painel pelo botão do bot no Telegram.<br>
+    <span id="meu-id"></span>
+  </footer>
+</div>
+
+<script>
+  var API = 'https://vitrinecity.onrender.com';
+  var tg = (window.Telegram && window.Telegram.WebApp) || null;
+  if (tg) { try { tg.ready(); tg.expand(); } catch (e) {} }
+
+  var NOMES = {
+    telegram: 'Telegram', instagram_story: 'Instagram — Stories',
+    instagram_feed: 'Instagram — Feed/Reels', facebook_story: 'Facebook — Stories',
+    facebook_post: 'Facebook — Posts', whatsapp_grupos: 'WhatsApp — Grupos',
+    whatsapp_atendimento: 'WhatsApp — Atendimento', pinterest: 'Pinterest',
+    tiktok: 'TikTok', kwai: 'Kwai', youtube: 'YouTube'
+  };
+  var NOMES_REDE = {
+    youtube: 'YouTube', facebook: 'Facebook', instagram: 'Instagram',
+    telegram: 'Telegram', tiktok: 'TikTok', whatsapp: 'WhatsApp', pinterest: 'Pinterest'
+  };
+
+  function chip(estado, pausaManual) {
+    if (pausaManual) return '<span class="chip pausa">⏸️ Pausada por você</span>';
+    if (estado === 'conectada') return '<span class="chip ok">✅ Conectada</span>';
+    if (estado === 'parcial') return '<span class="chip meio">🟡 Parcial</span>';
+    if (estado === 'suspenso') return '<span class="chip ruim">⛔ Suspensa</span>';
+    if (estado === 'so_via_pc') return '<span class="chip meio">💻 Só via PC</span>';
+    return '<span class="chip ruim">🔴 Aguardando login</span>';
+  }
+
+  function fmtData(iso) {
+    if (!iso) return '';
+    var d = new Date(iso);
+    if (isNaN(d)) return '';
+    return d.toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+  }
+
+  var comandosOk = false;
+
+  function renderRedes(dados) {
+    var lista = document.getElementById('redes-lista');
+    lista.innerHTML = '';
+    var redes = dados.redesDistribuidor || {};
+    (dados.comandos.redes || []).forEach(function (rede) {
+      var info = redes[rede] || {};
+      var pausada = !!info.pausaManual;
+      var div = document.createElement('div');
+      var detalhe = '';
+      if (info.bloqueadoAte && new Date(info.bloqueadoAte) > new Date() && !pausada) {
+        detalhe = '<div class="detalhe">⏳ Em espera até ' + fmtData(info.bloqueadoAte) + (info.motivo ? ' — ' + info.motivo : '') + '</div>';
+      }
+      div.innerHTML = '<div class="linha"><span class="nome">' + (NOMES[rede] || rede) + '</span>' +
+        chip(info.estado, pausada) + '</div>' + detalhe +
+        '<button class="btn ' + (pausada ? 'btn-retomar' : 'btn-pausar') + '" type="button" data-rede="' + rede +
+        '" data-acao="' + (pausada ? 'retomar' : 'pausar') + '">' +
+        (pausada ? '▶️ Retomar esta rede' : '⏸️ Pausar esta rede') + '</button>';
+      lista.appendChild(div);
+    });
+    lista.querySelectorAll('button[data-rede]').forEach(function (b) {
+      b.addEventListener('click', function () { comando(b.dataset.rede, b.dataset.acao, b); });
+    });
+    comandosOk = !!dados.comandos.validacaoConfigurada;
+    var aviso = document.getElementById('redes-aviso');
+    if (!comandosOk) {
+      aviso.style.display = 'block';
+      aviso.textContent = 'Os botões de pausar/retomar estão sendo ativados no servidor. A leitura do painel já funciona normalmente.';
+    } else {
+      aviso.style.display = 'none';
+    }
+  }
+
+  function comando(rede, acao, botao) {
+    var erro = document.getElementById('redes-erro');
+    erro.textContent = '';
+    if (!tg || !tg.initData) {
+      erro.textContent = 'Abra este painel pelo botão do bot no Telegram pra usar os comandos.';
+      return;
+    }
+    botao.disabled = true;
+    botao.textContent = 'Enviando…';
+    fetch(API + '/api/painel/pausar', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ rede: rede, acao: acao, initData: tg.initData })
+    }).then(function (r) { return r.json().then(function (j) { return { status: r.status, j: j }; }); })
+      .then(function (x) {
+        if (x.j && x.j.ok) { carregar(); return; }
+        if (x.status === 503) {
+          erro.textContent = 'Comando ainda não ativado no servidor. A leitura do painel segue normal.';
+        } else if (x.status === 403) {
+          erro.textContent = 'O Telegram não confirmou sua identidade. Feche e abra o painel de novo pelo bot.';
+        } else {
+          erro.textContent = 'Não consegui executar agora. Tente de novo em instantes.';
+        }
+        botao.disabled = false;
+        botao.textContent = acao === 'pausar' ? '⏸️ Pausar esta rede' : '▶️ Retomar esta rede';
+      })
+      .catch(function () {
+        erro.textContent = 'Sem conexão com o servidor agora. Tente de novo em instantes.';
+        botao.disabled = false;
+      });
+  }
+
+  function render(dados) {
+    document.getElementById('atualizado').textContent =
+      'Atualizado em ' + (fmtData(dados.geradoEm) || '—');
+    if (dados.grupoPlantas) {
+      document.getElementById('grupo-total').textContent = dados.grupoPlantas.totalReal;
+      document.getElementById('grupo-legenda').textContent =
+        'entradas reais no grupo (na página aparece ' + dados.grupoPlantas.exibido + ')' +
+        (dados.grupoPlantas.hoje != null ? ' · hoje: +' + dados.grupoPlantas.hoje : '');
+    }
+    if (dados.fila) {
+      document.getElementById('fila-aguardando').textContent = dados.fila.aguardando + ' aguardando';
+      document.getElementById('fila-hoje').textContent = dados.fila.publicadosHoje + ' hoje';
+      document.getElementById('fila-itens').textContent = dados.fila.itens + ' itens';
+    }
+    renderRedes(dados);
+    if (dados.destinos) {
+      var t = dados.destinos.totais || {};
+      document.getElementById('conexoes-resumo').textContent =
+        dados.destinos.total + ' destinos no mapa: ' + (t.conectada || 0) + ' conectadas, ' +
+        (t.parcial || 0) + ' parciais, ' + (t.so_via_pc || 0) + ' só via PC, ' +
+        (t.aguardando_login || 0) + ' aguardando login' +
+        (t.suspenso ? ', ' + t.suspenso + ' suspensa' : '') + '.';
+      var lista = document.getElementById('conexoes-lista');
+      lista.innerHTML = '';
+      Object.keys(dados.destinos.porRede || {}).forEach(function (rede) {
+        var det = document.createElement('details');
+        var itens = dados.destinos.porRede[rede].map(function (d) {
+          return '<div class="destino">' + chip(d.estado, false) + ' ' + d.nome + '</div>';
+        }).join('');
+        det.innerHTML = '<summary>' + (NOMES_REDE[rede] || rede) + ' (' + dados.destinos.porRede[rede].length + ')</summary>' + itens;
+        lista.appendChild(det);
+      });
+    }
+    var poster = document.getElementById('poster-lista');
+    poster.innerHTML = '';
+    var posts = (dados.poster && dados.poster.ultimosPosts) || [];
+    if (!posts.length) {
+      poster.innerHTML = '<p class="legenda" style="text-align:left">Nenhuma publicação recente encontrada.</p>';
+    }
+    posts.forEach(function (p) {
+      var div = document.createElement('div');
+      div.className = 'post';
+      div.innerHTML = '<span class="quando">' + fmtData(p.quando) + ' · ' + p.canal + '</span><br>' +
+        '<a href="' + p.url + '">' + p.titulo + '</a>';
+      poster.appendChild(div);
+    });
+    if (tg && tg.initDataUnsafe && tg.initDataUnsafe.user) {
+      document.getElementById('meu-id').textContent =
+        'Seu ID no Telegram: ' + tg.initDataUnsafe.user.id;
+    }
+  }
+
+  function carregar() {
+    document.getElementById('erro-geral').textContent = '';
+    fetch(API + '/api/painel/resumo')
+      .then(function (r) { return r.json(); })
+      .then(render)
+      .catch(function () {
+        document.getElementById('erro-geral').textContent =
+          'Não consegui falar com o servidor agora (ele pode estar acordando). Toque em Atualizar.';
+        document.getElementById('atualizado').textContent = 'Sem conexão no momento';
+      });
+  }
+
+  document.getElementById('btn-atualizar').addEventListener('click', carregar);
+  carregar();
+</script>
+</body>
+</html>

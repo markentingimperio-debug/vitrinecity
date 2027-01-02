@@ -1,0 +1,484 @@
+{
+ "geradoEm": "2027-01-02T08:34:05.966920-03:00",
+ "destinos": {
+  "totais": {
+   "conectada": 24,
+   "parcial": 13,
+   "aguardando_login": 3,
+   "suspenso": 1,
+   "so_via_pc": 4
+  },
+  "porRede": {
+   "facebook": [
+    {
+     "nome": "Vitrine Play",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": "Página de plantas/agrotécnica, vinculada ao @agrotecniica. Story pelo facebook_cli já é rota ativa do distribuidor."
+    },
+    {
+     "nome": "Achadinhos Agrotecnica",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": "Página da Bia, vinculada ao @achadinhos.agrotecnica. Story ativa no distribuidor."
+    },
+    {
+     "nome": "Pesca & Camping Brasil - Achadinhos e Ofertas",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": "Página da Maria (page_id interno 1569199456270133). Story ativa no distribuidor; 403 conhecido nessa Página é tratado com cooldown de 24h."
+    },
+    {
+     "nome": "Vitrine City",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": "Página do portfólio próprio 'Vitrine City' (criado 24/12/2026), vinculada ao @vitrinecityoficial."
+    },
+    {
+     "nome": "Oração",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": "Página de fé do ecossistema."
+    },
+    {
+     "nome": "Arquivo Macabro",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": "Ricardo admin; foto/capa aplicadas via Chrome do PC em 16/12/2026."
+    },
+    {
+     "nome": "Agrotecnica",
+     "estado": "parcial",
+     "rota": "conector",
+     "obs": "Página nova criada em 22/12/2026 (facebook.com/agrotecniica). Grade principal da loja (08h/12h/19h) roda nela + IG. Botão WhatsApp pendente; vínculo IG↔Página bloqueado pela Commerce Account do portfólio da Bruna Ramalho."
+    },
+    {
+     "nome": "Vitrine Play Séries",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": "Página das Novelinhas; vínculo do IG @novelinhas.interativas pendente."
+    },
+    {
+     "nome": "Histórias de Predadores",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": "Vínculo do IG @historiasdepredadores pendente."
+    },
+    {
+     "nome": "Receitinhas da Vovó Maria",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": "Página de receitas."
+    },
+    {
+     "nome": "Receitas Com Amor",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": "Página de receitas."
+    },
+    {
+     "nome": "Ricardo Cb (perfil pessoal)",
+     "estado": "parcial",
+     "rota": "conector",
+     "obs": "Perfil pessoal, não Página: não aceita agendamento direto; a grade dele (08h foto, 21h vídeo) roda por tarefas agendadas próprias."
+    }
+   ],
+   "instagram": [
+    {
+     "nome": "@agrotecniica",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": "Conta principal da loja. Story e feed/Reels pelo conector instagram/instagram_messages; limite diário 429 tratado com cooldown."
+    },
+    {
+     "nome": "@historiasdepredadores",
+     "estado": "parcial",
+     "rota": "conector",
+     "obs": "Aparece no acesso do conector e recebe a automação diária de vídeos; vínculo com a Página FB 'Histórias de Predadores' pendente (senha salva rejeitada — precisa da senha atual via cartão seguro)."
+    },
+    {
+     "nome": "@novelinhas.interativas",
+     "estado": "parcial",
+     "rota": "conector",
+     "obs": "Aparece no acesso do conector e recebe a automação diária; vínculo com a Página 'Vitrine Play Séries' pendente (precisa de senha via cartão seguro)."
+    },
+    {
+     "nome": "@vitrinecityoficial",
+     "estado": "parcial",
+     "rota": "sessao-cloud",
+     "obs": "Fora do Accounts Center do conector (agendamento pelo conector bloqueado); sessão viva no Chrome do PC do Ricardo, por onde o perfil foi organizado. Login do cofre rejeitado no navegador cloud."
+    },
+    {
+     "nome": "@achadinhos.agrotecnica",
+     "estado": "parcial",
+     "rota": "sessao-cloud",
+     "obs": "Fora do acesso do conector; postagem só pelo Chrome do PC do Ricardo até ele vincular a conta no Meta Accounts Center."
+    },
+    {
+     "nome": "@pescacomamaria",
+     "estado": "aguardando_login",
+     "rota": "aguardando-login",
+     "obs": "Sem login salvo em nenhum navegador do Ludo — foto/stories diários da Maria não saem aqui até o login ser feito."
+    },
+    {
+     "nome": "@arqu.ivomacabro666",
+     "estado": "suspenso",
+     "rota": "aguardando-login",
+     "obs": "Conta SUSPENSA (descoberto em 23/12/2026). Recuperação é ação do Ricardo."
+    }
+   ],
+   "pinterest": [
+    {
+     "nome": "@vitrinecity",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": "Feeds cadastrados e consumindo (402 Pins em 01/01); distribuição delegada aos feeds do site."
+    },
+    {
+     "nome": "@agrotecnicavendas",
+     "estado": "aguardando_login",
+     "rota": "aguardando-login",
+     "obs": "Login expirado; cartão seguro de 01/01 venceu sem uso. Cadastrar os mesmos 6 feeds quando o Ricardo entrar."
+    }
+   ],
+   "telegram": [
+    {
+     "nome": "@agrotecnicavendas",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": ""
+    },
+    {
+     "nome": "@pausapraorar",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": ""
+    },
+    {
+     "nome": "@pescacomamaria",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": ""
+    },
+    {
+     "nome": "@achadinhosagrotecnica",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": ""
+    },
+    {
+     "nome": "@receitinhasdavovomaria",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": ""
+    },
+    {
+     "nome": "@vitrinecityoficial",
+     "estado": "conectada",
+     "rota": "conector",
+     "obs": ""
+    }
+   ],
+   "tiktok": [
+    {
+     "nome": "@agrotecnica5",
+     "estado": "parcial",
+     "rota": "sessao-cloud",
+     "obs": "Logado no perfil padrão do cloud e no Chrome do Ricardo (32,7 mil seguidores em 27/12/2026). Sem executor no distribuidor; publicação segue pelas rotas atuais. Login só por QR — a senha do cofre está errada."
+    },
+    {
+     "nome": "@vitrineplay362",
+     "estado": "parcial",
+     "rota": "sessao-cloud",
+     "obs": "Perfil nomeado 'TikTok Vitrine Play Séries' (p6ed892320ce1), QR relogado e verificado em 15/12/2026. Sem executor no distribuidor."
+    },
+    {
+     "nome": "@pescacomamaria",
+     "estado": "parcial",
+     "rota": "sessao-cloud",
+     "obs": "Perfil nomeado 'TikTok Maria Pesca' (p19410629a67b), QR relogado e verificado em 15/12/2026. Sem executor no distribuidor."
+    },
+    {
+     "nome": "@macabro4150",
+     "estado": "parcial",
+     "rota": "sessao-cloud",
+     "obs": "TikTok do Arquivo Macabro, perfil nomeado próprio (p6fe921f8a931), criado e logado em 16/12/2026. Sem executor no distribuidor."
+    },
+    {
+     "nome": "@florare06",
+     "estado": "aguardando_login",
+     "rota": "aguardando-login",
+     "obs": "Perfil 'TikTok Loja florare06' (pe2ff78986eba) criado, SEM login — precisa do QR do Ricardo."
+    }
+   ],
+   "whatsapp": [
+    {
+     "nome": "Grupos administrados (promos)",
+     "estado": "conectada",
+     "rota": "sessao-web",
+     "obs": "WhatsApp Business; sessão do WhatsApp Web viva no Chrome cloud do Ludo (reconectada pelo Ricardo via QR em 30/12/2026). Promos SÓ nos 21 grupos que ele administra, 4x/dia, pelos crons próprios whatsapp-promo-1 a 4 — NÃO migrar pro distribuidor; registro de destino no mapa. Conector WhatsApp do Muse segue desconectado por decisão registrada."
+    },
+    {
+     "nome": "Atendimento 1:1 (clientes)",
+     "estado": "parcial",
+     "rota": "sessao-web",
+     "obs": "Hoje as respostas 1:1 saem pela mesma sessão do WhatsApp Web quando há atendimento. A API oficial (Cloud API) NÃO posta em grupos — só faz 1:1 — e migrar o número pra ela é decisão pendente do Ricardo."
+    },
+    {
+     "nome": "Canal AGROTECNICA | Ofertas e Dicas",
+     "estado": "conectada",
+     "rota": "sessao-web",
+     "obs": "Canal criado em 13/12/2026 (https://whatsapp.com/channel/0029VbEGLWJD38CR4YeDFz43); alimentado junto das promos dos grupos."
+    }
+   ],
+   "youtube": [
+    {
+     "nome": "@agrotecnica362",
+     "estado": "conectada",
+     "rota": "sessao-cloud",
+     "obs": "Sessão no Chrome cloud (perfil padrão) e no Chrome do PC 'Windows A'. Encadeamento concluído em 01/01."
+    },
+    {
+     "nome": "@HistoriasDePredadores",
+     "estado": "conectada",
+     "rota": "sessao-cloud",
+     "obs": "Chrome do PC 'Windows B' (perfil Agrotecnica); login também restaurado no cloud em 13/12/2026."
+    },
+    {
+     "nome": "@heloisakids",
+     "estado": "parcial",
+     "rota": "sessao-cloud",
+     "obs": "Made-for-kids: comentários e Comunidade desativados pela plataforma; upload funciona."
+    },
+    {
+     "nome": "@ESeIssoEmAnimacao",
+     "estado": "conectada",
+     "rota": "sessao-cloud",
+     "obs": "Mesma sessão do Windows B."
+    },
+    {
+     "nome": "@arquivomacabro.oficial",
+     "estado": "conectada",
+     "rota": "sessao-cloud",
+     "obs": "Canal criado e configurado em 15/12/2026; estreia da grade ainda não ocorreu."
+    },
+    {
+     "nome": "@vitrinecityoficial",
+     "estado": "parcial",
+     "rota": "sessao-cloud",
+     "obs": "Criado em 23/12/2026. Live bloqueada (telefone do Ricardo já usado em 2 verificações/ano); uploads normais."
+    },
+    {
+     "nome": "@vitrineplaymicrodramas",
+     "estado": "so_via_pc",
+     "rota": "pc-bambu",
+     "obs": "Sessão só no PC do Ricardo. Canal com aviso ativo de diretrizes da comunidade (registrado em 17/12/2026)."
+    },
+    {
+     "nome": "@pausapraorarbr",
+     "estado": "so_via_pc",
+     "rota": "pc-bambu",
+     "obs": "Sessão só no PC do Ricardo/Bambu."
+    },
+    {
+     "nome": "@pescacomamaria",
+     "estado": "so_via_pc",
+     "rota": "pc-bambu",
+     "obs": "Sessão só no PC do Ricardo/Bambu."
+    },
+    {
+     "nome": "@achadinhos.agrotecnica",
+     "estado": "so_via_pc",
+     "rota": "pc-bambu",
+     "obs": "Sessão só no PC do Ricardo/Bambu. Verificação de telefone do canal pendente (ação do Ricardo, registrada em 18/12/2026)."
+    }
+   ]
+  },
+  "total": 45
+ },
+ "redesDistribuidor": {
+  "facebook_post": {
+   "estado": "parcial",
+   "rota": "facebook_cli",
+   "obs": "Idem: publicar post de Página pelo CLI fica pra validação na v1.1.",
+   "bloqueadoAte": null,
+   "motivo": null,
+   "pausaManual": false,
+   "publicadosHoje": 0,
+   "ultimoOk": null,
+   "ultimoErro": null
+  },
+  "facebook_story": {
+   "estado": "conectada",
+   "rota": "facebook_cli",
+   "obs": "",
+   "bloqueadoAte": null,
+   "motivo": null,
+   "pausaManual": false,
+   "publicadosHoje": 0,
+   "ultimoOk": null,
+   "ultimoErro": null
+  },
+  "instagram_feed": {
+   "estado": "parcial",
+   "rota": "instagram_cli",
+   "obs": "Rota de post/Reels pelo conector existe, mas o comando exato de publicação ainda não foi validado na v1 — executor não posta, só registra.",
+   "bloqueadoAte": null,
+   "motivo": null,
+   "pausaManual": false,
+   "publicadosHoje": 0,
+   "ultimoOk": null,
+   "ultimoErro": null
+  },
+  "instagram_story": {
+   "estado": "conectada",
+   "rota": "instagram_cli",
+   "obs": "",
+   "bloqueadoAte": null,
+   "motivo": null,
+   "pausaManual": false,
+   "publicadosHoje": 0,
+   "ultimoOk": null,
+   "ultimoErro": null
+  },
+  "kwai": {
+   "estado": "aguardando_login",
+   "rota": null,
+   "obs": "Kwai Shop Florare sem login desde 31/12; loja 1 sem rota de post social. Sem tentativa.",
+   "bloqueadoAte": null,
+   "motivo": null,
+   "pausaManual": false,
+   "publicadosHoje": 0,
+   "ultimoOk": null,
+   "ultimoErro": null
+  },
+  "pinterest": {
+   "estado": "parcial",
+   "rota": "feed_site",
+   "obs": "Distribuição delegada aos feeds gerados por gerar_feeds_pinterest.py (cron 2h). Sem post direto de Pin na v1.",
+   "bloqueadoAte": null,
+   "motivo": null,
+   "pausaManual": false,
+   "publicadosHoje": 0,
+   "ultimoOk": null,
+   "ultimoErro": null
+  },
+  "telegram": {
+   "estado": "conectada",
+   "rota": "telegram_api",
+   "obs": "",
+   "bloqueadoAte": null,
+   "motivo": null,
+   "pausaManual": false,
+   "publicadosHoje": 0,
+   "ultimoOk": null,
+   "ultimoErro": null
+  },
+  "tiktok": {
+   "estado": "aguardando_login",
+   "rota": null,
+   "obs": "Sem executor no distribuidor. Contas e sessões em 'inventario.tiktok'; item entra como aguardando_login, sem tentativa.",
+   "bloqueadoAte": null,
+   "motivo": null,
+   "pausaManual": false,
+   "publicadosHoje": 0,
+   "ultimoOk": null,
+   "ultimoErro": null
+  },
+  "whatsapp_atendimento": {
+   "estado": "parcial",
+   "rota": "sessao-web",
+   "obs": "Resposta a clientes 1:1: hoje sai pela mesma sessão do WhatsApp Web quando há atendimento. A API oficial (Cloud API) NÃO posta em grupos — só faz 1:1 — e migrar o número pra ela é decisão pendente do Ricardo.",
+   "bloqueadoAte": null,
+   "motivo": null,
+   "pausaManual": false,
+   "publicadosHoje": 0,
+   "ultimoOk": null,
+   "ultimoErro": null
+  },
+  "whatsapp_grupos": {
+   "estado": "conectada",
+   "rota": "sessao-web",
+   "obs": "WhatsApp Business +55 62 9100-0853, sessão do WhatsApp Web viva no Chrome cloud do Ludo (reconectada pelo Ricardo via QR em 30/12/2026). Promos SÓ nos 21 grupos que ele administra, 4x/dia, rodando pelos crons próprios whatsapp-promo-1 a 4 — NÃO migrar pro distribuidor; aqui é só registro de destino no mapa.",
+   "bloqueadoAte": null,
+   "motivo": null,
+   "pausaManual": false,
+   "publicadosHoje": 0,
+   "ultimoOk": null,
+   "ultimoErro": null
+  },
+  "youtube": {
+   "estado": "aguardando",
+   "rota": null,
+   "obs": "Sem executor de upload no distribuidor; canais seguem pelo fluxo atual (Studio nas sessões). Inventário completo dos canais em 'inventario.youtube'.",
+   "bloqueadoAte": null,
+   "motivo": null,
+   "pausaManual": false,
+   "publicadosHoje": 0,
+   "ultimoOk": null,
+   "ultimoErro": null
+  }
+ },
+ "fila": {
+  "itens": 0,
+  "aguardando": 0,
+  "publicadosHoje": 0
+ },
+ "poster": {
+  "ultimasRodadas": [
+   {
+    "fim": "2027-01-02T11:29:43.254393+00:00",
+    "posts": 6,
+    "filaRestante": 5376
+   },
+   {
+    "fim": "2027-01-02T09:24:53.589905+00:00",
+    "posts": 6,
+    "filaRestante": 5378
+   },
+   {
+    "fim": "2027-01-02T07:24:53.802654+00:00",
+    "posts": 6,
+    "filaRestante": 5377
+   }
+  ],
+  "ultimosPosts": [
+   {
+    "quando": "2027-01-02T11:29:40.253284+00:00",
+    "canal": "@vitrinecityoficial",
+    "titulo": "WTA 500 BRISBANE | PAT RAFTER ARENA | PRIMEIRA RODADA | CazéTV no YouTube",
+    "url": "https://vitrinecity.com/perfis/cazetv/youtube-wta-500-brisbane-pat-rafter-arena-primeira-rodada.html"
+   },
+   {
+    "quando": "2027-01-02T11:27:14.557931+00:00",
+    "canal": "@achadinhosagrotecnica",
+    "titulo": "Como tirar a crosta de queimado do fundo da panela",
+    "url": "https://vitrinecity.com/casa-e-limpeza/como-tirar-a-crosta-de-queimado-do-fundo-da-panela.html"
+   },
+   {
+    "quando": "2027-01-02T11:26:50.635533+00:00",
+    "canal": "@pescacomamaria",
+    "titulo": "Pesca de Tilápia em Represa: Isca e Horário Que Costumam Funcionar",
+    "url": "https://vitrinecity.com/pesca-e-camping/pesca-de-tilapia-em-represa-isca-e-horario-que-costumam-funcionar.html"
+   },
+   {
+    "quando": "2027-01-02T11:26:26.341905+00:00",
+    "canal": "@agrotecnicavendas",
+    "titulo": "Vaso de barro racha no calor? Veja como evitar e aproveitar o vaso",
+    "url": "https://vitrinecity.com/jardinagem/vaso-de-barro-racha-no-calor-como-evitar-e-aproveitar-o-vaso.html"
+   },
+   {
+    "quando": "2027-01-02T11:26:02.137628+00:00",
+    "canal": "@receitinhasdavovomaria",
+    "titulo": "PÃO DE MEL CASEIRO SEM OVOS: MASSA NO LIQUIDIFICADOR | PARTE 1 DE 3 | Culinária em Casa no YouTube",
+    "url": "https://vitrinecity.com/perfis/culinaria-em-casa/youtube-pao-de-mel-caseiro-sem-ovos-massa-no-liquidificador-parte-1.html"
+   },
+   {
+    "quando": "2027-01-02T11:25:07.906142+00:00",
+    "canal": "@pausapraorar",
+    "titulo": "ORAÇÃO DO DIA 02 DE DEZEMBRO BISPO BRUNO LEONARDO | Bispo Bruno Leonardo no YouTube",
+    "url": "https://vitrinecity.com/perfis/bispo-bruno-leonardo/youtube-oracao-do-dia-02-de-dezembro-bispo-bruno-leonardo.html"
+   }
+  ]
+ }
+}
