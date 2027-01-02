@@ -54,6 +54,11 @@
   .thumb-video { display: block; position: relative; max-width: 640px; margin: 0 auto 18px; text-decoration: none; }
   .thumb-video img { width: 100%; border-radius: 12px; display: block; }
   .thumb-botao { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); background: #c4302b; color: #fff; font-size: 20px; font-weight: bold; padding: 13px 24px; border-radius: 999px; box-shadow: 0 2px 10px rgba(0,0,0,.4); white-space: nowrap; }
+  .lite-yt { position: relative; display: block; width: 100%; padding: 0; border: 0; background: #000; border-radius: 12px; overflow: hidden; cursor: pointer; }
+  .lite-yt img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+  .player.vert .lite-yt img { aspect-ratio: 9/16; }
+  .lite-yt .thumb-botao { bottom: auto; top: 50%; transform: translate(-50%, -50%); }
+  .link-yt { display: block; text-align: center; font-size: 16px; color: #555; margin: 2px 0 16px; }
   .a-seguir { text-align: center; font-size: 17px; color: #444; margin: -4px 0 16px; }
   .vc-barra { position: fixed; left: 50%; transform: translate(-50%, 140%); bottom: 14px; width: min(680px, calc(100% - 20px)); background: #fff; border: 2px solid #1e6b34; border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,.28); z-index: 60; transition: transform .45s ease; padding: 10px 42px 10px 12px; }
   .vc-barra.visivel { transform: translate(-50%, 0); }
@@ -74,6 +79,7 @@
   .rodape { text-align: center; font-size: 15px; color: #555; padding: 0 16px 30px; }
   .rodape a { color: #1e6b34; }
 </style>
+<link rel="stylesheet" href="/assets/vc-design.css">
 </head>
 <body>
   <div class="faixa azul"><div style="font-size:64px">⚽</div><h1>Corinthians</h1><p>Perfil nas redes sociais</p></div>
@@ -85,6 +91,7 @@
     <a class="botao botao-claro-azul" href="https://www.instagram.com/corinthians" target="_blank" rel="noopener">📷 Instagram oficial</a>
     <h2 class="titulo-secao">Posts mais recentes</h2>
     <div class="grade">
+      <a class="cartao azul" href="https://vitrinecity.com/perfis/corinthians/youtube-hora-de-conhecermos-os-atletas-que-vao-representar-o-timao-n.html"><img src="https://i.ytimg.com/vi/ktR4-uWdjX0/hqdefault.jpg" alt="Hora de conhecermos os atletas que vão representar o Timão na 57ª edição do torneio! 🏆" loading="lazy"><span class="rede">YouTube</span><div class="tit">Hora de conhecermos os atletas que vão representar o Timão na 57ª edição do torneio! 🏆</div><div class="meta">2027-01-02</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/corinthians/youtube-parabens-marcelinho-carioca-um-dos-maiores-idolos-da-histori.html"><img src="https://i.ytimg.com/vi/B_eH197B8ro/hqdefault.jpg" alt="Parabéns, Marcelinho Carioca! Um dos maiores ídolos da história do Corinthians 🖤🤍" loading="lazy"><span class="rede">YouTube</span><div class="tit">Parabéns, Marcelinho Carioca! Um dos maiores ídolos da história do Corinthians 🖤🤍</div><div class="meta">2026-12-31</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/corinthians/youtube-duda-sampaio-se-despede-do-corinthians-em-sua-primeira-passa.html"><img src="https://i.ytimg.com/vi/cPkLOBcQqvQ/hqdefault.jpg" alt="DUDA SAMPAIO SE DESPEDE DO CORINTHIANS EM SUA PRIMEIRA PASSAGEM" loading="lazy"><span class="rede">YouTube</span><div class="tit">DUDA SAMPAIO SE DESPEDE DO CORINTHIANS EM SUA PRIMEIRA PASSAGEM</div><div class="meta">2026-12-30</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/corinthians/youtube-ao-vivo-com-imagens-corinthians-x-caxias-do-sul-nbb-caixa-20.html"><img src="https://i.ytimg.com/vi/276WG-t2ePs/hqdefault.jpg" alt="JOGO COMPLETO: CORINTHIANS 80 X 68 CAXIAS DO SUL | NBB CAIXA 2026/27 | 17ª RODADA" loading="lazy"><span class="rede">YouTube</span><div class="tit">JOGO COMPLETO: CORINTHIANS 80 X 68 CAXIAS DO SUL | NBB CAIXA 2026/27 | 17ª RODADA</div><div class="meta">2026-12-30</div></a>
@@ -99,7 +106,6 @@
       <a class="cartao azul" href="https://vitrinecity.com/perfis/corinthians/youtube-domingo-com-teste-de-forca-para-os-filhosdoterrao-sub-20.html"><img src="https://i.ytimg.com/vi/WEVEExLlums/hqdefault.jpg" alt="Domingo com teste de força para os #FilhosDoTerrão Sub-20! 💪🏾" loading="lazy"><span class="rede">YouTube</span><div class="tit">Domingo com teste de força para os #FilhosDoTerrão Sub-20! 💪🏾</div><div class="meta">2026-12-28</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/corinthians/youtube-os-filhosdoterrao-sub-20-se-preparam-para-a-sua-partida-de-n.html"><img src="https://i.ytimg.com/vi/3UP-fHykAjc/hqdefault.jpg" alt="Os #FilhosDoTerrão Sub-20 se preparam para a sua partida de número 300 na história da Copinha." loading="lazy"><span class="rede">YouTube</span><div class="tit">Os #FilhosDoTerrão Sub-20 se preparam para a sua partida de número 300 na história da Copinha.</div><div class="meta">2026-12-28</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/corinthians/youtube-conteudo.html"><img src="https://i.ytimg.com/vi/XoxAhahALVo/hqdefault.jpg" alt="🔙" loading="lazy"><span class="rede">YouTube</span><div class="tit">🔙</div><div class="meta">2026-12-28</div></a>
-      <a class="cartao azul" href="https://vitrinecity.com/perfis/corinthians/youtube-jogo-completo-corinthians-87-x-100-cruzeiro-basquete-nbb-cai.html"><img src="https://i.ytimg.com/vi/ZHrlZy7Rv-M/hqdefault.jpg" alt="JOGO COMPLETO: CORINTHIANS 87 X 100 CRUZEIRO BASQUETE | NBB CAIXA 2026/27 | 14ª RODADA" loading="lazy"><span class="rede">YouTube</span><div class="tit">JOGO COMPLETO: CORINTHIANS 87 X 100 CRUZEIRO BASQUETE | NBB CAIXA 2026/27 | 14ª RODADA</div><div class="meta">2026-12-22</div></a>
     </div>
     <div class="cta azul"><h2>Você também pode ter uma página assim</h2><p>Lojas, prestadores e criadores ganham uma página completa na Vitrine City, a cidade digital das lojas.</p><a class="botao botao-azul" href="https://vitrinecity.com">🏙️ Conhecer a Vitrine City</a></div>
   </main>
