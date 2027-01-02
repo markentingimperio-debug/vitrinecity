@@ -481,6 +481,85 @@
     <div class="results-box" id="caixa-resultados" aria-live="polite" role="region" aria-label="Resultados da busca"></div>
   </section>
 
+  <!-- FAIXA DE SERVIÇOS — sistema visual vc-design (amostra aprovada 02/01/2027).
+       Dados de tempo/loteria são regenerados com a home; a cidade do visitante
+       fica guardada só no aparelho dele (localStorage vc-cidade). -->
+  <section class="block" aria-labelledby="titulo-servicos" style="margin-top:26px">
+    <h2 id="titulo-servicos" class="search-label">Serviços do dia</h2>
+    <div class="vc-citybar">
+      <label for="vc-cidade">📍 Sua cidade:</label>
+      <select id="vc-cidade" aria-label="Escolha sua cidade para ver o tempo e os serviços dela">
+        <option value="silvania" selected>Silvânia (GO)</option>
+        <option value="anapolis">Anápolis (GO)</option>
+        <option value="goiania">Goiânia (GO)</option>
+        <option value="aparecida-de-goiania">Aparecida de Goiânia (GO)</option>
+        <option value="vianopolis">Vianópolis (GO)</option>
+      </select>
+      <small>Guardamos a escolha só no seu aparelho, sem conta e sem cadastro.</small>
+    </div>
+    <div class="vc-services">
+      <a class="vc-service" id="vc-svc-tempo" href="/tempo/silvania.html">
+        <span class="vc-service-label">🌤️ Tempo agora · <span data-vc-cidade-nome>Silvânia (GO)</span></span>
+        <span class="vc-service-value"><span data-vc-tempo-agora>28°</span> · <span data-vc-tempo-desc>Nublado</span></span>
+        <span class="vc-service-sub">Hoje: <span data-vc-tempo-faixa>20° a 31°</span> · chance de chuva: <span data-vc-tempo-chuva>16%</span> — toque para a previsão completa</span>
+      </a>
+      <a class="vc-service" href="/loterias/mega-sena.html">
+        <span class="vc-service-label">🍀 Mega-Sena · Mega da Virada</span>
+        <span class="vc-loto" aria-label="Dezenas sorteadas: 05, 15, 35, 49, 54 e 59"><span>05</span><span>15</span><span>35</span><span>49</span><span>54</span><span>59</span></span>
+        <span class="vc-service-sub">Concurso 3100 (01/01): 7 ganhadores · próximo sorteio 05/01 — toque para conferir</span>
+      </a>
+      <a class="vc-service" href="/horoscopo/">
+        <span class="vc-service-label">🌟 Horóscopo de hoje</span>
+        <span class="vc-service-value">♑ Capricórnio</span>
+        <span class="vc-service-sub">Sábado, 2 de janeiro de 2027 — toque e veja o seu signo</span>
+      </a>
+      <a class="vc-service" href="/hoje/">
+        <span class="vc-service-label">💰 Quem recebe hoje</span>
+        <span class="vc-service-value">INSS e Bolsa Família</span>
+        <span class="vc-service-sub">Confira pelo final do seu benefício — toque para ver</span>
+      </a>
+      <a class="vc-service" id="vc-svc-farmacias" href="/tempo/" hidden>
+        <span class="vc-service-label">💊 Farmácias</span>
+        <span class="vc-service-value">Na sua cidade</span>
+        <span class="vc-service-sub">Endereços e telefones das farmácias — toque para ver</span>
+      </a>
+    </div>
+  </section>
+  <script>
+  (function(){
+    var DADOS = {
+      "silvania": {"nome":"Silvânia (GO)","agora":28,"codigo":3,"min":20,"max":31,"chuva":16,"farmacias":null},
+      "anapolis": {"nome":"Anápolis (GO)","agora":26,"codigo":3,"min":20,"max":31,"chuva":24,"farmacias":null},
+      "goiania": {"nome":"Goiânia (GO)","agora":28,"codigo":1,"min":23,"max":34,"chuva":33,"farmacias":null},
+      "aparecida-de-goiania": {"nome":"Aparecida de Goiânia (GO)","agora":28,"codigo":2,"min":22,"max":33,"chuva":33,"farmacias":null},
+      "vianopolis": {"nome":"Vianópolis (GO)","agora":27,"codigo":3,"min":18,"max":31,"chuva":10,"farmacias":null}
+    };
+    var DESC = {0:"Céu limpo",1:"Quase limpo",2:"Parcialmente nublado",3:"Nublado",45:"Nevoeiro",48:"Nevoeiro",51:"Garoa leve",53:"Garoa",55:"Garoa forte",61:"Chuva leve",63:"Chuva",65:"Chuva forte",80:"Pancadas leves",81:"Pancadas",82:"Pancadas fortes",95:"Tempestade",96:"Tempestade",99:"Tempestade"};
+    var sel = document.getElementById("vc-cidade");
+    if (!sel) return;
+    function aplica(slug){
+      var d = DADOS[slug]; if (!d) return;
+      var q = function(s){ return document.querySelector(s); };
+      q("[data-vc-cidade-nome]").textContent = d.nome;
+      q("[data-vc-tempo-agora]").textContent = d.agora + "°";
+      q("[data-vc-tempo-desc]").textContent = DESC[d.codigo] || "";
+      q("[data-vc-tempo-faixa]").textContent = d.min + "° a " + d.max + "°";
+      q("[data-vc-tempo-chuva]").textContent = d.chuva + "%";
+      document.getElementById("vc-svc-tempo").href = "/tempo/" + slug + ".html";
+      var farm = document.getElementById("vc-svc-farmacias");
+      if (d.farmacias) { farm.href = d.farmacias; farm.hidden = false; } else { farm.hidden = true; }
+      if (sel.value !== slug) sel.value = slug;
+    }
+    var salva = null;
+    try { salva = localStorage.getItem("vc-cidade"); } catch(e) {}
+    if (salva && DADOS[salva]) aplica(salva);
+    sel.addEventListener("change", function(){
+      aplica(sel.value);
+      try { localStorage.setItem("vc-cidade", sel.value); } catch(e) {}
+    });
+  })();
+  </script>
+
   <!-- Bloco "Hoje na Vitrine City" — gerado por gerar_hoje.py para 2027-01-02. Não editar à mão: rode o gerador. -->
 <section class="block" aria-labelledby="titulo-hoje">
   <h2 id="titulo-hoje">☀️ Hoje na Vitrine City</h2>
@@ -554,6 +633,10 @@
         <span class="cat-icon" aria-hidden="true">🌟</span>
         <div><strong>Horóscopo e signos</strong><small>Datas, características e compatibilidade de cada signo</small></div>
       </a>
+      <a class="cat-card" href="/famosos/">
+        <span class="cat-icon" aria-hidden="true">📺</span>
+        <div><strong>Novelas e famosos</strong><small>BBB, novelas, música e TV — só fato confirmado</small></div>
+      </a>
       <a class="cat-card" href="/perfis.html">
         <span class="cat-icon" aria-hidden="true">👤</span>
         <div><strong>Perfis sociais</strong><small>Criadores, lojas e canais oficiais em um só lugar</small></div>
@@ -563,6 +646,20 @@
         <div><strong>Para empresas</strong><small>Coloque sua loja ou negócio na Vitrine City</small></div>
       </a>
     </div>
+  </section>
+
+  <section class="block vc-section-head" aria-labelledby="titulo-destaque-principal">
+    <h2 id="titulo-destaque-principal">⭐ Destaque principal</h2>
+    <p class="sub">O conteúdo em destaque da Vitrine City.</p>
+    <a class="vc-feature" href="/fe/salmo-91-completo-almeida-1911-explicacao-versiculo-a-versiculo.html">
+      <span class="vc-feature-img"><img src="/img/pool/salmo-91-v102-vertical.jpg" alt="Imagem de fé do Salmo 91" width="960" height="540" loading="lazy" decoding="async"></span>
+      <span class="vc-feature-body">
+        <span class="vc-badge">Fé e devoções · Mais lido</span>
+        <h3>Salmo 91 completo e explicado, versículo a versículo</h3>
+        <p>O salmo da proteção, na íntegra e comentado em linguagem simples — para ler, rezar e guardar no coração.</p>
+        <span class="vc-btn vc-btn--primary">Ler agora</span>
+      </span>
+    </a>
   </section>
 
   <!-- TRILHOS DA HOME — colar dentro de <main> da home (index.html), após a seção "Escolha um assunto" ou onde o coordenador preferir. Usa as classes existentes da home: section.block, .sub, .cat-grid, .cat-card, .cat-icon. Gerado em 02/01/2027. -->
@@ -621,6 +718,33 @@
     </div>
   </section>
   
+  <section class="block vc-section-head" aria-labelledby="titulo-acabou-de-sair">
+    <h2 id="titulo-acabou-de-sair">🆕 Acabou de sair</h2>
+    <p class="sub">Os vídeos e páginas mais novos, publicados pelas nossas automações — o site está vivo.</p>
+    <div class="vc-rail">
+      <a class="vc-card" href="/perfis/sao-paulo-fc/youtube-o-zagueiro-patrick-chega-para-reforcar-o-tricolor.html">
+        <span class="vc-card-img"><img src="https://i.ytimg.com/vi/rISEX6IK7yQ/maxresdefault.jpg" alt="Vídeo do São Paulo FC sobre o zagueiro Patrick" width="640" height="400" loading="lazy" decoding="async"><span class="vc-badge">Vídeo novo</span></span>
+        <span class="vc-card-body"><span class="vc-card-title">O zagueiro Patrick chega para reforçar o Tricolor</span><span class="vc-card-meta">São Paulo FC no YouTube · publicado hoje</span></span>
+      </a>
+      <a class="vc-card" href="/perfis/silas-malafaia/youtube-autoridade-e-prosperidade.html">
+        <span class="vc-card-img"><img src="https://i.ytimg.com/vi/KRCiwOzwXwo/maxresdefault.jpg" alt="Vídeo do pastor Silas Malafaia: Autoridade e Prosperidade" width="640" height="400" loading="lazy" decoding="async"><span class="vc-badge">Vídeo novo</span></span>
+        <span class="vc-card-body"><span class="vc-card-title">Autoridade e Prosperidade</span><span class="vc-card-meta">Silas Malafaia no YouTube · publicado hoje</span></span>
+      </a>
+      <a class="vc-card" href="/perfis/silas-malafaia/youtube-se-voce-nao-perdoar-deus-nao-te-perdoa.html">
+        <span class="vc-card-img"><img src="https://i.ytimg.com/vi/ZTojl_njN2o/maxresdefault.jpg" alt="Vídeo do pastor Silas Malafaia sobre perdão" width="640" height="400" loading="lazy" decoding="async"><span class="vc-badge">Vídeo novo</span></span>
+        <span class="vc-card-body"><span class="vc-card-title">Se você não perdoar, Deus não te perdoa</span><span class="vc-card-meta">Silas Malafaia no YouTube · publicado hoje</span></span>
+      </a>
+      <a class="vc-card" href="/perfis/missionario-rr-soares/youtube-show-da-fe-02-01-27-9h.html">
+        <span class="vc-card-img"><img src="https://i.ytimg.com/vi/Ci1XWUUibE4/maxresdefault.jpg" alt="Vídeo Show da Fé com o Missionário RR Soares" width="640" height="400" loading="lazy" decoding="async"><span class="vc-badge">Vídeo novo</span></span>
+        <span class="vc-card-body"><span class="vc-card-title">Show da Fé — 02/01, 9h</span><span class="vc-card-meta">Missionário RR Soares no YouTube · publicado hoje</span></span>
+      </a>
+      <a class="vc-card" href="/perfis/richard-rasmussen/youtube-dr-paccola-richard-conta-por-que-seu-burro-foi-sacrificado-a.html">
+        <span class="vc-card-img"><img src="https://i.ytimg.com/vi/peY-Lfm_L7w/maxresdefault.jpg" alt="Vídeo de Richard Rasmussen com o Dr. Paccola" width="640" height="400" loading="lazy" decoding="async"><span class="vc-badge">Vídeo novo</span></span>
+        <span class="vc-card-body"><span class="vc-card-title">Richard conta por que seu burro foi sacrificado após 3 exames</span><span class="vc-card-meta">Richard Rasmussen no YouTube · publicado hoje</span></span>
+      </a>
+    </div>
+  </section>
+
   <section class="block" aria-labelledby="titulo-calendario-mes">
     <h2 id="titulo-calendario-mes">🗓️ Calendário do mês — janeiro de 2027</h2>
     <p class="sub">As datas de pagamento e vencimento que importam neste mês.</p>
@@ -677,6 +801,7 @@
     <a href="/buscar.html">Buscar</a>
     <a href="/hoje/">Hoje na Vitrine</a>
     <a href="/horoscopo/">Horóscopo</a>
+    <a href="/famosos/">Novelas e famosos</a>
     <a href="/perfis.html">Perfis Sociais</a>
     <a href="/para-empresas.html">Para empresas</a>
     <a href="/loja">Loja Oficial VitrineCity</a>
@@ -724,6 +849,7 @@
     {t:"Seção Benefícios e Direitos", d:"Guias claros sobre benefícios, INSS e direitos.", u:"/beneficios/", c:"Benefícios", k:"beneficios inss direitos aposentadoria auxilio"},
     {t:"Hoje na Vitrine City", d:"Oração do dia, santo do dia e quem recebe hoje (INSS e Bolsa Família).", u:"/hoje/", c:"Hoje", k:"hoje oracao do dia santo do dia quem recebe inss bolsa familia pagamento"},
     {t:"Seção Horóscopo e Signos", d:"Datas, características e compatibilidade dos 12 signos.", u:"/horoscopo/", c:"Horóscopo", k:"horoscopo signos zodiaco aries touro gemeos cancer leao virgem libra escorpiao sagitario capricornio aquario peixes"},
+    {t:"Seção Novelas e Famosos", d:"BBB e realities, novelas, música, TV e cinema — estreias, datas e votações.", u:"/famosos/", c:"Famosos", k:"famosos novelas bbb realities musica tv cinema celebridades artistas"},
     {t:"Seção Bem-estar", d:"Conteúdos práticos para saúde e rotina equilibrada.", u:"/bem-estar/", c:"Bem-estar", k:"bem estar saude rotina"}
   ];
 
