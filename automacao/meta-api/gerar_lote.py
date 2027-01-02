@@ -155,6 +155,32 @@ PROIBIDAS = [
     r"aprovad[oa] na hora",
 ]
 
+# negação na mesma frase/cláusula ANULA a ocorrência de promessa:
+# "sem prometer resultado garantido" e "não como fórmula mágica que
+# garante resultados" são negações legítimas, não promessas. O A/B
+# Ember × DeepSeek (02/01/2027) mostrou a regex cega reprovando páginas
+# boas só por isso (DeepSeek 3/3, Ember 1/3).
+NEGACOES = re.compile(r"\b(não|nao|sem|nunca|jamais)\b")
+DELIM_FRASE = ".!?;:\n"
+
+
+def promessa_afirmativa(texto: str, padrao: str):
+    """Trecho casado se o padrão aparece como promessa AFIRMATIVA.
+
+    Pra cada ocorrência do padrão, olha a janela desde o delimitador de
+    frase/cláusula anterior (., !, ?, ;, :) até o início da ocorrência:
+    se houver negação (não/sem/nunca/jamais) nessa janela, a ocorrência
+    é uma negação legítima e é ignorada. Negação DEPOIS da ocorrência
+    não conta. Retorna None se todas as ocorrências forem negadas.
+    """
+    for m in re.finditer(padrao, texto):
+        ini = m.start()
+        corte = max(texto.rfind(d, 0, ini) for d in DELIM_FRASE)
+        if NEGACOES.search(texto[corte + 1:ini]):
+            continue
+        return m.group(0)
+    return None
+
 
 # ------------------------------------------------------------------ utils
 def norm_text(s: str) -> str:
@@ -376,7 +402,7 @@ def qc_pagina(conteudo: dict, n_temas: int):
         problemas.append(f"página rasa: {total} palavras")
     texto_todo = json.dumps(conteudo, ensure_ascii=False).lower()
     for padrao in PROIBIDAS:
-        if re.search(padrao, texto_todo):
+        if promessa_afirmativa(texto_todo, padrao):
             problemas.append(f"promessa proibida: /{padrao}/")
     titulo = conteudo.get("titulo") or ""
     if len(titulo) < 10:
