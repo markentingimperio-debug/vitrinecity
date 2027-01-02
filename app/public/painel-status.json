@@ -1,5 +1,5 @@
 {
- "geradoEm": "2027-01-02T12:20:42.883827-03:00",
+ "geradoEm": "2027-01-02T12:50:31.741971-03:00",
  "destinos": {
   "totais": {
    "conectada": 24,
@@ -304,8 +304,8 @@
    "bloqueadoAte": null,
    "motivo": null,
    "pausaManual": false,
-   "publicadosHoje": 0,
-   "ultimoOk": null,
+   "publicadosHoje": 1,
+   "ultimoOk": "2027-01-02T12:32:45-03:00",
    "ultimoErro": null
   },
   "facebook_story": {
@@ -370,8 +370,8 @@
    "bloqueadoAte": null,
    "motivo": null,
    "pausaManual": false,
-   "publicadosHoje": 0,
-   "ultimoOk": null,
+   "publicadosHoje": 5,
+   "ultimoOk": "2027-01-02T12:32:45-03:00",
    "ultimoErro": null
   },
   "tiktok": {
@@ -420,12 +420,17 @@
   }
  },
  "fila": {
-  "itens": 0,
+  "itens": 5,
   "aguardando": 0,
-  "publicadosHoje": 0
+  "publicadosHoje": 6
  },
  "poster": {
   "ultimasRodadas": [
+   {
+    "fim": "2027-01-02T15:24:55.948151+00:00",
+    "posts": 6,
+    "filaRestante": 5743
+   },
    {
     "fim": "2027-01-02T13:24:54.061989+00:00",
     "posts": 6,
@@ -435,49 +440,44 @@
     "fim": "2027-01-02T11:29:43.254393+00:00",
     "posts": 6,
     "filaRestante": 5376
-   },
-   {
-    "fim": "2027-01-02T09:24:53.589905+00:00",
-    "posts": 6,
-    "filaRestante": 5378
    }
   ],
   "ultimosPosts": [
    {
-    "quando": "2027-01-02T13:24:51.060768+00:00",
+    "quando": "2027-01-02T15:24:52.947105+00:00",
     "canal": "@achadinhosagrotecnica",
-    "titulo": "Limpeza da coifa e do exaustor cheios de gordura: passo a passo",
-    "url": "https://vitrinecity.com/casa-e-limpeza/limpeza-da-coifa-e-do-exaustor-cheios-de-gordura.html"
+    "titulo": "Mofo atrás do guarda-roupa encostado na parede: o que fazer",
+    "url": "https://vitrinecity.com/casa-e-limpeza/mofo-atras-do-guarda-roupa-encostado-na-parede-o-que-fazer.html"
    },
    {
-    "quando": "2027-01-02T13:24:46.827099+00:00",
+    "quando": "2027-01-02T15:24:48.532751+00:00",
     "canal": "@pescacomamaria",
-    "titulo": "Pesqueiro com criança: o que combinar antes de sair de casa",
-    "url": "https://vitrinecity.com/pesca-e-camping/pesqueiro-com-crianca-o-que-combinar-antes-de-sair-de-casa.html"
+    "titulo": "Pode levar a própria isca no pesqueiro? O que perguntar antes",
+    "url": "https://vitrinecity.com/pesca-e-camping/pode-levar-a-propria-isca-no-pesqueiro-o-que-perguntar-antes.html"
    },
    {
-    "quando": "2027-01-02T13:24:42.687915+00:00",
-    "canal": "@agrotecnicavendas",
-    "titulo": "Água da máquina de lavar pode ir nas plantas do quintal?",
-    "url": "https://vitrinecity.com/jardinagem/agua-da-maquina-de-lavar-pode-ir-nas-plantas-do-quintal.html"
-   },
-   {
-    "quando": "2027-01-02T13:24:37.578807+00:00",
+    "quando": "2027-01-02T15:24:42.878968+00:00",
     "canal": "@receitinhasdavovomaria",
-    "titulo": "Caldo de Feijão com Couve e Torresmo: Cremoso e Pronto em 40 Min",
-    "url": "https://vitrinecity.com/receitas/caldo-de-feijao-com-couve-e-torresmo.html"
+    "titulo": "Criança na cozinha nas férias | Rita Lobo | Rita Lobo (Panelinha) no YouTube",
+    "url": "https://vitrinecity.com/perfis/rita-lobo/youtube-crianca-na-cozinha-nas-ferias-rita-lobo.html"
    },
    {
-    "quando": "2027-01-02T13:24:31.603911+00:00",
-    "canal": "@vitrinecityoficial",
-    "titulo": "DR. PACCOLA: RICHARD CONTA POR QUE SEU BURRO FOI SACRIFICADO APÓS 3 EXAMES! | RICHARD RECEBE #0141 | Richard Rasmussen no YouTube",
-    "url": "https://vitrinecity.com/perfis/richard-rasmussen/youtube-dr-paccola-richard-conta-por-que-seu-burro-foi-sacrificado-a.html"
-   },
-   {
-    "quando": "2027-01-02T13:24:26.633247+00:00",
+    "quando": "2027-01-02T15:24:35.683342+00:00",
     "canal": "@pausapraorar",
-    "titulo": "ORAÇÃO DA MEIA-NOITE 02 DE JANEIRO BISPO BRUNO LEONARDO | Bispo Bruno Leonardo no YouTube",
-    "url": "https://vitrinecity.com/perfis/bispo-bruno-leonardo/youtube-oracao-da-meia-noite-02-de-janeiro-bispo-bruno-leonardo.html"
+    "titulo": "O Segredo Para Recomeçar com Deus | Deive Leonardo #shorts | Deive Leonardo no YouTube",
+    "url": "https://vitrinecity.com/perfis/deive-leonardo/youtube-o-segredo-para-recomecar-com-deus-deive-leonardo-shorts.html"
+   },
+   {
+    "quando": "2027-01-02T15:24:31.210898+00:00",
+    "canal": "@agrotecnicavendas",
+    "titulo": "Como fazer compostagem doméstica sem cheiro",
+    "url": "https://vitrinecity.com/jardinagem/como-fazer-compostagem-domestica-sem-cheiro.html"
+   },
+   {
+    "quando": "2027-01-02T15:24:25.952073+00:00",
+    "canal": "@vitrinecityoficial",
+    "titulo": "Calendário do INSS 2027: tabela completa de pagamentos do ano, por final do benefício",
+    "url": "https://vitrinecity.com/beneficios/calendario-do-inss-2027.html"
    }
   ]
  }
