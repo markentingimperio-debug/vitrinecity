@@ -1,5 +1,5 @@
 {
- "geradoEm": "2027-01-02T16:20:20.546208-03:00",
+ "geradoEm": "2027-01-02T16:50:17.750680-03:00",
  "destinos": {
   "totais": {
    "conectada": 24,
@@ -427,6 +427,11 @@
  "poster": {
   "ultimasRodadas": [
    {
+    "fim": "2027-01-02T19:25:02.535393+00:00",
+    "posts": 6,
+    "filaRestante": 5790
+   },
+   {
     "fim": "2027-01-02T17:25:01.396673+00:00",
     "posts": 6,
     "filaRestante": 5774
@@ -435,49 +440,44 @@
     "fim": "2027-01-02T15:24:55.948151+00:00",
     "posts": 6,
     "filaRestante": 5743
-   },
-   {
-    "fim": "2027-01-02T13:24:54.061989+00:00",
-    "posts": 6,
-    "filaRestante": 5421
    }
   ],
   "ultimosPosts": [
    {
-    "quando": "2027-01-02T17:24:58.395407+00:00",
+    "quando": "2027-01-02T19:24:59.533026+00:00",
     "canal": "@achadinhosagrotecnica",
-    "titulo": "Bancada da cozinha organizada para quem cozinha todo dia: guia simples",
-    "url": "https://vitrinecity.com/casa-e-limpeza/organizacao-da-bancada-da-cozinha-para-quem-cozinha-todo-dia.html"
+    "titulo": "Produtos de limpeza que não devem ser misturados de jeito nenhum",
+    "url": "https://vitrinecity.com/casa-e-limpeza/produtos-de-limpeza-que-nao-devem-ser-misturados-de-jeito-nenhum.html"
    },
    {
-    "quando": "2027-01-02T17:24:52.072329+00:00",
+    "quando": "2027-01-02T19:24:55.187266+00:00",
     "canal": "@pescacomamaria",
-    "titulo": "QUE DOIDERA #pescaria #johnnyhoffmannoficial #pescaesportiva | Johnny Hoffmann no YouTube",
-    "url": "https://vitrinecity.com/perfis/johnny-hoffmann/youtube-que-doidera-pescaria-johnnyhoffmannoficial-pescaesportiva.html"
+    "titulo": "Café passado no fogareiro: passo a passo sem pressa",
+    "url": "https://vitrinecity.com/pesca-e-camping/cafe-passado-no-fogareiro-passo-a-passo-sem-pressa.html"
    },
    {
-    "quando": "2027-01-02T17:24:44.888106+00:00",
-    "canal": "@receitinhasdavovomaria",
-    "titulo": "Cupcake gelado de Nutella: a sobremesa perfeita para os dias quentes | TudoGostoso no YouTube",
-    "url": "https://vitrinecity.com/perfis/tudogostoso/youtube-cupcake-gelado-de-nutella-a-sobremesa-perfeita-para-os-dias.html"
-   },
-   {
-    "quando": "2027-01-02T17:24:36.583682+00:00",
-    "canal": "@pausapraorar",
-    "titulo": "Se você não perdoar, Deus não te perdoa | Silas Malafaia no YouTube",
-    "url": "https://vitrinecity.com/perfis/silas-malafaia/youtube-se-voce-nao-perdoar-deus-nao-te-perdoa.html"
-   },
-   {
-    "quando": "2027-01-02T17:24:31.000656+00:00",
+    "quando": "2027-01-02T19:24:51.067558+00:00",
     "canal": "@agrotecnicavendas",
-    "titulo": "Como Plantar Tomate em Vaso e Cuidar da Planta do Jeito Certo",
-    "url": "https://vitrinecity.com/jardinagem/como-plantar-tomate-em-vaso-e-cuidar-da-planta.html"
+    "titulo": "Caule da planta ficando preto de baixo para cima: causas e o que fazer",
+    "url": "https://vitrinecity.com/jardinagem/caule-da-planta-ficando-preto-de-baixo-para-cima-causas.html"
    },
    {
-    "quando": "2027-01-02T17:24:26.406670+00:00",
+    "quando": "2027-01-02T19:24:42.032837+00:00",
+    "canal": "@receitinhasdavovomaria",
+    "titulo": "MACARRÃO DE PREGUIÇOSO! 🤤🍝 TUDO EM UMA PANELA SÓ E MUITO CREMOSO! - Wilza Leonel | Cozinha da Wilza no YouTube",
+    "url": "https://vitrinecity.com/perfis/cozinha-da-wilza/youtube-macarrao-de-preguicoso-tudo-em-uma-panela-so-e-muito-cremoso.html"
+   },
+   {
+    "quando": "2027-01-02T19:24:33.394784+00:00",
+    "canal": "@pausapraorar",
+    "titulo": "A falsidade, não se sustenta na sua vida!￼ | Bispo Bruno Leonardo no YouTube",
+    "url": "https://vitrinecity.com/perfis/bispo-bruno-leonardo/youtube-a-falsidade-nao-se-sustenta-na-sua-vida.html"
+   },
+   {
+    "quando": "2027-01-02T19:24:27.370547+00:00",
     "canal": "@vitrinecityoficial",
-    "titulo": "DAS do MEI em 2027: valores por atividade, vencimento e o +R$ 1 da reforma",
-    "url": "https://vitrinecity.com/beneficios/das-do-mei-em-2027.html"
+    "titulo": "Salário mínimo 2027: R$ 1.743,00 — valor, quem recebe e quando cai",
+    "url": "https://vitrinecity.com/beneficios/salario-minimo-2027.html"
    }
   ]
  }
