@@ -476,7 +476,7 @@ def renderizar(bloco: dict, conteudo: dict, parte: int, hoje: date) -> tuple:
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(titulo)} | Vitrine City</title><meta name="description" content="{esc(descricao)}"><meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{url}"><meta property="og:type" content="article"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="{esc(titulo)} | Vitrine City"><meta property="og:description" content="{esc(descricao)}"><meta property="og:url" content="{url}">
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><style>{CSS}</style></head>
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><style>{CSS}</style><link rel="stylesheet" href="/assets/vc-design.css"></head>
 <body><header><div class="inner"><a class="brand" href="/">Vitrine <span>City</span></a><nav><a href="/loja">Lojas</a><a href="/{secao['path']}/">{esc(secao['nome'])}</a></nav></div></header>
 <main><nav class="crumbs"><a href="/">Início</a> › <a href="/{secao['path']}/">{esc(secao['nome'])}</a> › {esc(titulo)}</nav>
 <span class="kicker">{esc(secao['nome'])}</span><h1>{esc(titulo)}</h1>
@@ -488,6 +488,7 @@ def renderizar(bloco: dict, conteudo: dict, parte: int, hoje: date) -> tuple:
 <li><a href="/{secao['path']}/">Ver todos os conteúdos em {esc(secao['nome'])}</a></li>
 <li><a href="/buscar.html">Buscar outro tema na Vitrine City</a></li>
 </ul></aside>
+<div class="vc-next"><h2>Continue agora</h2><p>Escolha o próximo passo:</p><div class="vc-next-actions"><a class="vc-btn vc-btn--primary" href="/{secao['path']}/">Ver todos os conteúdos em {esc(secao['nome'])}</a><a class="vc-btn vc-btn--gold" href="/buscar.html">Buscar outro tema</a><a class="vc-btn vc-btn--whats" href="https://wa.me/5562991000853" target="_blank" rel="noopener">Falar no WhatsApp</a></div></div>
 <aside class="editorial-sources" aria-label="Fontes e revisão editorial"><strong>Fontes e revisão editorial:</strong> {esc(secao['fontes'])}</aside>
 </article>
 </main><footer><div class="inner"><p><a href="/">Vitrine City</a> · <a href="/loja">Ver lojas</a> · <a href="/{secao['path']}/">Mais de {esc(secao['nome'])}</a></p><p>© {hoje.year} Vitrine City — conteúdo informativo, sem promessas de resultado.</p></div></footer></body></html>

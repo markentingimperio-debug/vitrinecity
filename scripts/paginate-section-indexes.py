@@ -217,11 +217,21 @@ def render_index_page(sec, label, lead, feed_file, items, page, total_pages, tot
             if it["img_src"]
             else ""
         )
-        cards.append(f'<a class="rel-card" href="{escape(it["url"])}">{img_html}<b>{escape(it["title"])}</b></a>')
+        cards.append(f'<a class="rel-card vc-card" href="{escape(it["url"])}">{img_html}<b>{escape(it["title"])}</b></a>')
 
     pager = build_pager_html(sec, page, total_pages)
     crumbs_tail = f'{escape(label)}' if page == 1 else f'<a href="/{sec}/">{escape(label)}</a> › Página {page}'
 
+    _hero_imgs = SECTION_DEFAULT_IMGS.get(sec) or []
+    _hero_img = _hero_imgs[0] if _hero_imgs else ""
+    if page == 1:
+        _style = f' style="--vc-hero-img:url(\'/{_hero_img}\')"' if _hero_img else ""
+        hero_html = (f'<div class="vc-hub-hero"{_style}><div class="vc-hub-hero-in">'
+                     f'<span class="vc-badge">Seção · {escape(label)}</span>'
+                     f'<h1>{escape(h1_text)}</h1><p>{escape(lead)}</p></div></div>')
+    else:
+        hero_html = (f'<span class="kicker">Seção</span>\n<h1>{escape(h1_text)}</h1>\n'
+                     f'<p class="lead">{escape(lead)}</p>')
     return f"""<!doctype html>
 <html lang="pt-BR">
 <head>
@@ -275,14 +285,13 @@ footer .inner{{max-width:1060px;margin:auto;padding:26px 20px;text-align:center}
 footer a{{color:#ffc628;text-decoration:none;font-weight:700;margin:0 10px}}
 @media(max-width:560px){{body{{font-size:18px}}.pager-btn{{flex:1 1 44%}}}}
 </style>
+<link rel="stylesheet" href="/assets/vc-design.css">
 </head>
 <body>
 <header><div class="inner"><a class="brand" href="/">Vitrine <span>City</span></a><nav><a href="/buscar.html">Buscar</a><a href="/perfis.html">Perfis</a><a href="/para-empresas.html">Para empresas</a><a href="/loja">Lojas</a></nav></div></header>
 <main>
 <nav class="crumbs" aria-label="Caminho"><a href="/">Início</a> › {crumbs_tail}</nav>
-<span class="kicker">Seção</span>
-<h1>{escape(h1_text)}</h1>
-<p class="lead">{escape(lead)}</p>
+{hero_html}
 <p class="count-line">{escape(subtitle)}</p>
 {pager if page > 1 else ""}
 <div class="grid">
