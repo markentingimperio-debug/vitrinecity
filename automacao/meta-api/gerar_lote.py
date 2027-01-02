@@ -570,15 +570,23 @@ def main():
         lf.write(linha + "\n")
         lf.flush()
 
-    # numeração "parte N" continua a partir do que já existe no estoque
+    # numeração "parte N" continua a partir do que já existe no estoque.
+    # ATENÇÃO: a chave aqui tem que ser a MESMA do loop de geração
+    # (base_slug = slug do tópico, SEM o sufixo "-perguntas-e-respostas"
+    # que o renderizar() acrescenta ao slug). Sem tirar o sufixo, a chave
+    # nunca casa, toda rodada nova renumera do 1 e SOBRESCREVE arquivo
+    # de página já aprovada com o mesmo slug (bug pego no lote 1 de
+    # 02/01/2027: 9 linhas no manifest, só 6 arquivos em disco).
     partes = {}
     if manifest_path.exists():
         with manifest_path.open(encoding="utf-8") as fh:
             for row in csv.DictReader(fh):
                 m = re.search(r"-parte-(\d+)$", row.get("slug") or "")
                 if m:
-                    base = (row["slug"][:m.start()],)
-                    partes[base] = max(partes.get(base, 0), int(m.group(1)))
+                    base = row["slug"][:m.start()]
+                    base = re.sub(r"-perguntas-e-respostas$", "", base)
+                    partes[(base,)] = max(partes.get((base,), 0),
+                                          int(m.group(1)))
 
     hoje = date.today()
     ok = falhas = 0
