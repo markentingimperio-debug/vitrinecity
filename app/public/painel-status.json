@@ -1,5 +1,5 @@
 {
- "geradoEm": "2027-01-02T10:20:12.734453-03:00",
+ "geradoEm": "2027-01-02T10:50:12.604521-03:00",
  "destinos": {
   "totais": {
    "conectada": 24,
@@ -427,6 +427,11 @@
  "poster": {
   "ultimasRodadas": [
    {
+    "fim": "2027-01-02T13:24:54.061989+00:00",
+    "posts": 6,
+    "filaRestante": 5421
+   },
+   {
     "fim": "2027-01-02T11:29:43.254393+00:00",
     "posts": 6,
     "filaRestante": 5376
@@ -435,49 +440,44 @@
     "fim": "2027-01-02T09:24:53.589905+00:00",
     "posts": 6,
     "filaRestante": 5378
-   },
-   {
-    "fim": "2027-01-02T07:24:53.802654+00:00",
-    "posts": 6,
-    "filaRestante": 5377
    }
   ],
   "ultimosPosts": [
    {
-    "quando": "2027-01-02T11:29:40.253284+00:00",
-    "canal": "@vitrinecityoficial",
-    "titulo": "WTA 500 BRISBANE | PAT RAFTER ARENA | PRIMEIRA RODADA | CazéTV no YouTube",
-    "url": "https://vitrinecity.com/perfis/cazetv/youtube-wta-500-brisbane-pat-rafter-arena-primeira-rodada.html"
-   },
-   {
-    "quando": "2027-01-02T11:27:14.557931+00:00",
+    "quando": "2027-01-02T13:24:51.060768+00:00",
     "canal": "@achadinhosagrotecnica",
-    "titulo": "Como tirar a crosta de queimado do fundo da panela",
-    "url": "https://vitrinecity.com/casa-e-limpeza/como-tirar-a-crosta-de-queimado-do-fundo-da-panela.html"
+    "titulo": "Limpeza da coifa e do exaustor cheios de gordura: passo a passo",
+    "url": "https://vitrinecity.com/casa-e-limpeza/limpeza-da-coifa-e-do-exaustor-cheios-de-gordura.html"
    },
    {
-    "quando": "2027-01-02T11:26:50.635533+00:00",
+    "quando": "2027-01-02T13:24:46.827099+00:00",
     "canal": "@pescacomamaria",
-    "titulo": "Pesca de Tilápia em Represa: Isca e Horário Que Costumam Funcionar",
-    "url": "https://vitrinecity.com/pesca-e-camping/pesca-de-tilapia-em-represa-isca-e-horario-que-costumam-funcionar.html"
+    "titulo": "Pesqueiro com criança: o que combinar antes de sair de casa",
+    "url": "https://vitrinecity.com/pesca-e-camping/pesqueiro-com-crianca-o-que-combinar-antes-de-sair-de-casa.html"
    },
    {
-    "quando": "2027-01-02T11:26:26.341905+00:00",
+    "quando": "2027-01-02T13:24:42.687915+00:00",
     "canal": "@agrotecnicavendas",
-    "titulo": "Vaso de barro racha no calor? Veja como evitar e aproveitar o vaso",
-    "url": "https://vitrinecity.com/jardinagem/vaso-de-barro-racha-no-calor-como-evitar-e-aproveitar-o-vaso.html"
+    "titulo": "Água da máquina de lavar pode ir nas plantas do quintal?",
+    "url": "https://vitrinecity.com/jardinagem/agua-da-maquina-de-lavar-pode-ir-nas-plantas-do-quintal.html"
    },
    {
-    "quando": "2027-01-02T11:26:02.137628+00:00",
+    "quando": "2027-01-02T13:24:37.578807+00:00",
     "canal": "@receitinhasdavovomaria",
-    "titulo": "PÃO DE MEL CASEIRO SEM OVOS: MASSA NO LIQUIDIFICADOR | PARTE 1 DE 3 | Culinária em Casa no YouTube",
-    "url": "https://vitrinecity.com/perfis/culinaria-em-casa/youtube-pao-de-mel-caseiro-sem-ovos-massa-no-liquidificador-parte-1.html"
+    "titulo": "Caldo de Feijão com Couve e Torresmo: Cremoso e Pronto em 40 Min",
+    "url": "https://vitrinecity.com/receitas/caldo-de-feijao-com-couve-e-torresmo.html"
    },
    {
-    "quando": "2027-01-02T11:25:07.906142+00:00",
+    "quando": "2027-01-02T13:24:31.603911+00:00",
+    "canal": "@vitrinecityoficial",
+    "titulo": "DR. PACCOLA: RICHARD CONTA POR QUE SEU BURRO FOI SACRIFICADO APÓS 3 EXAMES! | RICHARD RECEBE #0141 | Richard Rasmussen no YouTube",
+    "url": "https://vitrinecity.com/perfis/richard-rasmussen/youtube-dr-paccola-richard-conta-por-que-seu-burro-foi-sacrificado-a.html"
+   },
+   {
+    "quando": "2027-01-02T13:24:26.633247+00:00",
     "canal": "@pausapraorar",
-    "titulo": "ORAÇÃO DO DIA 02 DE DEZEMBRO BISPO BRUNO LEONARDO | Bispo Bruno Leonardo no YouTube",
-    "url": "https://vitrinecity.com/perfis/bispo-bruno-leonardo/youtube-oracao-do-dia-02-de-dezembro-bispo-bruno-leonardo.html"
+    "titulo": "ORAÇÃO DA MEIA-NOITE 02 DE JANEIRO BISPO BRUNO LEONARDO | Bispo Bruno Leonardo no YouTube",
+    "url": "https://vitrinecity.com/perfis/bispo-bruno-leonardo/youtube-oracao-da-meia-noite-02-de-janeiro-bispo-bruno-leonardo.html"
    }
   ]
  }
