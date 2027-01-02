@@ -1,0 +1,4 @@
+# Estoque gerado nunca entra no git (fica fora do repo, na pasta de trabalho).
+estoque-meta/
+*.log
+__pycache__/
