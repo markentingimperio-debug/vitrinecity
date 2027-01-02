@@ -5,6 +5,7 @@ import {setupCityMembership} from './city-membership.js';
 import {setupCampaignPreferences} from './campaign-preferences.js';
 import {setupGrupoPlantasContador} from './grupo-plantas-contador.js';
 import {setupPaginaSobDemanda} from './pagina-sob-demanda.js';
+import {setupGaleriaVendas} from './galeria-vendas.js';
 import { integrationObserver, openRouterOperation } from './integration-health.js';
 import {videoReceipt,videoPollingUrl,videoPollState,videoFailureMessage,videoRetryableFailure,videoProjectUnchanged,downloadVideo} from './video-provider-receipts.js';
 import express from 'express';
@@ -2666,6 +2667,7 @@ setupCityMembership(app,{db,currentUser,requireUser,sameOriginOnly,isAdministrat
 const campaignPreferences=setupCampaignPreferences(app,{db,requireUser,sameOriginOnly,recordConsent});
 setupGrupoPlantasContador(app,{db,requireAdmin});
 setupPaginaSobDemanda(app,{db,requireAdmin,publicDir:path.join(dir,'public')});
+setupGaleriaVendas(app,{db,requireAdmin,publicDir:path.join(dir,'public')});
 const adminAnalytics = setupAdminAnalytics({ app, db, requireAdmin, publicDir: path.join(dir, 'public') });
 setupReviewImporter({ app, db, requireAdmin, sameOriginOnly, publicDir: path.join(dir, 'public') });
 const cryptoObservability = createCryptoObservability(db);
