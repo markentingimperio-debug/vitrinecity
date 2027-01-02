@@ -1,5 +1,5 @@
 {
- "geradoEm": "2027-01-02T14:20:18.827448-03:00",
+ "geradoEm": "2027-01-02T14:50:18.701056-03:00",
  "destinos": {
   "totais": {
    "conectada": 24,
@@ -427,6 +427,11 @@
  "poster": {
   "ultimasRodadas": [
    {
+    "fim": "2027-01-02T17:25:01.396673+00:00",
+    "posts": 6,
+    "filaRestante": 5774
+   },
+   {
     "fim": "2027-01-02T15:24:55.948151+00:00",
     "posts": 6,
     "filaRestante": 5743
@@ -435,49 +440,44 @@
     "fim": "2027-01-02T13:24:54.061989+00:00",
     "posts": 6,
     "filaRestante": 5421
-   },
-   {
-    "fim": "2027-01-02T11:29:43.254393+00:00",
-    "posts": 6,
-    "filaRestante": 5376
    }
   ],
   "ultimosPosts": [
    {
-    "quando": "2027-01-02T15:24:52.947105+00:00",
+    "quando": "2027-01-02T17:24:58.395407+00:00",
     "canal": "@achadinhosagrotecnica",
-    "titulo": "Mofo atrás do guarda-roupa encostado na parede: o que fazer",
-    "url": "https://vitrinecity.com/casa-e-limpeza/mofo-atras-do-guarda-roupa-encostado-na-parede-o-que-fazer.html"
+    "titulo": "Bancada da cozinha organizada para quem cozinha todo dia: guia simples",
+    "url": "https://vitrinecity.com/casa-e-limpeza/organizacao-da-bancada-da-cozinha-para-quem-cozinha-todo-dia.html"
    },
    {
-    "quando": "2027-01-02T15:24:48.532751+00:00",
+    "quando": "2027-01-02T17:24:52.072329+00:00",
     "canal": "@pescacomamaria",
-    "titulo": "Pode levar a própria isca no pesqueiro? O que perguntar antes",
-    "url": "https://vitrinecity.com/pesca-e-camping/pode-levar-a-propria-isca-no-pesqueiro-o-que-perguntar-antes.html"
+    "titulo": "QUE DOIDERA #pescaria #johnnyhoffmannoficial #pescaesportiva | Johnny Hoffmann no YouTube",
+    "url": "https://vitrinecity.com/perfis/johnny-hoffmann/youtube-que-doidera-pescaria-johnnyhoffmannoficial-pescaesportiva.html"
    },
    {
-    "quando": "2027-01-02T15:24:42.878968+00:00",
+    "quando": "2027-01-02T17:24:44.888106+00:00",
     "canal": "@receitinhasdavovomaria",
-    "titulo": "Criança na cozinha nas férias | Rita Lobo | Rita Lobo (Panelinha) no YouTube",
-    "url": "https://vitrinecity.com/perfis/rita-lobo/youtube-crianca-na-cozinha-nas-ferias-rita-lobo.html"
+    "titulo": "Cupcake gelado de Nutella: a sobremesa perfeita para os dias quentes | TudoGostoso no YouTube",
+    "url": "https://vitrinecity.com/perfis/tudogostoso/youtube-cupcake-gelado-de-nutella-a-sobremesa-perfeita-para-os-dias.html"
    },
    {
-    "quando": "2027-01-02T15:24:35.683342+00:00",
+    "quando": "2027-01-02T17:24:36.583682+00:00",
     "canal": "@pausapraorar",
-    "titulo": "O Segredo Para Recomeçar com Deus | Deive Leonardo #shorts | Deive Leonardo no YouTube",
-    "url": "https://vitrinecity.com/perfis/deive-leonardo/youtube-o-segredo-para-recomecar-com-deus-deive-leonardo-shorts.html"
+    "titulo": "Se você não perdoar, Deus não te perdoa | Silas Malafaia no YouTube",
+    "url": "https://vitrinecity.com/perfis/silas-malafaia/youtube-se-voce-nao-perdoar-deus-nao-te-perdoa.html"
    },
    {
-    "quando": "2027-01-02T15:24:31.210898+00:00",
+    "quando": "2027-01-02T17:24:31.000656+00:00",
     "canal": "@agrotecnicavendas",
-    "titulo": "Como fazer compostagem doméstica sem cheiro",
-    "url": "https://vitrinecity.com/jardinagem/como-fazer-compostagem-domestica-sem-cheiro.html"
+    "titulo": "Como Plantar Tomate em Vaso e Cuidar da Planta do Jeito Certo",
+    "url": "https://vitrinecity.com/jardinagem/como-plantar-tomate-em-vaso-e-cuidar-da-planta.html"
    },
    {
-    "quando": "2027-01-02T15:24:25.952073+00:00",
+    "quando": "2027-01-02T17:24:26.406670+00:00",
     "canal": "@vitrinecityoficial",
-    "titulo": "Calendário do INSS 2027: tabela completa de pagamentos do ano, por final do benefício",
-    "url": "https://vitrinecity.com/beneficios/calendario-do-inss-2027.html"
+    "titulo": "DAS do MEI em 2027: valores por atividade, vencimento e o +R$ 1 da reforma",
+    "url": "https://vitrinecity.com/beneficios/das-do-mei-em-2027.html"
    }
   ]
  }
