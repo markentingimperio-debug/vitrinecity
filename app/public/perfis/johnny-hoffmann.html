@@ -54,6 +54,11 @@
   .thumb-video { display: block; position: relative; max-width: 640px; margin: 0 auto 18px; text-decoration: none; }
   .thumb-video img { width: 100%; border-radius: 12px; display: block; }
   .thumb-botao { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); background: #c4302b; color: #fff; font-size: 20px; font-weight: bold; padding: 13px 24px; border-radius: 999px; box-shadow: 0 2px 10px rgba(0,0,0,.4); white-space: nowrap; }
+  .lite-yt { position: relative; display: block; width: 100%; padding: 0; border: 0; background: #000; border-radius: 12px; overflow: hidden; cursor: pointer; }
+  .lite-yt img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+  .player.vert .lite-yt img { aspect-ratio: 9/16; }
+  .lite-yt .thumb-botao { bottom: auto; top: 50%; transform: translate(-50%, -50%); }
+  .link-yt { display: block; text-align: center; font-size: 16px; color: #555; margin: 2px 0 16px; }
   .a-seguir { text-align: center; font-size: 17px; color: #444; margin: -4px 0 16px; }
   .vc-barra { position: fixed; left: 50%; transform: translate(-50%, 140%); bottom: 14px; width: min(680px, calc(100% - 20px)); background: #fff; border: 2px solid #1e6b34; border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,.28); z-index: 60; transition: transform .45s ease; padding: 10px 42px 10px 12px; }
   .vc-barra.visivel { transform: translate(-50%, 0); }
@@ -74,6 +79,7 @@
   .rodape { text-align: center; font-size: 15px; color: #555; padding: 0 16px 30px; }
   .rodape a { color: #1e6b34; }
 </style>
+<link rel="stylesheet" href="/assets/vc-design.css">
 </head>
 <body>
   <div class="faixa azul"><div style="font-size:64px">🎣</div><h1>Johnny Hoffmann</h1><p>Perfil nas redes sociais</p></div>
@@ -84,6 +90,7 @@
     <a class="botao botao-loja" style="background:#c4302b" href="https://www.youtube.com/@johnnyhoffmann" target="_blank" rel="noopener">▶️ YouTube oficial</a>
     <h2 class="titulo-secao">Posts mais recentes</h2>
     <div class="grade">
+      <a class="cartao azul" href="https://vitrinecity.com/perfis/johnny-hoffmann/youtube-que-doidera-pescaria-johnnyhoffmannoficial-pescaesportiva.html"><img src="https://i.ytimg.com/vi/YRmQKocPLgw/hqdefault.jpg" alt="QUE DOIDERA #pescaria #johnnyhoffmannoficial #pescaesportiva" loading="lazy"><span class="rede">YouTube</span><div class="tit">QUE DOIDERA #pescaria #johnnyhoffmannoficial #pescaesportiva</div><div class="meta">2027-01-02</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/johnny-hoffmann/youtube-ela-bateu-sem-aviso-e-puxou-quase-100-metros-de-linha.html"><img src="https://i.ytimg.com/vi/MIiKyAQeOyk/hqdefault.jpg" alt="ELA BATEU SEM AVISO E PUXOU QUASE 100 METROS DE LINHA" loading="lazy"><span class="rede">YouTube</span><div class="tit">ELA BATEU SEM AVISO E PUXOU QUASE 100 METROS DE LINHA</div><div class="meta">2026-12-31</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/johnny-hoffmann/youtube-que-peixe-e-esse-na-telescopica-pescaria-johnnyhoffmannofici.html"><img src="https://i.ytimg.com/vi/CeJwCtfkJyw/hqdefault.jpg" alt="QUE PEIXE É ESSE??Na telescópica!! 🎣🔥#ᴛʙᴛ #pescaria #johnnyhoffmannoficial #pescaesportiva" loading="lazy"><span class="rede">YouTube</span><div class="tit">QUE PEIXE É ESSE??Na telescópica!! 🎣🔥#ᴛʙᴛ #pescaria #johnnyhoffmannoficial #pescaesportiva</div><div class="meta">2026-12-31</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/johnny-hoffmann/youtube-o-jundia-que-se-comporta-como-pirarara-pescaria-johnnyhoffma.html"><img src="https://i.ytimg.com/vi/tr928idXYWA/hqdefault.jpg" alt="O JUNDIÁ QUE SE COMPORTA COMO PIRARARA!! #pescaria #johnnyhoffmannoficial #pescaesportiva" loading="lazy"><span class="rede">YouTube</span><div class="tit">O JUNDIÁ QUE SE COMPORTA COMO PIRARARA!! #pescaria #johnnyhoffmannoficial #pescaesportiva</div><div class="meta">2026-12-30</div></a>
@@ -98,7 +105,6 @@
       <a class="cartao azul" href="https://vitrinecity.com/perfis/johnny-hoffmann/youtube-varas-venator-gs-marine-johnnyhoffmannoficial-pescaria-fishi.html"><img src="https://i.ytimg.com/vi/cStgedsWGNU/hqdefault.jpg" alt="🎣 VARAS VENATOR GS – MARINE #johnnyhoffmannoficial #pescaria #fishing" loading="lazy"><span class="rede">YouTube</span><div class="tit">🎣 VARAS VENATOR GS – MARINE #johnnyhoffmannoficial #pescaria #fishing</div><div class="meta">2026-12-23</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/johnny-hoffmann/youtube-pescando-no-pantanal-argentino-johnnyhoffmannoficial-pescari.html"><img src="https://i.ytimg.com/vi/gcpV7PzXeFQ/hqdefault.jpg" alt="PESCANDO NO PANTANAL ARGENTINO #johnnyhoffmannoficial #pescaria" loading="lazy"><span class="rede">YouTube</span><div class="tit">PESCANDO NO PANTANAL ARGENTINO #johnnyhoffmannoficial #pescaria</div><div class="meta">2026-12-22</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/johnny-hoffmann/youtube-a-linha-raspou-na-pedra-e-quase-perdi-o-maior-peixe-do-dia.html"><img src="https://i.ytimg.com/vi/TYjXUOxcQxw/hqdefault.jpg" alt="A LINHA RASPOU NA PEDRA E QUASE PERDI O MAIOR PEIXE DO DIA" loading="lazy"><span class="rede">YouTube</span><div class="tit">A LINHA RASPOU NA PEDRA E QUASE PERDI O MAIOR PEIXE DO DIA</div><div class="meta">2026-12-21</div></a>
-      <a class="cartao azul" href="https://vitrinecity.com/perfis/johnny-hoffmann/youtube-um-churrasquinho-pra-comecar-a-semana-pescaria-comida-johnny.html"><img src="https://i.ytimg.com/vi/4I0IifLI1do/hqdefault.jpg" alt="UM CHURRASQUINHO PRA COMEÇAR A SEMANA! #pescaria #comida #johnnyhoffmannoficial" loading="lazy"><span class="rede">YouTube</span><div class="tit">UM CHURRASQUINHO PRA COMEÇAR A SEMANA! #pescaria #comida #johnnyhoffmannoficial</div><div class="meta">2026-12-21</div></a>
     </div>
     <div class="cta azul"><h2>Você também pode ter uma página assim</h2><p>Lojas, prestadores e criadores ganham uma página completa na Vitrine City, a cidade digital das lojas.</p><a class="botao botao-azul" href="https://vitrinecity.com">🏙️ Conhecer a Vitrine City</a></div>
   </main>

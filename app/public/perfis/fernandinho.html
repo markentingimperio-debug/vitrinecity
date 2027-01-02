@@ -54,6 +54,11 @@
   .thumb-video { display: block; position: relative; max-width: 640px; margin: 0 auto 18px; text-decoration: none; }
   .thumb-video img { width: 100%; border-radius: 12px; display: block; }
   .thumb-botao { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); background: #c4302b; color: #fff; font-size: 20px; font-weight: bold; padding: 13px 24px; border-radius: 999px; box-shadow: 0 2px 10px rgba(0,0,0,.4); white-space: nowrap; }
+  .lite-yt { position: relative; display: block; width: 100%; padding: 0; border: 0; background: #000; border-radius: 12px; overflow: hidden; cursor: pointer; }
+  .lite-yt img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+  .player.vert .lite-yt img { aspect-ratio: 9/16; }
+  .lite-yt .thumb-botao { bottom: auto; top: 50%; transform: translate(-50%, -50%); }
+  .link-yt { display: block; text-align: center; font-size: 16px; color: #555; margin: 2px 0 16px; }
   .a-seguir { text-align: center; font-size: 17px; color: #444; margin: -4px 0 16px; }
   .vc-barra { position: fixed; left: 50%; transform: translate(-50%, 140%); bottom: 14px; width: min(680px, calc(100% - 20px)); background: #fff; border: 2px solid #1e6b34; border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,.28); z-index: 60; transition: transform .45s ease; padding: 10px 42px 10px 12px; }
   .vc-barra.visivel { transform: translate(-50%, 0); }
@@ -74,6 +79,7 @@
   .rodape { text-align: center; font-size: 15px; color: #555; padding: 0 16px 30px; }
   .rodape a { color: #1e6b34; }
 </style>
+<link rel="stylesheet" href="/assets/vc-design.css">
 </head>
 <body>
   <div class="faixa azul"><div style="font-size:64px">✝️</div><h1>Fernandinho</h1><p>Perfil nas redes sociais</p></div>
@@ -84,6 +90,7 @@
     <a class="botao botao-loja" style="background:#c4302b" href="https://www.youtube.com/@fernandinho" target="_blank" rel="noopener">▶️ YouTube oficial</a>
     <h2 class="titulo-secao">Posts mais recentes</h2>
     <div class="grade">
+      <a class="cartao azul" href="https://vitrinecity.com/perfis/fernandinho/youtube-santo-santo-santo-fernandinho-catedral-2.html"><img src="https://i.ytimg.com/vi/MO6rpGJHyC4/hqdefault.jpg" alt="SANTO, SANTO, SANTO! | Fernandinho (Catedral 2)" loading="lazy"><span class="rede">YouTube</span><div class="tit">SANTO, SANTO, SANTO! | Fernandinho (Catedral 2)</div><div class="meta">2027-01-02</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/fernandinho/youtube-na-comunhao-fernandinho-e-paula-santos.html"><img src="https://i.ytimg.com/vi/C0s3Mc-fWyc/hqdefault.jpg" alt="NA COMUNHÃO | Fernandinho e Paula Santos" loading="lazy"><span class="rede">YouTube</span><div class="tit">NA COMUNHÃO | Fernandinho e Paula Santos</div><div class="meta">2027-01-01</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/fernandinho/youtube-sossegai-fernandinho-catedral-2.html"><img src="https://i.ytimg.com/vi/ecBVsXqM-Gw/hqdefault.jpg" alt="SOSSEGAI | Fernandinho (Catedral 2)" loading="lazy"><span class="rede">YouTube</span><div class="tit">SOSSEGAI | Fernandinho (Catedral 2)</div><div class="meta">2026-12-31</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/fernandinho/youtube-sossegai-fernandinho-catedral-2.html"><img src="https://i.ytimg.com/vi/ngqYYJq4jjQ/hqdefault.jpg" alt="SOSSEGAI | Fernandinho (Catedral 2)" loading="lazy"><span class="rede">YouTube</span><div class="tit">SOSSEGAI | Fernandinho (Catedral 2)</div><div class="meta">2026-12-18</div></a>
@@ -98,7 +105,6 @@
       <a class="cartao azul" href="https://vitrinecity.com/perfis/fernandinho/youtube-fernandinho-e-pr-hernandes-dias-lopes-a-reforma.html"><img src="https://i.ytimg.com/vi/uf0Lhsb1U4Q/hqdefault.jpg" alt="Fernandinho e Pr. Hernandes Dias Lopes | A Reforma" loading="lazy"><span class="rede">YouTube</span><div class="tit">Fernandinho e Pr. Hernandes Dias Lopes | A Reforma</div><div class="meta">2026-11-09</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/fernandinho/youtube-louvor-adoracao-com-fernandinho-vol-3.html"><img src="https://i.ytimg.com/vi/4uAU-7L-bRc/hqdefault.jpg" alt="Louvor &amp; Adoração com Fernandinho - VOL. 3" loading="lazy"><span class="rede">YouTube</span><div class="tit">Louvor &amp; Adoração com Fernandinho - VOL. 3</div><div class="meta">2026-11-05</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/fernandinho/youtube-fernandinho-coletanea-de-adoracao.html"><img src="https://i.ytimg.com/vi/vjI9MUTlHfE/hqdefault.jpg" alt="Fernandinho | Coletânea de Adoração" loading="lazy"><span class="rede">YouTube</span><div class="tit">Fernandinho | Coletânea de Adoração</div><div class="meta">2026-11-04</div></a>
-      <a class="cartao azul" href="https://vitrinecity.com/perfis/fernandinho/youtube-grandes-sucessos-do-fernandinho.html"><img src="https://i.ytimg.com/vi/3Zk2xYsA0DY/hqdefault.jpg" alt="Grandes Sucessos do Fernandinho" loading="lazy"><span class="rede">YouTube</span><div class="tit">Grandes Sucessos do Fernandinho</div><div class="meta">2026-11-03</div></a>
     </div>
     <div class="cta azul"><h2>Você também pode ter uma página assim</h2><p>Lojas, prestadores e criadores ganham uma página completa na Vitrine City, a cidade digital das lojas.</p><a class="botao botao-azul" href="https://vitrinecity.com">🏙️ Conhecer a Vitrine City</a></div>
   </main>

@@ -54,6 +54,11 @@
   .thumb-video { display: block; position: relative; max-width: 640px; margin: 0 auto 18px; text-decoration: none; }
   .thumb-video img { width: 100%; border-radius: 12px; display: block; }
   .thumb-botao { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); background: #c4302b; color: #fff; font-size: 20px; font-weight: bold; padding: 13px 24px; border-radius: 999px; box-shadow: 0 2px 10px rgba(0,0,0,.4); white-space: nowrap; }
+  .lite-yt { position: relative; display: block; width: 100%; padding: 0; border: 0; background: #000; border-radius: 12px; overflow: hidden; cursor: pointer; }
+  .lite-yt img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+  .player.vert .lite-yt img { aspect-ratio: 9/16; }
+  .lite-yt .thumb-botao { bottom: auto; top: 50%; transform: translate(-50%, -50%); }
+  .link-yt { display: block; text-align: center; font-size: 16px; color: #555; margin: 2px 0 16px; }
   .a-seguir { text-align: center; font-size: 17px; color: #444; margin: -4px 0 16px; }
   .vc-barra { position: fixed; left: 50%; transform: translate(-50%, 140%); bottom: 14px; width: min(680px, calc(100% - 20px)); background: #fff; border: 2px solid #1e6b34; border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,.28); z-index: 60; transition: transform .45s ease; padding: 10px 42px 10px 12px; }
   .vc-barra.visivel { transform: translate(-50%, 0); }
@@ -74,6 +79,7 @@
   .rodape { text-align: center; font-size: 15px; color: #555; padding: 0 16px 30px; }
   .rodape a { color: #1e6b34; }
 </style>
+<link rel="stylesheet" href="/assets/vc-design.css">
 </head>
 <body>
   <div class="faixa azul"><div style="font-size:64px">🍳</div><h1>Cozinha da Wilza</h1><p>Perfil nas redes sociais</p></div>
@@ -85,6 +91,7 @@
     <a class="botao botao-claro-azul" href="https://www.instagram.com/cozinhadawilza" target="_blank" rel="noopener">📷 Instagram oficial</a>
     <h2 class="titulo-secao">Posts mais recentes</h2>
     <div class="grade">
+      <a class="cartao azul" href="https://vitrinecity.com/perfis/cozinha-da-wilza/youtube-macarrao-de-preguicoso-tudo-em-uma-panela-so-e-muito-cremoso.html"><img src="https://i.ytimg.com/vi/4QomMXbPBns/hqdefault.jpg" alt="MACARRÃO DE PREGUIÇOSO! 🤤🍝 TUDO EM UMA PANELA SÓ E MUITO CREMOSO! - Wilza Leonel" loading="lazy"><span class="rede">YouTube</span><div class="tit">MACARRÃO DE PREGUIÇOSO! 🤤🍝 TUDO EM UMA PANELA SÓ E MUITO CREMOSO! - Wilza Leonel</div><div class="meta">2027-01-02</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/cozinha-da-wilza/youtube-costelinha-de-porco-com-cebola-e-alho-fica-bom-demais-wilza.html"><img src="https://i.ytimg.com/vi/wLmyB7mC7AY/hqdefault.jpg" alt="COSTELINHA DE PORCO COM CEBOLA E ALHO! 🤤🐷 FICA BOM DEMAIS! - Wilza Leonel" loading="lazy"><span class="rede">YouTube</span><div class="tit">COSTELINHA DE PORCO COM CEBOLA E ALHO! 🤤🐷 FICA BOM DEMAIS! - Wilza Leonel</div><div class="meta">2027-01-01</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/cozinha-da-wilza/youtube-carpaccio-de-pera-com-gorgonzola-uma-entrada-sofisticada-fac.html"><img src="https://i.ytimg.com/vi/DK1-jyAiGNU/hqdefault.jpg" alt="CARPACCIO DE PERA COM GORGONZOLA! UMA ENTRADA SOFISTICADA, FÁCIL E DELICIOSA" loading="lazy"><span class="rede">YouTube</span><div class="tit">CARPACCIO DE PERA COM GORGONZOLA! UMA ENTRADA SOFISTICADA, FÁCIL E DELICIOSA</div><div class="meta">2026-12-31</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/cozinha-da-wilza/youtube-almoco-completo-em-uma-panela-so-arroz-cremoso-com-calabresa.html"><img src="https://i.ytimg.com/vi/Y8Qfx_oYTi0/hqdefault.jpg" alt="ALMOÇO COMPLETO EM UMA PANELA SÓ! 🍚😍 ARROZ CREMOSO COM CALABRESA! - Wilza Leonel" loading="lazy"><span class="rede">YouTube</span><div class="tit">ALMOÇO COMPLETO EM UMA PANELA SÓ! 🍚😍 ARROZ CREMOSO COM CALABRESA! - Wilza Leonel</div><div class="meta">2026-12-31</div></a>
@@ -99,7 +106,6 @@
       <a class="cartao azul" href="https://vitrinecity.com/perfis/cozinha-da-wilza/youtube-essa-entradinha-de-natal-vai-deixar-sua-mesa-linda.html"><img src="https://i.ytimg.com/vi/1z3I60vNlCc/hqdefault.jpg" alt="ESSA ENTRADINHA DE NATAL VAI DEIXAR SUA MESA LINDA! 🎄😍" loading="lazy"><span class="rede">YouTube</span><div class="tit">ESSA ENTRADINHA DE NATAL VAI DEIXAR SUA MESA LINDA! 🎄😍</div><div class="meta">2026-12-23</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/cozinha-da-wilza/youtube-costela-na-panela-de-pressao-fica-super-macia-e-desmanchando.html"><img src="https://i.ytimg.com/vi/RDEIFg31Da4/hqdefault.jpg" alt="COSTELA NA PANELA DE PRESSÃO! 🤤🥩 FICA SUPER MACIA E DESMANCHANDO! - Wilza Leonel" loading="lazy"><span class="rede">YouTube</span><div class="tit">COSTELA NA PANELA DE PRESSÃO! 🤤🥩 FICA SUPER MACIA E DESMANCHANDO! - Wilza Leonel</div><div class="meta">2026-12-23</div></a>
       <a class="cartao azul" href="https://vitrinecity.com/perfis/cozinha-da-wilza/youtube-coxa-e-sobrecoxa-com-batatas-frango-suculento-e-douradinho-w.html"><img src="https://i.ytimg.com/vi/fvasKraGfoo/hqdefault.jpg" alt="COXA E SOBRECOXA COM BATATAS! 🍗🥔 FRANGO SUCULENTO E DOURADINHO! - Wilza Leonel" loading="lazy"><span class="rede">YouTube</span><div class="tit">COXA E SOBRECOXA COM BATATAS! 🍗🥔 FRANGO SUCULENTO E DOURADINHO! - Wilza Leonel</div><div class="meta">2026-12-23</div></a>
-      <a class="cartao azul" href="https://vitrinecity.com/perfis/cozinha-da-wilza/youtube-guirlanda-de-frutas-para-o-natal-linda-deliciosa-e-facil-de.html"><img src="https://i.ytimg.com/vi/fheTdBjYFC8/hqdefault.jpg" alt="GUIRLANDA DE FRUTAS PARA O NATAL! LINDA, DELICIOSA E FÁCIL DE FAZER 🍓🎄" loading="lazy"><span class="rede">YouTube</span><div class="tit">GUIRLANDA DE FRUTAS PARA O NATAL! LINDA, DELICIOSA E FÁCIL DE FAZER 🍓🎄</div><div class="meta">2026-12-22</div></a>
     </div>
     <div class="cta azul"><h2>Você também pode ter uma página assim</h2><p>Lojas, prestadores e criadores ganham uma página completa na Vitrine City, a cidade digital das lojas.</p><a class="botao botao-azul" href="https://vitrinecity.com">🏙️ Conhecer a Vitrine City</a></div>
   </main>
