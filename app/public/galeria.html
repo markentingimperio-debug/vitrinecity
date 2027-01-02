@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Banco de Imagens — Vitrine City | Imagens de fé para baixar grátis</title>
-<meta name="description" content="Baixe grátis imagens de fé em alta qualidade: anjos, salmos, santos, histórias da Bíblia e orações. Versão HD sem marca d'água pelo WhatsApp.">
+<meta name="description" content="Baixe grátis imagens de fé em alta qualidade: anjos, salmos, santos, histórias da Bíblia e orações. Versão HD sem marca d'água com compra automática na própria página.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Banco de Imagens — Vitrine City | Imagens de fé para baixar grátis">
-<meta property="og:description" content="Imagens de fé para baixar grátis: anjos, salmos, santos e histórias da Bíblia. HD sem marca pelo WhatsApp.">
+<meta property="og:description" content="Imagens de fé para baixar grátis: anjos, salmos, santos e histórias da Bíblia. HD sem marca com compra automática na página.">
 <meta property="og:url" content="https://vitrinecity.com/galeria.html">
 <meta property="og:image" content="https://vitrinecity.com/galeria/img/marca/sao-miguel-arcanjo.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -40,15 +40,43 @@
   footer a { color:#fff; font-weight:bold; }
   .btn-voltar { display:inline-block; margin-top:14px; background:#fff; color:#14335c;
     text-decoration:none; font-size:19px; font-weight:bold; padding:14px 26px; border-radius:12px; }
+
+  .btn-acompanhar-topo { display:inline-block; background:#fff; color:#14335c; border:none;
+    font-size:19px; font-weight:bold; padding:14px 26px; border-radius:12px; cursor:pointer;
+    font-family:inherit; margin-left:8px; }
+  button.btn { font-family:inherit; }
+  button.btn-hd { border:none; cursor:pointer; width:100%; }
+  .painel { position:fixed; inset:0; background:rgba(10,25,47,.72); z-index:50;
+    overflow-y:auto; padding:18px 12px; }
+  .painel[hidden] { display:none; }
+  .painel-caixa { background:#fff; max-width:560px; margin:20px auto; border-radius:16px;
+    padding:22px 18px 26px; position:relative; box-shadow:0 8px 30px rgba(0,0,0,.35); }
+  .painel-caixa h2 { font-size:24px; color:#14335c; padding-right:44px; }
+  .ph-fechar { position:absolute; top:10px; right:10px; width:44px; height:44px; border:none;
+    border-radius:10px; background:#eee; font-size:20px; cursor:pointer; }
+  .ph-preco { font-size:19px; font-weight:bold; margin:8px 0 14px; }
+  .painel-caixa label { display:block; font-size:17px; margin:10px 0 6px; }
+  .painel-caixa input { width:100%; font-size:19px; padding:14px; border:2px solid #14335c;
+    border-radius:10px; min-height:52px; margin-bottom:10px; font-family:inherit; }
+  .ph-grande { font-size:20px; width:100%; border:none; cursor:pointer; }
+  .ph-msg { font-size:19px; margin:12px 0; }
+  .ph-codigo { font-size:17px; background:#f6f3ec; border-radius:8px; padding:10px;
+    margin:10px 0; word-break:break-all; }
+  .ph-miudo { font-size:15px; color:#555; margin-top:10px; }
+  .ph-div { border:none; border-top:1px solid #ddd; margin:20px 0; }
+  .ph-link { background:none; border:none; color:#14335c; font-size:17px;
+    text-decoration:underline; cursor:pointer; margin-top:12px; min-height:44px; }
+  .ph-suporte { font-size:15px; color:#555; margin-top:16px; }
 </style>
 </head>
 <body>
 <header>
   <h1>🖼️ Banco de Imagens de Fé</h1>
   <p>Baixe grátis para o seu celular: anjos, salmos, santos, histórias da Bíblia e orações.<br>
-  As imagens grátis têm uma marquinha discreta da Vitrine City. Quer em HD, sem marca? Peça pelo WhatsApp.</p>
+  As imagens grátis têm uma marquinha discreta da Vitrine City. Quer em HD, sem marca? Toque em <strong>HD sem marca</strong> na imagem, pague aqui mesmo pelo Mercado Pago e baixe na hora — tudo automático.</p>
   <div class="topo-acoes">
     <a class="btn-whats-topo" href="https://wa.me/5562991000853?text=Ol%C3%A1%21%20Vim%20pela%20galeria%20de%20imagens%20da%20Vitrine%20City%20e%20quero%20saber%20do%20pacote%20HD%20sem%20marca." target="_blank" rel="noopener">💬 WhatsApp da loja</a>
+    <button type="button" id="btn-acompanhar" class="btn-acompanhar-topo">Já comprei — acompanhar meu pedido</button>
   </div>
 </header>
 
@@ -63,7 +91,7 @@
       <figcaption>Abraão e Isaac</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/abraao-isaac.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Abra%C3%A3o%20e%20Isaac%20%28c%C3%B3digo%20abraao-isaac%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="abraao-isaac" data-titulo="Abraão e Isaac">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="anjo da guarda anjo da guarda fe oracao biblia">
@@ -71,7 +99,7 @@
       <figcaption>Anjo da Guarda</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/anjo-da-guarda.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Anjo%20da%20Guarda%20%28c%C3%B3digo%20anjo-da-guarda%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="anjo-da-guarda" data-titulo="Anjo da Guarda">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="arca de noe arca noe fe oracao biblia">
@@ -79,7 +107,7 @@
       <figcaption>Arca de Noé</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/arca-noe.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Arca%20de%20No%C3%A9%20%28c%C3%B3digo%20arca-noe%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="arca-noe" data-titulo="Arca de Noé">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="batismo de jesus batismo jesus fe oracao biblia">
@@ -87,7 +115,7 @@
       <figcaption>Batismo de Jesus</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/batismo-jesus.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Batismo%20de%20Jesus%20%28c%C3%B3digo%20batismo-jesus%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="batismo-jesus" data-titulo="Batismo de Jesus">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="boa noite com deus boa noite com deus fe oracao biblia">
@@ -95,7 +123,7 @@
       <figcaption>Boa Noite com Deus</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/boa-noite-com-deus.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Boa%20Noite%20com%20Deus%20%28c%C3%B3digo%20boa-noite-com-deus%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="boa-noite-com-deus" data-titulo="Boa Noite com Deus">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="bodas de cana bodas cana fe oracao biblia">
@@ -103,7 +131,7 @@
       <figcaption>Bodas de Caná</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/bodas-cana.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Bodas%20de%20Can%C3%A1%20%28c%C3%B3digo%20bodas-cana%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="bodas-cana" data-titulo="Bodas de Caná">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="bom dia com deus bom dia com deus fe oracao biblia">
@@ -111,7 +139,7 @@
       <figcaption>Bom Dia com Deus</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/bom-dia-com-deus.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Bom%20Dia%20com%20Deus%20%28c%C3%B3digo%20bom-dia-com-deus%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="bom-dia-com-deus" data-titulo="Bom Dia com Deus">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="o cego bartimeu cego bartimeu fe oracao biblia">
@@ -119,7 +147,7 @@
       <figcaption>O Cego Bartimeu</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/cego-bartimeu.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20O%20Cego%20Bartimeu%20%28c%C3%B3digo%20cego-bartimeu%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="cego-bartimeu" data-titulo="O Cego Bartimeu">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="daniel na cova dos leoes daniel leoes fe oracao biblia">
@@ -127,7 +155,7 @@
       <figcaption>Daniel na Cova dos Leões</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/daniel-leoes.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Daniel%20na%20Cova%20dos%20Le%C3%B5es%20%28c%C3%B3digo%20daniel-leoes%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="daniel-leoes" data-titulo="Daniel na Cova dos Leões">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="davi e golias davi golias fe oracao biblia">
@@ -135,7 +163,7 @@
       <figcaption>Davi e Golias</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/davi-golias.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Davi%20e%20Golias%20%28c%C3%B3digo%20davi-golias%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="davi-golias" data-titulo="Davi e Golias">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="elias e o fogo do ceu elias fogo ceu fe oracao biblia">
@@ -143,7 +171,7 @@
       <figcaption>Elias e o Fogo do Céu</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/elias-fogo-ceu.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Elias%20e%20o%20Fogo%20do%20C%C3%A9u%20%28c%C3%B3digo%20elias-fogo-ceu%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="elias-fogo-ceu" data-titulo="Elias e o Fogo do Céu">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="entrada em jerusalem entrada jerusalem fe oracao biblia">
@@ -151,7 +179,7 @@
       <figcaption>Entrada em Jerusalém</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/entrada-jerusalem.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Entrada%20em%20Jerusal%C3%A9m%20%28c%C3%B3digo%20entrada-jerusalem%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="entrada-jerusalem" data-titulo="Entrada em Jerusalém">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="o filho prodigo filho prodigo fe oracao biblia">
@@ -159,7 +187,7 @@
       <figcaption>O Filho Pródigo</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/filho-prodigo.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20O%20Filho%20Pr%C3%B3digo%20%28c%C3%B3digo%20filho-prodigo%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="filho-prodigo" data-titulo="O Filho Pródigo">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="jesus anda sobre as aguas jesus aguas fe oracao biblia">
@@ -167,7 +195,7 @@
       <figcaption>Jesus Anda sobre as Águas</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/jesus-aguas.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Jesus%20Anda%20sobre%20as%20%C3%81guas%20%28c%C3%B3digo%20jesus-aguas%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="jesus-aguas" data-titulo="Jesus Anda sobre as Águas">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="jesus e as criancas jesus criancas fe oracao biblia">
@@ -175,7 +203,7 @@
       <figcaption>Jesus e as Crianças</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/jesus-criancas.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Jesus%20e%20as%20Crian%C3%A7as%20%28c%C3%B3digo%20jesus-criancas%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="jesus-criancas" data-titulo="Jesus e as Crianças">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="jesus lava os pes dos discipulos jesus lava pes fe oracao biblia">
@@ -183,7 +211,7 @@
       <figcaption>Jesus Lava os Pés dos Discípulos</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/jesus-lava-pes.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Jesus%20Lava%20os%20P%C3%A9s%20dos%20Disc%C3%ADpulos%20%28c%C3%B3digo%20jesus-lava-pes%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="jesus-lava-pes" data-titulo="Jesus Lava os Pés dos Discípulos">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="jesus acalma a tempestade jesus tempestade fe oracao biblia">
@@ -191,7 +219,7 @@
       <figcaption>Jesus Acalma a Tempestade</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/jesus-tempestade.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Jesus%20Acalma%20a%20Tempestade%20%28c%C3%B3digo%20jesus-tempestade%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="jesus-tempestade" data-titulo="Jesus Acalma a Tempestade">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="jonas e o grande peixe jonas peixe fe oracao biblia">
@@ -199,7 +227,7 @@
       <figcaption>Jonas e o Grande Peixe</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/jonas-peixe.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Jonas%20e%20o%20Grande%20Peixe%20%28c%C3%B3digo%20jonas-peixe%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="jonas-peixe" data-titulo="Jonas e o Grande Peixe">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="jose do egito jose egito fe oracao biblia">
@@ -207,7 +235,7 @@
       <figcaption>José do Egito</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/jose-egito.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Jos%C3%A9%20do%20Egito%20%28c%C3%B3digo%20jose-egito%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="jose-egito" data-titulo="José do Egito">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="a ressurreicao de lazaro lazaro ressurreicao fe oracao biblia">
@@ -215,7 +243,7 @@
       <figcaption>A Ressurreição de Lázaro</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/lazaro-ressurreicao.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20A%20Ressurrei%C3%A7%C3%A3o%20de%20L%C3%A1zaro%20%28c%C3%B3digo%20lazaro-ressurreicao%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="lazaro-ressurreicao" data-titulo="A Ressurreição de Lázaro">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="a travessia do mar vermelho mar vermelho fe oracao biblia">
@@ -223,7 +251,7 @@
       <figcaption>A Travessia do Mar Vermelho</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/mar-vermelho.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20A%20Travessia%20do%20Mar%20Vermelho%20%28c%C3%B3digo%20mar-vermelho%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="mar-vermelho" data-titulo="A Travessia do Mar Vermelho">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="moises e a sarca ardente moises sarca ardente fe oracao biblia">
@@ -231,7 +259,7 @@
       <figcaption>Moisés e a Sarça Ardente</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/moises-sarca-ardente.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Mois%C3%A9s%20e%20a%20Sar%C3%A7a%20Ardente%20%28c%C3%B3digo%20moises-sarca-ardente%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="moises-sarca-ardente" data-titulo="Moisés e a Sarça Ardente">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="a mulher samaritana no poco mulher samaritana no poco fe oracao biblia">
@@ -239,7 +267,7 @@
       <figcaption>A Mulher Samaritana no Poço</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/mulher-samaritana-no-poco.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20A%20Mulher%20Samaritana%20no%20Po%C3%A7o%20%28c%C3%B3digo%20mulher-samaritana-no-poco%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="mulher-samaritana-no-poco" data-titulo="A Mulher Samaritana no Poço">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="a multiplicacao dos paes multiplicacao paes fe oracao biblia">
@@ -247,7 +275,7 @@
       <figcaption>A Multiplicação dos Pães</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/multiplicacao-paes.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20A%20Multiplica%C3%A7%C3%A3o%20dos%20P%C3%A3es%20%28c%C3%B3digo%20multiplicacao-paes%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="multiplicacao-paes" data-titulo="A Multiplicação dos Pães">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="nascimento de jesus nascimento jesus fe oracao biblia">
@@ -255,7 +283,7 @@
       <figcaption>Nascimento de Jesus</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/nascimento-jesus.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Nascimento%20de%20Jesus%20%28c%C3%B3digo%20nascimento-jesus%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="nascimento-jesus" data-titulo="Nascimento de Jesus">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="nossa senhora aparecida nossa senhora aparecida fe oracao biblia">
@@ -263,7 +291,7 @@
       <figcaption>Nossa Senhora Aparecida</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/nossa-senhora-aparecida.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Nossa%20Senhora%20Aparecida%20%28c%C3%B3digo%20nossa-senhora-aparecida%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="nossa-senhora-aparecida" data-titulo="Nossa Senhora Aparecida">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="nossa senhora de fatima nossa senhora fatima fe oracao biblia">
@@ -271,7 +299,7 @@
       <figcaption>Nossa Senhora de Fátima</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/nossa-senhora-fatima.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Nossa%20Senhora%20de%20F%C3%A1tima%20%28c%C3%B3digo%20nossa-senhora-fatima%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="nossa-senhora-fatima" data-titulo="Nossa Senhora de Fátima">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="oracao da manha oracao da manha fe oracao biblia">
@@ -279,7 +307,7 @@
       <figcaption>Oração da Manhã</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/oracao-da-manha.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Ora%C3%A7%C3%A3o%20da%20Manh%C3%A3%20%28c%C3%B3digo%20oracao-da-manha%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="oracao-da-manha" data-titulo="Oração da Manhã">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="oracao da noite oracao da noite fe oracao biblia">
@@ -287,7 +315,7 @@
       <figcaption>Oração da Noite</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/oracao-da-noite.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Ora%C3%A7%C3%A3o%20da%20Noite%20%28c%C3%B3digo%20oracao-da-noite%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="oracao-da-noite" data-titulo="Oração da Noite">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="oracao pela familia oracao pela familia fe oracao biblia">
@@ -295,7 +323,7 @@
       <figcaption>Oração pela Família</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/oracao-pela-familia.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Ora%C3%A7%C3%A3o%20pela%20Fam%C3%ADlia%20%28c%C3%B3digo%20oracao-pela-familia%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="oracao-pela-familia" data-titulo="Oração pela Família">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="oracao pela saude oracao pela saude fe oracao biblia">
@@ -303,7 +331,7 @@
       <figcaption>Oração pela Saúde</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/oracao-pela-saude.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Ora%C3%A7%C3%A3o%20pela%20Sa%C3%BAde%20%28c%C3%B3digo%20oracao-pela-saude%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="oracao-pela-saude" data-titulo="Oração pela Saúde">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="oracao pelos filhos oracao pelos filhos fe oracao biblia">
@@ -311,7 +339,7 @@
       <figcaption>Oração pelos Filhos</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/oracao-pelos-filhos.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Ora%C3%A7%C3%A3o%20pelos%20Filhos%20%28c%C3%B3digo%20oracao-pelos-filhos%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="oracao-pelos-filhos" data-titulo="Oração pelos Filhos">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="a ovelha perdida ovelha perdida fe oracao biblia">
@@ -319,7 +347,7 @@
       <figcaption>A Ovelha Perdida</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/ovelha-perdida.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20A%20Ovelha%20Perdida%20%28c%C3%B3digo%20ovelha-perdida%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="ovelha-perdida" data-titulo="A Ovelha Perdida">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="parabola do semeador parabola semeador fe oracao biblia">
@@ -327,7 +355,7 @@
       <figcaption>Parábola do Semeador</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/parabola-semeador.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Par%C3%A1bola%20do%20Semeador%20%28c%C3%B3digo%20parabola-semeador%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="parabola-semeador" data-titulo="Parábola do Semeador">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="pentecostes pentecostes fe oracao biblia">
@@ -335,7 +363,7 @@
       <figcaption>Pentecostes</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/pentecostes.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Pentecostes%20%28c%C3%B3digo%20pentecostes%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="pentecostes" data-titulo="Pentecostes">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="a pesca milagrosa pesca milagrosa fe oracao biblia">
@@ -343,7 +371,7 @@
       <figcaption>A Pesca Milagrosa</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/pesca-milagrosa.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20A%20Pesca%20Milagrosa%20%28c%C3%B3digo%20pesca-milagrosa%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="pesca-milagrosa" data-titulo="A Pesca Milagrosa">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="rainha ester rainha ester fe oracao biblia">
@@ -351,7 +379,7 @@
       <figcaption>Rainha Ester</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/rainha-ester.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Rainha%20Ester%20%28c%C3%B3digo%20rainha-ester%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="rainha-ester" data-titulo="Rainha Ester">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="ressurreicao de jesus ressurreicao jesus fe oracao biblia">
@@ -359,7 +387,7 @@
       <figcaption>Ressurreição de Jesus</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/ressurreicao-jesus.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Ressurrei%C3%A7%C3%A3o%20de%20Jesus%20%28c%C3%B3digo%20ressurreicao-jesus%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="ressurreicao-jesus" data-titulo="Ressurreição de Jesus">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="rute e noemi rute noemi fe oracao biblia">
@@ -367,7 +395,7 @@
       <figcaption>Rute e Noemi</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/rute-noemi.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Rute%20e%20Noemi%20%28c%C3%B3digo%20rute-noemi%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="rute-noemi" data-titulo="Rute e Noemi">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="salmo 103 salmo 103 fe oracao biblia">
@@ -375,7 +403,7 @@
       <figcaption>Salmo 103</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/salmo-103.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Salmo%20103%20%28c%C3%B3digo%20salmo-103%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="salmo-103" data-titulo="Salmo 103">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="salmo 121 salmo 121 fe oracao biblia">
@@ -383,7 +411,7 @@
       <figcaption>Salmo 121</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/salmo-121.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Salmo%20121%20%28c%C3%B3digo%20salmo-121%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="salmo-121" data-titulo="Salmo 121">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="salmo 23 salmo 23 fe oracao biblia">
@@ -391,7 +419,7 @@
       <figcaption>Salmo 23</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/salmo-23.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Salmo%2023%20%28c%C3%B3digo%20salmo-23%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="salmo-23" data-titulo="Salmo 23">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="salmo 27 salmo 27 fe oracao biblia">
@@ -399,7 +427,7 @@
       <figcaption>Salmo 27</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/salmo-27.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Salmo%2027%20%28c%C3%B3digo%20salmo-27%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="salmo-27" data-titulo="Salmo 27">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="salmo 46 salmo 46 fe oracao biblia">
@@ -407,7 +435,7 @@
       <figcaption>Salmo 46</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/salmo-46.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Salmo%2046%20%28c%C3%B3digo%20salmo-46%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="salmo-46" data-titulo="Salmo 46">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="salmo 91 salmo 91 fe oracao biblia">
@@ -415,7 +443,7 @@
       <figcaption>Salmo 91</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/salmo-91.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Salmo%2091%20%28c%C3%B3digo%20salmo-91%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="salmo-91" data-titulo="Salmo 91">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="sansao sansao fe oracao biblia">
@@ -423,7 +451,7 @@
       <figcaption>Sansão</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/sansao.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Sans%C3%A3o%20%28c%C3%B3digo%20sansao%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="sansao" data-titulo="Sansão">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="santa luzia santa luzia fe oracao biblia">
@@ -431,7 +459,7 @@
       <figcaption>Santa Luzia</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/santa-luzia.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Santa%20Luzia%20%28c%C3%B3digo%20santa-luzia%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="santa-luzia" data-titulo="Santa Luzia">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="santa rita de cassia santa rita cassia fe oracao biblia">
@@ -439,7 +467,7 @@
       <figcaption>Santa Rita de Cássia</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/santa-rita-cassia.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Santa%20Rita%20de%20C%C3%A1ssia%20%28c%C3%B3digo%20santa-rita-cassia%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="santa-rita-cassia" data-titulo="Santa Rita de Cássia">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="santo antonio santo antonio fe oracao biblia">
@@ -447,7 +475,7 @@
       <figcaption>Santo Antônio</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/santo-antonio.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Santo%20Ant%C3%B4nio%20%28c%C3%B3digo%20santo-antonio%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="santo-antonio" data-titulo="Santo Antônio">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="sao francisco de assis sao francisco assis fe oracao biblia">
@@ -455,7 +483,7 @@
       <figcaption>São Francisco de Assis</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/sao-francisco-assis.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20S%C3%A3o%20Francisco%20de%20Assis%20%28c%C3%B3digo%20sao-francisco-assis%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="sao-francisco-assis" data-titulo="São Francisco de Assis">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="sao gabriel arcanjo sao gabriel arcanjo fe oracao biblia">
@@ -463,7 +491,7 @@
       <figcaption>São Gabriel Arcanjo</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/sao-gabriel-arcanjo.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20S%C3%A3o%20Gabriel%20Arcanjo%20%28c%C3%B3digo%20sao-gabriel-arcanjo%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="sao-gabriel-arcanjo" data-titulo="São Gabriel Arcanjo">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="sao jorge sao jorge fe oracao biblia">
@@ -471,7 +499,7 @@
       <figcaption>São Jorge</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/sao-jorge.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20S%C3%A3o%20Jorge%20%28c%C3%B3digo%20sao-jorge%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="sao-jorge" data-titulo="São Jorge">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="sao jose sao jose fe oracao biblia">
@@ -479,7 +507,7 @@
       <figcaption>São José</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/sao-jose.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20S%C3%A3o%20Jos%C3%A9%20%28c%C3%B3digo%20sao-jose%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="sao-jose" data-titulo="São José">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="sao judas tadeu sao judas tadeu fe oracao biblia">
@@ -487,7 +515,7 @@
       <figcaption>São Judas Tadeu</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/sao-judas-tadeu.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20S%C3%A3o%20Judas%20Tadeu%20%28c%C3%B3digo%20sao-judas-tadeu%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="sao-judas-tadeu" data-titulo="São Judas Tadeu">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="sao miguel arcanjo sao miguel arcanjo fe oracao biblia">
@@ -495,7 +523,7 @@
       <figcaption>São Miguel Arcanjo</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/sao-miguel-arcanjo.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20S%C3%A3o%20Miguel%20Arcanjo%20%28c%C3%B3digo%20sao-miguel-arcanjo%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="sao-miguel-arcanjo" data-titulo="São Miguel Arcanjo">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="sao rafael arcanjo sao rafael arcanjo fe oracao biblia">
@@ -503,7 +531,7 @@
       <figcaption>São Rafael Arcanjo</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/sao-rafael-arcanjo.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20S%C3%A3o%20Rafael%20Arcanjo%20%28c%C3%B3digo%20sao-rafael-arcanjo%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="sao-rafael-arcanjo" data-titulo="São Rafael Arcanjo">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="sermao do monte sermao monte fe oracao biblia">
@@ -511,7 +539,7 @@
       <figcaption>Sermão do Monte</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/sermao-monte.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Serm%C3%A3o%20do%20Monte%20%28c%C3%B3digo%20sermao-monte%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="sermao-monte" data-titulo="Sermão do Monte">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="a transfiguracao transfiguracao fe oracao biblia">
@@ -519,7 +547,7 @@
       <figcaption>A Transfiguração</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/transfiguracao.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20A%20Transfigura%C3%A7%C3%A3o%20%28c%C3%B3digo%20transfiguracao%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="transfiguracao" data-titulo="A Transfiguração">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="ultima ceia ultima ceia fe oracao biblia">
@@ -527,7 +555,7 @@
       <figcaption>Última Ceia</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/ultima-ceia.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20%C3%9Altima%20Ceia%20%28c%C3%B3digo%20ultima-ceia%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="ultima-ceia" data-titulo="Última Ceia">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="zaqueu na arvore zaqueu na arvore fe oracao biblia">
@@ -535,7 +563,7 @@
       <figcaption>Zaqueu na Árvore</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/zaqueu-na-arvore.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Zaqueu%20na%20%C3%81rvore%20%28c%C3%B3digo%20zaqueu-na-arvore%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="zaqueu-na-arvore" data-titulo="Zaqueu na Árvore">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="abigail e davi abigail e davi fe oracao biblia">
@@ -543,7 +571,7 @@
       <figcaption>Abigail e Davi</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/abigail-e-davi.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Abigail%20e%20Davi%20%28c%C3%B3digo%20abigail-e-davi%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="abigail-e-davi" data-titulo="Abigail e Davi">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="abraao e isaac abraao e isaac fe oracao biblia">
@@ -551,7 +579,7 @@
       <figcaption>Abraao e Isaac</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/abraao-e-isaac.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Abraao%20e%20Isaac%20%28c%C3%B3digo%20abraao-e-isaac%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="abraao-e-isaac" data-titulo="Abraao e Isaac">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="abraao olhando as estrelas abraao olhando as estrelas fe oracao biblia">
@@ -559,7 +587,7 @@
       <figcaption>Abraao Olhando As Estrelas</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/abraao-olhando-as-estrelas.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Abraao%20Olhando%20As%20Estrelas%20%28c%C3%B3digo%20abraao-olhando-as-estrelas%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="abraao-olhando-as-estrelas" data-titulo="Abraao Olhando As Estrelas">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="adao e eva no jardim adao e eva no jardim fe oracao biblia">
@@ -567,7 +595,7 @@
       <figcaption>Adao e Eva no Jardim</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/adao-e-eva-no-jardim.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Adao%20e%20Eva%20no%20Jardim%20%28c%C3%B3digo%20adao-e-eva-no-jardim%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="adao-e-eva-no-jardim" data-titulo="Adao e Eva no Jardim">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="adoracao ao santissimo adoracao ao santissimo fe oracao biblia">
@@ -575,7 +603,7 @@
       <figcaption>Adoracao Ao Santissimo</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/adoracao-ao-santissimo.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Adoracao%20Ao%20Santissimo%20%28c%C3%B3digo%20adoracao-ao-santissimo%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="adoracao-ao-santissimo" data-titulo="Adoracao Ao Santissimo">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="advento advento fe oracao biblia">
@@ -583,7 +611,7 @@
       <figcaption>Advento</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/advento.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Advento%20%28c%C3%B3digo%20advento%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="advento" data-titulo="Advento">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="amos pastor profeta amos pastor profeta fe oracao biblia">
@@ -591,7 +619,7 @@
       <figcaption>Amos Pastor Profeta</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/amos-pastor-profeta.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Amos%20Pastor%20Profeta%20%28c%C3%B3digo%20amos-pastor-profeta%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="amos-pastor-profeta" data-titulo="Amos Pastor Profeta">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="ana mae de samuel ana mae de samuel fe oracao biblia">
@@ -599,7 +627,7 @@
       <figcaption>Ana Mae de Samuel</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/ana-mae-de-samuel.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Ana%20Mae%20de%20Samuel%20%28c%C3%B3digo%20ana-mae-de-samuel%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="ana-mae-de-samuel" data-titulo="Ana Mae de Samuel">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="ana orando no templo ana orando no templo fe oracao biblia">
@@ -607,7 +635,7 @@
       <figcaption>Ana Orando no Templo</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/ana-orando-no-templo.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Ana%20Orando%20no%20Templo%20%28c%C3%B3digo%20ana-orando-no-templo%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="ana-orando-no-templo" data-titulo="Ana Orando no Templo">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="ananias e safira ananias e safira fe oracao biblia">
@@ -615,7 +643,7 @@
       <figcaption>Ananias e Safira</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/ananias-e-safira.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Ananias%20e%20Safira%20%28c%C3%B3digo%20ananias-e-safira%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="ananias-e-safira" data-titulo="Ananias e Safira">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="angelus angelus fe oracao biblia">
@@ -623,7 +651,7 @@
       <figcaption>Angelus</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/angelus.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Angelus%20%28c%C3%B3digo%20angelus%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="angelus" data-titulo="Angelus">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="aniversario aniversario fe oracao biblia">
@@ -631,7 +659,7 @@
       <figcaption>Aniversario</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/aniversario.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Aniversario%20%28c%C3%B3digo%20aniversario%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="aniversario" data-titulo="Aniversario">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="anunciacao a maria anunciacao a maria fe oracao biblia">
@@ -639,7 +667,7 @@
       <figcaption>Anunciacao a Maria</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/anunciacao-a-maria.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Anunciacao%20a%20Maria%20%28c%C3%B3digo%20anunciacao-a-maria%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="anunciacao-a-maria" data-titulo="Anunciacao a Maria">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="aquila e priscila aquila e priscila fe oracao biblia">
@@ -647,7 +675,7 @@
       <figcaption>Aquila e Priscila</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/aquila-e-priscila.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Aquila%20e%20Priscila%20%28c%C3%B3digo%20aquila-e-priscila%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="aquila-e-priscila" data-titulo="Aquila e Priscila">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="arca de noe arca de noe fe oracao biblia">
@@ -655,7 +683,7 @@
       <figcaption>Arca de Noé</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/arca-de-noe.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Arca%20de%20No%C3%A9%20%28c%C3%B3digo%20arca-de-noe%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="arca-de-noe" data-titulo="Arca de Noé">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="ascensao de jesus ascensao de jesus fe oracao biblia">
@@ -663,7 +691,7 @@
       <figcaption>Ascensao de Jesus</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/ascensao-de-jesus.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Ascensao%20de%20Jesus%20%28c%C3%B3digo%20ascensao-de-jesus%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="ascensao-de-jesus" data-titulo="Ascensao de Jesus">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="avo ensinando neto rezar avo ensinando neto rezar fe oracao biblia">
@@ -671,7 +699,7 @@
       <figcaption>Avo Ensinando Neto Rezar</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/avo-ensinando-neto-rezar.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Avo%20Ensinando%20Neto%20Rezar%20%28c%C3%B3digo%20avo-ensinando-neto-rezar%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="avo-ensinando-neto-rezar" data-titulo="Avo Ensinando Neto Rezar">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="avo rezando terco avo rezando terco fe oracao biblia">
@@ -679,7 +707,7 @@
       <figcaption>Avo Rezando Terco</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/avo-rezando-terco.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Avo%20Rezando%20Terco%20%28c%C3%B3digo%20avo-rezando-terco%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="avo-rezando-terco" data-titulo="Avo Rezando Terco">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="barnabe e saulo em antioquia barnabe e saulo em antioquia fe oracao biblia">
@@ -687,7 +715,7 @@
       <figcaption>Barnabe e Saulo Em Antioquia</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/barnabe-e-saulo-em-antioquia.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Barnabe%20e%20Saulo%20Em%20Antioquia%20%28c%C3%B3digo%20barnabe-e-saulo-em-antioquia%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="barnabe-e-saulo-em-antioquia" data-titulo="Barnabe e Saulo Em Antioquia">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="barnabe barnabe fe oracao biblia">
@@ -695,7 +723,7 @@
       <figcaption>Barnabe</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/barnabe.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Barnabe%20%28c%C3%B3digo%20barnabe%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="barnabe" data-titulo="Barnabe">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="batismo jesus jordao batismo jesus jordao fe oracao biblia">
@@ -703,7 +731,7 @@
       <figcaption>Batismo Jesus Jordao</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/batismo-jesus-jordao.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Batismo%20Jesus%20Jordao%20%28c%C3%B3digo%20batismo-jesus-jordao%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="batismo-jesus-jordao" data-titulo="Batismo Jesus Jordao">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="batismo nas aguas batismo nas aguas fe oracao biblia">
@@ -711,7 +739,7 @@
       <figcaption>Batismo Nas Águas</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/batismo-nas-aguas.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Batismo%20Nas%20%C3%81guas%20%28c%C3%B3digo%20batismo-nas-aguas%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="batismo-nas-aguas" data-titulo="Batismo Nas Águas">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="batismo batismo fe oracao biblia">
@@ -719,7 +747,7 @@
       <figcaption>Batismo</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/batismo.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Batismo%20%28c%C3%B3digo%20batismo%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="batismo" data-titulo="Batismo">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="bencao do lar bencao do lar fe oracao biblia">
@@ -727,7 +755,7 @@
       <figcaption>Bênção do Lar</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/bencao-do-lar.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20B%C3%AAn%C3%A7%C3%A3o%20do%20Lar%20%28c%C3%B3digo%20bencao-do-lar%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="bencao-do-lar" data-titulo="Bênção do Lar">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="biblia aberta amanhecer biblia aberta amanhecer fe oracao biblia">
@@ -735,7 +763,7 @@
       <figcaption>Biblia Aberta Amanhecer</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/biblia-aberta-amanhecer.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Biblia%20Aberta%20Amanhecer%20%28c%C3%B3digo%20biblia-aberta-amanhecer%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="biblia-aberta-amanhecer" data-titulo="Biblia Aberta Amanhecer">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="boa noite abencoada boa noite abencoada fe oracao biblia">
@@ -743,7 +771,7 @@
       <figcaption>Boa Noite Abencoada</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/boa-noite-abencoada.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Boa%20Noite%20Abencoada%20%28c%C3%B3digo%20boa-noite-abencoada%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="boa-noite-abencoada" data-titulo="Boa Noite Abencoada">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="boa noite de domingo boa noite de domingo fe oracao biblia">
@@ -751,7 +779,7 @@
       <figcaption>Boa Noite de Domingo</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/boa-noite-de-domingo.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Boa%20Noite%20de%20Domingo%20%28c%C3%B3digo%20boa-noite-de-domingo%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="boa-noite-de-domingo" data-titulo="Boa Noite de Domingo">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="boa noite boa noite fe oracao biblia">
@@ -759,7 +787,7 @@
       <figcaption>Boa Noite</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/boa-noite.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Boa%20Noite%20%28c%C3%B3digo%20boa-noite%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="boa-noite" data-titulo="Boa Noite">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="boa tarde com deus boa tarde com deus fe oracao biblia">
@@ -767,7 +795,7 @@
       <figcaption>Boa Tarde Com Deus</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/boa-tarde-com-deus.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Boa%20Tarde%20Com%20Deus%20%28c%C3%B3digo%20boa-tarde-com-deus%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="boa-tarde-com-deus" data-titulo="Boa Tarde Com Deus">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="bodas de cana bodas de cana fe oracao biblia">
@@ -775,7 +803,7 @@
       <figcaption>Bodas de Cana</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/bodas-de-cana.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Bodas%20de%20Cana%20%28c%C3%B3digo%20bodas-de-cana%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="bodas-de-cana" data-titulo="Bodas de Cana">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="bom pastor ovelha ombros bom pastor ovelha ombros fe oracao biblia">
@@ -783,7 +811,7 @@
       <figcaption>Bom Pastor Ovelha Ombros</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/bom-pastor-ovelha-ombros.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Bom%20Pastor%20Ovelha%20Ombros%20%28c%C3%B3digo%20bom-pastor-ovelha-ombros%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="bom-pastor-ovelha-ombros" data-titulo="Bom Pastor Ovelha Ombros">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="bom samaritano bom samaritano fe oracao biblia">
@@ -791,7 +819,7 @@
       <figcaption>Bom Samaritano</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/bom-samaritano.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Bom%20Samaritano%20%28c%C3%B3digo%20bom-samaritano%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="bom-samaritano" data-titulo="Bom Samaritano">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="caim e abel caim e abel fe oracao biblia">
@@ -799,7 +827,7 @@
       <figcaption>Caim e Abel</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/caim-e-abel.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Caim%20e%20Abel%20%28c%C3%B3digo%20caim-e-abel%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="caim-e-abel" data-titulo="Caim e Abel">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="cantinho de oracao cantinho de oracao fe oracao biblia">
@@ -807,7 +835,7 @@
       <figcaption>Cantinho de Oração</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/cantinho-de-oracao.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Cantinho%20de%20Ora%C3%A7%C3%A3o%20%28c%C3%B3digo%20cantinho-de-oracao%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="cantinho-de-oracao" data-titulo="Cantinho de Oração">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="casal idoso maos dadas igreja casal idoso maos dadas igreja fe oracao biblia">
@@ -815,7 +843,7 @@
       <figcaption>Casal Idoso Maos Dadas Igreja</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/casal-idoso-maos-dadas-igreja.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Casal%20Idoso%20Maos%20Dadas%20Igreja%20%28c%C3%B3digo%20casal-idoso-maos-dadas-igreja%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="casal-idoso-maos-dadas-igreja" data-titulo="Casal Idoso Maos Dadas Igreja">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="casal orando juntos casal orando juntos fe oracao biblia">
@@ -823,7 +851,7 @@
       <figcaption>Casal Orando Juntos</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/casal-orando-juntos.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Casal%20Orando%20Juntos%20%28c%C3%B3digo%20casal-orando-juntos%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="casal-orando-juntos" data-titulo="Casal Orando Juntos">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="casal rezando casal rezando fe oracao biblia">
@@ -831,7 +859,7 @@
       <figcaption>Casal Rezando</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/casal-rezando.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Casal%20Rezando%20%28c%C3%B3digo%20casal-rezando%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="casal-rezando" data-titulo="Casal Rezando">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="casamento dos filhos casamento dos filhos fe oracao biblia">
@@ -839,7 +867,7 @@
       <figcaption>Casamento dos Filhos</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/casamento-dos-filhos.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Casamento%20dos%20Filhos%20%28c%C3%B3digo%20casamento-dos-filhos%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="casamento-dos-filhos" data-titulo="Casamento dos Filhos">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="casamento na igreja casamento na igreja fe oracao biblia">
@@ -847,7 +875,7 @@
       <figcaption>Casamento na Igreja</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/casamento-na-igreja.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Casamento%20na%20Igreja%20%28c%C3%B3digo%20casamento-na-igreja%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="casamento-na-igreja" data-titulo="Casamento na Igreja">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
     <figure class="card" data-busca="cego de nascenca cego de nascenca fe oracao biblia">
@@ -855,7 +883,7 @@
       <figcaption>Cego de Nascenca</figcaption>
       <div class="acoes">
         <a class="btn btn-baixar" href="galeria/img/marca/cego-de-nascenca.jpg" download>⬇ Baixar grátis</a>
-        <a class="btn btn-hd" href="https://wa.me/5562991000853?text=Quero%20comprar%20esta%20imagem%20em%20HD%20sem%20marca%3A%20Cego%20de%20Nascenca%20%28c%C3%B3digo%20cego-de-nascenca%29.%20Me%20passa%20o%20link%20de%20pagamento%20do%20Mercado%20Pago%3F" target="_blank" rel="noopener">HD sem marca — comprar</a>
+        <button type="button" class="btn btn-hd" data-hd="cego-de-nascenca" data-titulo="Cego de Nascenca">HD sem marca — R$ 9,90</button>
       </div>
     </figure>
 </main>
@@ -863,7 +891,7 @@
 
 <footer>
   <p>Imagens criadas pela Vitrine City para uso pessoal e devocional.<br>
-  Versões em HD sem marca d'água: pacotes pelo <a href="https://wa.me/5562991000853" target="_blank" rel="noopener">WhatsApp</a>.</p>
+  HD sem marca d'água: compra automática na própria página, no botão <strong>HD sem marca</strong> de cada imagem. Pacotes de 10 e 30 imagens: pelo <a href="https://wa.me/5562991000853" target="_blank" rel="noopener">WhatsApp</a>.</p>
   <a class="btn-voltar" href="https://vitrinecity.com/">← Voltar para a Vitrine City</a>
 </footer>
 
@@ -883,5 +911,144 @@
     vazio.style.display = visiveis ? 'none' : 'block';
   });
 </script>
+
+<div id="painel-hd" class="painel" hidden>
+  <div class="painel-caixa">
+    <button type="button" id="ph-fechar" class="ph-fechar" aria-label="Fechar">✕</button>
+    <h2 id="ph-titulo">Imagem em HD sem marca</h2>
+    <p class="ph-preco">R$ 9,90 — pague no Mercado Pago (Pix, cartão ou boleto) e baixe na hora, aqui mesmo.</p>
+    <div id="ph-passo-email">
+      <label for="ph-email">Seu e-mail:</label>
+      <input id="ph-email" type="email" inputmode="email" autocomplete="email" placeholder="voce@email.com">
+      <button type="button" id="ph-comprar" class="btn btn-hd ph-grande">Comprar e pagar</button>
+      <p class="ph-miudo">Criamos seu pedido e geramos o link de pagamento. Depois de pagar, volte aqui: o botão de baixar aparece sozinho, sem precisar de WhatsApp.</p>
+    </div>
+    <div id="ph-status" hidden>
+      <p id="ph-msg" class="ph-msg">Gerando seu link de pagamento…</p>
+      <p id="ph-codigo" class="ph-codigo" hidden></p>
+      <a id="ph-pagar" class="btn btn-hd ph-grande" href="#" target="_blank" rel="noopener" hidden>Pagar no Mercado Pago</a>
+      <a id="ph-baixar" class="btn btn-baixar ph-grande" href="#" hidden>⬇ Baixar imagem HD</a>
+      <button type="button" id="ph-outro" class="ph-link" hidden>Comprar outra imagem</button>
+    </div>
+    <hr class="ph-div">
+    <div class="ph-acompanhar">
+      <p style="font-size:17px;margin-bottom:8px;"><strong>Já comprou?</strong> Acompanhe seu pedido:</p>
+      <input id="ph-cod" type="text" placeholder="Código do pedido (ex.: HD-ABC123)" autocomplete="off">
+      <input id="ph-email2" type="email" inputmode="email" autocomplete="email" placeholder="Seu e-mail">
+      <button type="button" id="ph-buscar" class="btn btn-baixar ph-grande">Acompanhar meu pedido</button>
+      <p id="ph-busca-msg" class="ph-miudo" hidden></p>
+    </div>
+    <p class="ph-suporte">Pacotes de 10 e 30 imagens com desconto, ou qualquer problema com seu pedido: <a href="https://wa.me/5562991000853" target="_blank" rel="noopener">falar com a loja no WhatsApp</a>.</p>
+  </div>
+</div>
+<script>
+(function () {
+  var API = 'https://vitrinecity.onrender.com/api/galeria';
+  var painel = document.getElementById('painel-hd');
+  var slugAtual = null, codigoAtual = null, emailAtual = null, timer = null;
+  function el(id) { return document.getElementById(id); }
+  function pararTimer() { if (timer) { clearInterval(timer); timer = null; } }
+  function mostrarStatus(d) {
+    el('ph-passo-email').hidden = true;
+    el('ph-status').hidden = false;
+    var msg = el('ph-msg'), pagar = el('ph-pagar'), baixar = el('ph-baixar'), cod = el('ph-codigo');
+    pagar.hidden = true; baixar.hidden = true;
+    if (d.codigo) { cod.hidden = false; cod.textContent = 'Código do seu pedido: ' + d.codigo + ' — guarde ele.'; }
+    if (d.status === 'aguardando_link') {
+      msg.textContent = 'Gerando seu link de pagamento… aguarde alguns segundos.';
+    } else if (d.status === 'aguardando_pagamento') {
+      msg.textContent = 'Toque no botão verde para pagar no Mercado Pago. Depois volte aqui: o botão de baixar aparece sozinho.';
+      if (d.checkout_url) { pagar.href = d.checkout_url; pagar.hidden = false; }
+    } else if (d.status === 'pago') {
+      msg.textContent = 'Pagamento recebido! Preparando sua imagem em HD…';
+    } else if (d.status === 'entregue') {
+      pararTimer();
+      if (d.download_url) {
+        msg.textContent = 'Pagamento confirmado! Sua imagem em HD, sem marca, está pronta:';
+        baixar.href = d.download_url; baixar.hidden = false;
+      } else {
+        msg.textContent = 'Seu pedido foi entregue, mas o link de baixar expirou. Fale com a loja no WhatsApp (link abaixo) que reenviamos.';
+      }
+      el('ph-outro').hidden = false;
+    } else {
+      pararTimer();
+      msg.textContent = 'Algo não deu certo com este pedido. Fale com a loja no WhatsApp (link abaixo) que resolvemos.';
+      el('ph-outro').hidden = false;
+    }
+  }
+  function consultar() {
+    if (!codigoAtual || !emailAtual) return;
+    fetch(API + '/pedido?codigo=' + encodeURIComponent(codigoAtual) + '&email=' + encodeURIComponent(emailAtual))
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (d) mostrarStatus(d); })
+      .catch(function () {});
+  }
+  function iniciarPolling() { pararTimer(); consultar(); timer = setInterval(consultar, 8000); }
+  function abrirPainel() { painel.hidden = false; document.body.style.overflow = 'hidden'; }
+  function abrir(slug, titulo) {
+    slugAtual = slug;
+    el('ph-titulo').textContent = titulo + ' — em HD, sem marca';
+    el('ph-passo-email').hidden = false;
+    el('ph-status').hidden = true;
+    el('ph-outro').hidden = true;
+    var salvo = '';
+    try { salvo = localStorage.getItem('vc_galeria_email') || ''; } catch (e) {}
+    if (salvo && !el('ph-email').value) el('ph-email').value = salvo;
+    abrirPainel();
+  }
+  function fechar() { painel.hidden = true; document.body.style.overflow = ''; pararTimer(); }
+  var botoes = document.querySelectorAll('[data-hd]');
+  Array.prototype.forEach.call(botoes, function (b) {
+    b.addEventListener('click', function () { abrir(b.getAttribute('data-hd'), b.getAttribute('data-titulo')); });
+  });
+  var btnAcc = el('btn-acompanhar');
+  if (btnAcc) btnAcc.addEventListener('click', function () { abrirPainel(); el('ph-cod').focus(); });
+  el('ph-fechar').addEventListener('click', fechar);
+  painel.addEventListener('click', function (ev) { if (ev.target === painel) fechar(); });
+  el('ph-outro').addEventListener('click', fechar);
+  el('ph-comprar').addEventListener('click', function () {
+    var email = el('ph-email').value.trim();
+    if (!email || email.indexOf('@') < 1) { alert('Digite seu e-mail para continuar.'); return; }
+    var btn = el('ph-comprar');
+    btn.disabled = true; btn.textContent = 'Criando seu pedido…';
+    fetch(API + '/pedido', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ slug: slugAtual, email: email }) })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+      .then(function (x) {
+        btn.disabled = false; btn.textContent = 'Comprar e pagar';
+        if (!x.ok || !x.d.codigo) { alert('Não consegui criar seu pedido agora. Tente de novo em alguns segundos.'); return; }
+        codigoAtual = x.d.codigo; emailAtual = email;
+        try { localStorage.setItem('vc_galeria_email', email); localStorage.setItem('vc_galeria_codigo', codigoAtual); } catch (e) {}
+        mostrarStatus(x.d);
+        iniciarPolling();
+      })
+      .catch(function () { btn.disabled = false; btn.textContent = 'Comprar e pagar'; alert('Sem conexão no momento. Tente de novo em alguns segundos.'); });
+  });
+  el('ph-buscar').addEventListener('click', function () {
+    var cod = el('ph-cod').value.trim().toUpperCase();
+    var email = el('ph-email2').value.trim();
+    var m = el('ph-busca-msg');
+    if (!cod || !email) { m.hidden = false; m.textContent = 'Digite o código do pedido e o e-mail usado na compra.'; return; }
+    fetch(API + '/pedido?codigo=' + encodeURIComponent(cod) + '&email=' + encodeURIComponent(email))
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d) { m.hidden = false; m.textContent = 'Pedido não encontrado. Confira o código e o e-mail.'; return; }
+        m.hidden = true;
+        codigoAtual = d.codigo; emailAtual = email;
+        el('ph-titulo').textContent = (d.titulo || 'Imagem') + ' — em HD, sem marca';
+        mostrarStatus(d);
+        abrirPainel();
+        if (d.status === 'aguardando_link' || d.status === 'aguardando_pagamento' || d.status === 'pago') iniciarPolling();
+      })
+      .catch(function () { m.hidden = false; m.textContent = 'Sem conexão no momento. Tente de novo.'; });
+  });
+  try {
+    var ultCod = localStorage.getItem('vc_galeria_codigo');
+    var ultEmail = localStorage.getItem('vc_galeria_email');
+    if (ultCod) el('ph-cod').value = ultCod;
+    if (ultEmail) el('ph-email2').value = ultEmail;
+  } catch (e) {}
+})();
+</script>
+
 </body>
 </html>
