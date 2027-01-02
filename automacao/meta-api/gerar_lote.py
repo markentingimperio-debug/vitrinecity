@@ -42,6 +42,25 @@ import urllib.request
 from datetime import date
 from pathlib import Path
 
+# --- Trava de intenção (item 6 da remodelagem): módulo compartilhado do repo.
+# Intenção já coberta por página no ar = enriquecer a existente, não criar outra.
+try:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+    from intencoes import checar_intencao as _checar_intencao
+except Exception:
+    _checar_intencao = None
+
+
+def _trava_intencao(slug_base, secao_path):
+    """Devolve a URL da página que já cobre a intenção, ou None."""
+    if _checar_intencao is None:
+        return None
+    try:
+        status, url, _score = _checar_intencao(slug_base, secao_path)
+    except Exception:
+        return None
+    return url if status == "enriquecer" else None
+
 # ------------------------------------------------------------------ config
 # Ponte da Meta Model API no Render (a rota direta api.meta.ai é bloqueada
 # na rede desta VM; a chave da Meta vive só na env do serviço no Render).
@@ -628,6 +647,17 @@ def main():
         chave = (base_slug,)
         partes[chave] = partes.get(chave, 0) + 1
         slug, html_out = renderizar(bloco, conteudo, partes[chave], hoje)
+        _secao_path = SECOES.get(bloco["nicho"], {}).get("path", slugify(bloco["nicho"], 30))
+        _pilar = _trava_intencao(base_slug, _secao_path)
+        if _pilar:
+            falhas += 1
+            mw.writerow([titulo_base, slug, bloco["nicho"], bloco["cluster"],
+                         len(bloco["temas"]), "", "trava_intencao",
+                         hoje.isoformat()])
+            mf.flush()
+            log(f"[{idx}/{len(blocos)}] TRAVA DE INTENÇÃO: '{base_slug}' já "
+                f"coberto por {_pilar} — enriquecer a existente, não criar outra")
+            continue
         destino = saida / bloco["nicho"]
         destino.mkdir(parents=True, exist_ok=True)
         arquivo = destino / f"{slug}.html"
