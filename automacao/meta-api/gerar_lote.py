@@ -10,18 +10,22 @@ NADA é publicado: a saída vai pra uma pasta de ESTOQUE (fora do site), com
 manifest.csv e log de progresso. Publicação é etapa separada, do Ludo, depois
 de QC + simulador de objeções, dosada a 500 páginas/dia.
 
-A chave da API é lida EXCLUSIVAMENTE da variável de ambiente META_API_KEY.
-Nunca de arquivo, nunca com valor padrão, nunca impressa em log.
+A geração chama a PONTE da Meta Model API no Render
+(POST https://vitrinecity.onrender.com/api/meta/chat): a rota direta
+api.meta.ai é bloqueada na rede desta VM, e a chave da Meta fica só na
+env do serviço no Render — nunca passa por esta máquina. O acesso à
+ponte usa o token interno gravado no arquivo local
+~/workspace/vitrinecity-publish-work/meta-proxy-token.txt (fora do git,
+chmod 600), lido em tempo de execução e nunca impresso em log.
 
 Uso:
-    export META_API_KEY=...        # fora do git, nunca num arquivo do repo
     python3 gerar_lote.py --dry-run                 # só o plano, sem rede
     python3 gerar_lote.py --lote 1000               # 1.000 páginas-bloco
     python3 gerar_lote.py --lote 50 --nicho beneficios
     python3 gerar_lote.py --lote 10 --nicho fe --usados temas-ja-usados.txt
 
 Códigos de saída: 0 = ok; 2 = fila insuficiente; 3 = falha de API/parse;
-4 = META_API_KEY ausente.
+4 = token da ponte ausente/ilegível.
 """
 
 import argparse
@@ -39,10 +43,18 @@ from datetime import date
 from pathlib import Path
 
 # ------------------------------------------------------------------ config
-API_BASE = "https://api.meta.ai/v1"
-# ID do modelo de texto (Ember 1.1). Configurável aqui ou via META_API_MODEL.
-# Conferir o ID exato com a primeira chamada real (GET /models) quando a
-# rota da API liberar, e ajustar esta linha se for diferente.
+# Ponte da Meta Model API no Render (a rota direta api.meta.ai é bloqueada
+# na rede desta VM; a chave da Meta vive só na env do serviço no Render).
+PONTE_CHAT_URL = os.environ.get(
+    "META_PONTE_URL", "https://vitrinecity.onrender.com/api/meta/chat")
+# Token interno da ponte: arquivo LOCAL fora do git (chmod 600). O caminho
+# pode ser sobrescrito por META_PONTE_TOKEN; o valor nunca é impresso.
+TOKEN_PONTE_PATH = Path(os.environ.get(
+    "META_PONTE_TOKEN",
+    "~/workspace/vitrinecity-publish-work/meta-proxy-token.txt",
+)).expanduser()
+# ID do modelo de texto (Ember 1.1), repassado à ponte no campo "modelo".
+# Configurável aqui ou via META_API_MODEL.
 MODELO_TEXTO = os.environ.get("META_API_MODEL", "muse-ember-1.1")
 
 SITE = "https://vitrinecity.com"
@@ -241,24 +253,53 @@ def montar_blocos(grupos, usados, limite_paginas, nicho_filtro=None):
 
 
 # ------------------------------------------------------------------- API
-def chamar_api(api_key: str, mensagens, timeout=180) -> dict:
-    """POST /chat/completions (formato OpenAI). A chave nunca é logada."""
-    corpo = json.dumps({
-        "model": MODELO_TEXTO,
-        "messages": mensagens,
-        "temperature": 0.7,
-    }).encode("utf-8")
+def ler_token_ponte() -> str:
+    """Lê o token interno da ponte do arquivo local. Nunca imprime o valor."""
+    try:
+        token = TOKEN_PONTE_PATH.read_text(encoding="utf-8").strip()
+    except OSError as e:
+        raise RuntimeError(
+            f"token da ponte ilegível em {TOKEN_PONTE_PATH}: {e}") from e
+    if not token:
+        raise RuntimeError(f"token da ponte vazio em {TOKEN_PONTE_PATH}")
+    return token
+
+
+def chamar_ponte(token: str, prompt: str, timeout=280,
+                 extras: dict = None) -> dict:
+    """POST na ponte /api/meta/chat. Retorna {conteudo, usage, modelo}.
+
+    A ponte devolve {ok, modelo, conteudo, usage}; erro vem como
+    {ok: false, motivo, detalhe} (HTTP 4xx/5xx) e vira ValueError aqui.
+    """
+    corpo_dict = {"prompt": prompt, "modelo": MODELO_TEXTO}
+    if extras:
+        corpo_dict.update(extras)
+    corpo = json.dumps(corpo_dict).encode("utf-8")
     req = urllib.request.Request(
-        f"{API_BASE}/chat/completions",
+        PONTE_CHAT_URL,
         data=corpo,
         headers={
-            "Authorization": f"Bearer {api_key}",
+            "x-token": token,
             "Content-Type": "application/json",
         },
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            dados = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        try:
+            detalhe = e.read().decode("utf-8", "replace")[:300]
+        except Exception:
+            detalhe = ""
+        raise ValueError(f"ponte HTTP {e.code}: {detalhe}") from e
+    if not dados.get("ok"):
+        raise ValueError(
+            f"ponte recusou: {dados.get('motivo')} {dados.get('detalhe')}")
+    return {"conteudo": dados.get("conteudo") or "",
+            "usage": dados.get("usage") or {},
+            "modelo": dados.get("modelo") or MODELO_TEXTO}
 
 
 def extrair_json(texto: str) -> dict:
@@ -271,8 +312,11 @@ def extrair_json(texto: str) -> dict:
     return json.loads(texto[ini:fim + 1])
 
 
-def gerar_conteudo(api_key: str, bloco: dict) -> dict:
-    """Uma chamada por página-bloco: título + abertura + 15 Q&A em JSON."""
+def montar_prompt(bloco: dict) -> tuple:
+    """(sistema, pedido) da página-bloco — fonte única do prompt.
+
+    O gerador e os testes A/B usam exatamente este texto.
+    """
     secao = SECOES.get(bloco["nicho"], {"nome": bloco["nicho"]})
     temas = "\n".join(f"{i + 1}. {t}" for i, t in enumerate(bloco["temas"]))
     sistema = (
@@ -302,12 +346,15 @@ def gerar_conteudo(api_key: str, bloco: dict) -> dict:
         "couber.\n\n"
         f"Buscas:\n{temas}"
     )
-    dados = chamar_api(api_key, [
-        {"role": "system", "content": sistema},
-        {"role": "user", "content": pedido},
-    ])
-    texto = dados["choices"][0]["message"]["content"]
-    return extrair_json(texto)
+    return sistema, pedido
+
+
+def gerar_conteudo(token: str, bloco: dict) -> tuple:
+    """Uma chamada por página-bloco via ponte: (conteúdo JSON, usage)."""
+    sistema, pedido = montar_prompt(bloco)
+    # a ponte recebe um prompt único: sistema + pedido, nesta ordem
+    dados = chamar_ponte(token, sistema + "\n\n" + pedido)
+    return extrair_json(dados["conteudo"]), dados["usage"]
 
 
 # -------------------------------------------------------------------- QC
@@ -472,11 +519,11 @@ def main():
         print("DRY-RUN: nenhuma chamada de API feita.")
         return 0
 
-    api_key = os.environ.get("META_API_KEY", "").strip()
-    if not api_key:
-        print("META_API_KEY não está definida no ambiente. "
-              "Defina a variável (nunca num arquivo do repo) e rode de novo.",
-              file=sys.stderr)
+    try:
+        token = ler_token_ponte()
+    except RuntimeError as e:
+        print(f"{e}. O token fica no arquivo local fora do git "
+              "(nunca num arquivo do repo).", file=sys.stderr)
         return 4
 
     manifest_path = saida / "manifest.csv"
@@ -509,17 +556,22 @@ def main():
 
     hoje = date.today()
     ok = falhas = 0
+    tot_in = tot_out = tot_reas = 0
     for idx, bloco in enumerate(blocos, 1):
         conteudo, problemas = None, []
         for tent in range(1, MAX_TENTATIVAS + 1):
             try:
-                conteudo = gerar_conteudo(api_key, bloco)
+                conteudo, usage = gerar_conteudo(token, bloco)
             except (urllib.error.URLError, ValueError, KeyError,
                     json.JSONDecodeError) as e:
                 log(f"[{idx}/{len(blocos)}] ERRO API {bloco['nicho']}/"
                     f"{bloco['cluster'][:40]}: {type(e).__name__}: {e}")
                 conteudo = None
                 break
+            tot_in += usage.get("prompt_tokens") or 0
+            tot_out += usage.get("completion_tokens") or 0
+            tot_reas += (usage.get("completion_tokens_details") or {}
+                         ).get("reasoning_tokens") or 0
             problemas = qc_pagina(conteudo, len(bloco["temas"]))
             if not problemas:
                 break
@@ -557,7 +609,8 @@ def main():
 
     mf.close()
     uf.close()
-    log(f"FIM: {ok} páginas em estoque, {falhas} falhas. "
+    log(f"FIM: {ok} páginas em estoque, {falhas} falhas. Tokens via ponte: "
+        f"entrada={tot_in} saída={tot_out} (raciocínio={tot_reas}). "
         "Nada publicado — aguardando QC do Ludo + simulador.")
     lf.close()
     return 0 if ok else 3
