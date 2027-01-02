@@ -130,6 +130,9 @@ def processa_arquivo(path: Path, secao: str, dry: bool):
     elif "</article>" in html:
         novo = html.replace("</article>", novo_bloco + "\n</article>", 1)
         acao = "inserido"
+    elif "</main>" in html:
+        novo = html.replace("</main>", novo_bloco + "\n</main>", 1)
+        acao = "inserido_main"
     else:
         return "sem_local"
     if not dry:
